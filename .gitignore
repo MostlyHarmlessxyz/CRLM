@@ -7,14 +7,6 @@ __pycache__/
 !.env.example
 data/raw/*
 !data/raw/.gitkeep
-data/processed/*
-!data/processed/.gitkeep
-embeddings/*
-!embeddings/.gitkeep
-models/*
-!models/.gitkeep
-paper/
-references/papers/*.pdf
 *.h5ad
 *.h5
 *.hdf5
