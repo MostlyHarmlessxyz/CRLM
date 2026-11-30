@@ -1,0 +1,11 @@
+section,metric_name,metric_value,n_pairs,n_quartets
+DEV_SAMPLING_CONCENTRATION,gse164522_of_all_dev_four_tissue_sampling_quartets,10/11,,11.0
+DEV_HISTORICAL_AUTHOR_MYELOID_GE50_REFERENCE,gse164522_of_all_dev_historical_author_myeloid_quartets,5/6,,6.0
+M0_EXTERNAL_FEASIBILITY,recommended_route,DUAL_SOURCE_FEASIBLE,9.0,5.0
+M1_DEV_CLINICAL_SPLITS,all_dev_donors_and_libraries,26_donors_81_libs,23.0,11.0
+M2_ELIGIBLE_COUNTS_T_NK,gse164522_quartets_of_all_dev,10/11,23.0,11.0
+M2_ELIGIBLE_COUNTS_Myeloid,gse164522_quartets_of_all_dev,5/6,19.0,6.0
+M2_ELIGIBLE_COUNTS_B_Plasma,gse164522_quartets_of_all_dev,9/9,18.0,9.0
+M3_PROGRAM_DISCOVERY,hk_panel_status,OK_HK200_AND_HK400,,
+M3_PROGRAM_DISCOVERY,n_stable_programs,14,,
+M3_PROGRAM_DISCOVERY,n_bound_programs,0,,

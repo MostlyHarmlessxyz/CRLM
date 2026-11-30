@@ -1,0 +1,19 @@
+{
+  "axes": [],
+  "m_cand_input": 0,
+  "max_frozen_axes": 30,
+  "n_candidate_axes_after_gate_excl": 0,
+  "n_candidate_axes_before_gate_excl": 0,
+  "n_excluded_gate_gene_tautology": 0,
+  "n_frozen_axes": 0,
+  "n_omnipath_consensus_in_g_gate": 0,
+  "n_ordered_subpop_pairs": 0,
+  "n_passed_all_dev_gates": 0,
+  "n_passed_det10_gate": 0,
+  "ranking_quartet_mode": "EMPTY_NO_CANDIDATES",
+  "schema_version": "2.7.0",
+  "shared_164_quartet_donors": [],
+  "status": "EMPTY_PASSTHROUGH_NO_CANDIDATES",
+  "timestamp_utc": "2026-11-30T07:57:49.996942+00:00",
+  "truncated_to_max_30": false
+}

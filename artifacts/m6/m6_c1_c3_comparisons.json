@@ -1,0 +1,554 @@
+{
+  "comparisons": [
+    {
+      "auroc_a": 0.7777777777777778,
+      "auroc_b": 0.7777777777777778,
+      "boot_ci_hi": 0.0,
+      "boot_ci_lo": 0.0,
+      "cohort_scope": "EXT_E1",
+      "comparison_id": "C1_Dev245_PCA-32",
+      "delta_auroc": 0.0,
+      "lineage": "T_NK",
+      "method_a": "PairedBgMIL",
+      "method_b": "MeanPool-Linear",
+      "n_boot_requested": 10000,
+      "n_boot_valid": 10000,
+      "n_common_tumor_donors": 3,
+      "n_common_tumor_lesions": 6,
+      "permutation_metadata": {
+        "citation": "Chung & Romano (2013), Annals of Statistics",
+        "exact_under_general_equal_auroc_null": false,
+        "interpretation_warning": "Donor-level prediction-pair swap permutation tests the stronger null of conditional exchangeability of within-donor prediction pairs between Method A and Method B (Chung & Romano, 2013); it is NOT an exact finite-sample test under the general equal-AUROC null H0: AUROC_A == AUROC_B. Primary inference is the source-stratified whole-donor cluster paired Bootstrap 95% CI for Delta_AUROC.",
+        "null_assumption": "CONDITIONAL_EXCHANGEABILITY_OF_WITHIN_DONOR_PREDICTION_PAIRS",
+        "primary_inference": "SOURCE_STRATIFIED_DONOR_CLUSTER_PAIRED_BOOTSTRAP_95CI"
+      },
+      "source_strata_counts": {
+        "GSE315534": 3
+      },
+      "stratified_by_source": true,
+      "swap_permutation_n_reps": 8,
+      "swap_permutation_p_one_sided_a_gt_b": 0.75,
+      "swap_permutation_p_two_sided": 1.0
+    },
+    {
+      "auroc_a": 0.5555555555555556,
+      "auroc_b": 0.4444444444444444,
+      "boot_ci_hi": 0.22222222222222227,
+      "boot_ci_lo": 0.0,
+      "cohort_scope": "EXT_E1",
+      "comparison_id": "C1_Dev245_scGPT-512",
+      "delta_auroc": 0.11111111111111116,
+      "lineage": "T_NK",
+      "method_a": "PairedBgMIL",
+      "method_b": "MeanPool-Linear",
+      "n_boot_requested": 10000,
+      "n_boot_valid": 10000,
+      "n_common_tumor_donors": 3,
+      "n_common_tumor_lesions": 6,
+      "permutation_metadata": {
+        "citation": "Chung & Romano (2013), Annals of Statistics",
+        "exact_under_general_equal_auroc_null": false,
+        "interpretation_warning": "Donor-level prediction-pair swap permutation tests the stronger null of conditional exchangeability of within-donor prediction pairs between Method A and Method B (Chung & Romano, 2013); it is NOT an exact finite-sample test under the general equal-AUROC null H0: AUROC_A == AUROC_B. Primary inference is the source-stratified whole-donor cluster paired Bootstrap 95% CI for Delta_AUROC.",
+        "null_assumption": "CONDITIONAL_EXCHANGEABILITY_OF_WITHIN_DONOR_PREDICTION_PAIRS",
+        "primary_inference": "SOURCE_STRATIFIED_DONOR_CLUSTER_PAIRED_BOOTSTRAP_95CI"
+      },
+      "source_strata_counts": {
+        "GSE315534": 3
+      },
+      "stratified_by_source": true,
+      "swap_permutation_n_reps": 8,
+      "swap_permutation_p_one_sided_a_gt_b": 0.25,
+      "swap_permutation_p_two_sided": 0.5
+    },
+    {
+      "auroc_a": 0.5555555555555556,
+      "auroc_b": 0.7777777777777778,
+      "boot_ci_hi": 0.0,
+      "boot_ci_lo": -1.0,
+      "cohort_scope": "EXT_E1",
+      "comparison_id": "C3_Dev245",
+      "delta_auroc": -0.2222222222222222,
+      "lineage": "T_NK",
+      "method_a": "PairedBgMIL(scGPT-512)",
+      "method_b": "PairedBgMIL(PCA-32)",
+      "n_boot_requested": 10000,
+      "n_boot_valid": 10000,
+      "n_common_tumor_donors": 3,
+      "n_common_tumor_lesions": 6,
+      "permutation_metadata": {
+        "citation": "Chung & Romano (2013), Annals of Statistics",
+        "exact_under_general_equal_auroc_null": false,
+        "interpretation_warning": "Donor-level prediction-pair swap permutation tests the stronger null of conditional exchangeability of within-donor prediction pairs between Method A and Method B (Chung & Romano, 2013); it is NOT an exact finite-sample test under the general equal-AUROC null H0: AUROC_A == AUROC_B. Primary inference is the source-stratified whole-donor cluster paired Bootstrap 95% CI for Delta_AUROC.",
+        "null_assumption": "CONDITIONAL_EXCHANGEABILITY_OF_WITHIN_DONOR_PREDICTION_PAIRS",
+        "primary_inference": "SOURCE_STRATIFIED_DONOR_CLUSTER_PAIRED_BOOTSTRAP_95CI"
+      },
+      "source_strata_counts": {
+        "GSE315534": 3
+      },
+      "stratified_by_source": true,
+      "swap_permutation_n_reps": 8,
+      "swap_permutation_p_one_sided_a_gt_b": 0.875,
+      "swap_permutation_p_two_sided": 0.5
+    },
+    {
+      "auroc_a": 1.0,
+      "auroc_b": 1.0,
+      "boot_ci_hi": 0.0,
+      "boot_ci_lo": 0.0,
+      "cohort_scope": "EXT_E1",
+      "comparison_id": "C1_Dev245_PCA-32",
+      "delta_auroc": 0.0,
+      "lineage": "Myeloid",
+      "method_a": "PairedBgMIL",
+      "method_b": "MeanPool-Linear",
+      "n_boot_requested": 10000,
+      "n_boot_valid": 10000,
+      "n_common_tumor_donors": 3,
+      "n_common_tumor_lesions": 6,
+      "permutation_metadata": {
+        "citation": "Chung & Romano (2013), Annals of Statistics",
+        "exact_under_general_equal_auroc_null": false,
+        "interpretation_warning": "Donor-level prediction-pair swap permutation tests the stronger null of conditional exchangeability of within-donor prediction pairs between Method A and Method B (Chung & Romano, 2013); it is NOT an exact finite-sample test under the general equal-AUROC null H0: AUROC_A == AUROC_B. Primary inference is the source-stratified whole-donor cluster paired Bootstrap 95% CI for Delta_AUROC.",
+        "null_assumption": "CONDITIONAL_EXCHANGEABILITY_OF_WITHIN_DONOR_PREDICTION_PAIRS",
+        "primary_inference": "SOURCE_STRATIFIED_DONOR_CLUSTER_PAIRED_BOOTSTRAP_95CI"
+      },
+      "source_strata_counts": {
+        "GSE315534": 3
+      },
+      "stratified_by_source": true,
+      "swap_permutation_n_reps": 8,
+      "swap_permutation_p_one_sided_a_gt_b": 1.0,
+      "swap_permutation_p_two_sided": 1.0
+    },
+    {
+      "auroc_a": 0.888888888888889,
+      "auroc_b": 1.0,
+      "boot_ci_hi": 0.0,
+      "boot_ci_lo": -0.2222222222222221,
+      "cohort_scope": "EXT_E1",
+      "comparison_id": "C1_Dev245_scGPT-512",
+      "delta_auroc": -0.11111111111111105,
+      "lineage": "Myeloid",
+      "method_a": "PairedBgMIL",
+      "method_b": "MeanPool-Linear",
+      "n_boot_requested": 10000,
+      "n_boot_valid": 10000,
+      "n_common_tumor_donors": 3,
+      "n_common_tumor_lesions": 6,
+      "permutation_metadata": {
+        "citation": "Chung & Romano (2013), Annals of Statistics",
+        "exact_under_general_equal_auroc_null": false,
+        "interpretation_warning": "Donor-level prediction-pair swap permutation tests the stronger null of conditional exchangeability of within-donor prediction pairs between Method A and Method B (Chung & Romano, 2013); it is NOT an exact finite-sample test under the general equal-AUROC null H0: AUROC_A == AUROC_B. Primary inference is the source-stratified whole-donor cluster paired Bootstrap 95% CI for Delta_AUROC.",
+        "null_assumption": "CONDITIONAL_EXCHANGEABILITY_OF_WITHIN_DONOR_PREDICTION_PAIRS",
+        "primary_inference": "SOURCE_STRATIFIED_DONOR_CLUSTER_PAIRED_BOOTSTRAP_95CI"
+      },
+      "source_strata_counts": {
+        "GSE315534": 3
+      },
+      "stratified_by_source": true,
+      "swap_permutation_n_reps": 8,
+      "swap_permutation_p_one_sided_a_gt_b": 1.0,
+      "swap_permutation_p_two_sided": 0.5
+    },
+    {
+      "auroc_a": 0.888888888888889,
+      "auroc_b": 1.0,
+      "boot_ci_hi": 0.0,
+      "boot_ci_lo": -0.2222222222222221,
+      "cohort_scope": "EXT_E1",
+      "comparison_id": "C3_Dev245",
+      "delta_auroc": -0.11111111111111105,
+      "lineage": "Myeloid",
+      "method_a": "PairedBgMIL(scGPT-512)",
+      "method_b": "PairedBgMIL(PCA-32)",
+      "n_boot_requested": 10000,
+      "n_boot_valid": 10000,
+      "n_common_tumor_donors": 3,
+      "n_common_tumor_lesions": 6,
+      "permutation_metadata": {
+        "citation": "Chung & Romano (2013), Annals of Statistics",
+        "exact_under_general_equal_auroc_null": false,
+        "interpretation_warning": "Donor-level prediction-pair swap permutation tests the stronger null of conditional exchangeability of within-donor prediction pairs between Method A and Method B (Chung & Romano, 2013); it is NOT an exact finite-sample test under the general equal-AUROC null H0: AUROC_A == AUROC_B. Primary inference is the source-stratified whole-donor cluster paired Bootstrap 95% CI for Delta_AUROC.",
+        "null_assumption": "CONDITIONAL_EXCHANGEABILITY_OF_WITHIN_DONOR_PREDICTION_PAIRS",
+        "primary_inference": "SOURCE_STRATIFIED_DONOR_CLUSTER_PAIRED_BOOTSTRAP_95CI"
+      },
+      "source_strata_counts": {
+        "GSE315534": 3
+      },
+      "stratified_by_source": true,
+      "swap_permutation_n_reps": 8,
+      "swap_permutation_p_one_sided_a_gt_b": 0.875,
+      "swap_permutation_p_two_sided": 0.75
+    },
+    {
+      "auroc_a": 0.6125,
+      "auroc_b": 0.675,
+      "boot_ci_hi": 0.0,
+      "boot_ci_lo": -0.14814814814814814,
+      "cohort_scope": "EXT_E1",
+      "comparison_id": "C1_Dev245_PCA-32",
+      "delta_auroc": -0.0625,
+      "lineage": "B_Plasma",
+      "method_a": "PairedBgMIL",
+      "method_b": "MeanPool-Linear",
+      "n_boot_requested": 10000,
+      "n_boot_valid": 10000,
+      "n_common_tumor_donors": 9,
+      "n_common_tumor_lesions": 17,
+      "permutation_metadata": {
+        "citation": "Chung & Romano (2013), Annals of Statistics",
+        "exact_under_general_equal_auroc_null": false,
+        "interpretation_warning": "Donor-level prediction-pair swap permutation tests the stronger null of conditional exchangeability of within-donor prediction pairs between Method A and Method B (Chung & Romano, 2013); it is NOT an exact finite-sample test under the general equal-AUROC null H0: AUROC_A == AUROC_B. Primary inference is the source-stratified whole-donor cluster paired Bootstrap 95% CI for Delta_AUROC.",
+        "null_assumption": "CONDITIONAL_EXCHANGEABILITY_OF_WITHIN_DONOR_PREDICTION_PAIRS",
+        "primary_inference": "SOURCE_STRATIFIED_DONOR_CLUSTER_PAIRED_BOOTSTRAP_95CI"
+      },
+      "source_strata_counts": {
+        "GSE225857": 6,
+        "GSE315534": 3
+      },
+      "stratified_by_source": true,
+      "swap_permutation_n_reps": 512,
+      "swap_permutation_p_one_sided_a_gt_b": 0.83203125,
+      "swap_permutation_p_two_sided": 0.4375
+    },
+    {
+      "auroc_a": 1.0,
+      "auroc_b": 0.5,
+      "boot_ci_hi": 1.0,
+      "boot_ci_lo": 0.19999999999999996,
+      "cohort_scope": "EXT_E1",
+      "comparison_id": "C1_Dev245_scGPT-512",
+      "delta_auroc": 0.5,
+      "lineage": "B_Plasma",
+      "method_a": "PairedBgMIL",
+      "method_b": "MeanPool-Linear",
+      "n_boot_requested": 10000,
+      "n_boot_valid": 9643,
+      "n_common_tumor_donors": 3,
+      "n_common_tumor_lesions": 5,
+      "permutation_metadata": {
+        "citation": "Chung & Romano (2013), Annals of Statistics",
+        "exact_under_general_equal_auroc_null": false,
+        "interpretation_warning": "Donor-level prediction-pair swap permutation tests the stronger null of conditional exchangeability of within-donor prediction pairs between Method A and Method B (Chung & Romano, 2013); it is NOT an exact finite-sample test under the general equal-AUROC null H0: AUROC_A == AUROC_B. Primary inference is the source-stratified whole-donor cluster paired Bootstrap 95% CI for Delta_AUROC.",
+        "null_assumption": "CONDITIONAL_EXCHANGEABILITY_OF_WITHIN_DONOR_PREDICTION_PAIRS",
+        "primary_inference": "SOURCE_STRATIFIED_DONOR_CLUSTER_PAIRED_BOOTSTRAP_95CI"
+      },
+      "source_strata_counts": {
+        "GSE315534": 3
+      },
+      "stratified_by_source": true,
+      "swap_permutation_n_reps": 8,
+      "swap_permutation_p_one_sided_a_gt_b": 0.25,
+      "swap_permutation_p_two_sided": 0.5
+    },
+    {
+      "auroc_a": 1.0,
+      "auroc_b": 1.0,
+      "boot_ci_hi": 0.0,
+      "boot_ci_lo": 0.0,
+      "cohort_scope": "EXT_E1",
+      "comparison_id": "C3_Dev245",
+      "delta_auroc": 0.0,
+      "lineage": "B_Plasma",
+      "method_a": "PairedBgMIL(scGPT-512)",
+      "method_b": "PairedBgMIL(PCA-32)",
+      "n_boot_requested": 10000,
+      "n_boot_valid": 9665,
+      "n_common_tumor_donors": 3,
+      "n_common_tumor_lesions": 5,
+      "permutation_metadata": {
+        "citation": "Chung & Romano (2013), Annals of Statistics",
+        "exact_under_general_equal_auroc_null": false,
+        "interpretation_warning": "Donor-level prediction-pair swap permutation tests the stronger null of conditional exchangeability of within-donor prediction pairs between Method A and Method B (Chung & Romano, 2013); it is NOT an exact finite-sample test under the general equal-AUROC null H0: AUROC_A == AUROC_B. Primary inference is the source-stratified whole-donor cluster paired Bootstrap 95% CI for Delta_AUROC.",
+        "null_assumption": "CONDITIONAL_EXCHANGEABILITY_OF_WITHIN_DONOR_PREDICTION_PAIRS",
+        "primary_inference": "SOURCE_STRATIFIED_DONOR_CLUSTER_PAIRED_BOOTSTRAP_95CI"
+      },
+      "source_strata_counts": {
+        "GSE315534": 3
+      },
+      "stratified_by_source": true,
+      "swap_permutation_n_reps": 8,
+      "swap_permutation_p_one_sided_a_gt_b": 0.75,
+      "swap_permutation_p_two_sided": 1.0
+    },
+    {
+      "auroc_a": 0.8395061728395062,
+      "auroc_b": 0.9135802469135803,
+      "boot_ci_hi": 0.024691358024691468,
+      "boot_ci_lo": -0.18518518518518523,
+      "cohort_scope": "EXT_E1",
+      "comparison_id": "C1_JointDev_PCA-32",
+      "delta_auroc": -0.07407407407407407,
+      "lineage": "T_NK",
+      "method_a": "PairedBgMIL",
+      "method_b": "MeanPool-Linear",
+      "n_boot_requested": 10000,
+      "n_boot_valid": 10000,
+      "n_common_tumor_donors": 9,
+      "n_common_tumor_lesions": 18,
+      "permutation_metadata": {
+        "citation": "Chung & Romano (2013), Annals of Statistics",
+        "exact_under_general_equal_auroc_null": false,
+        "interpretation_warning": "Donor-level prediction-pair swap permutation tests the stronger null of conditional exchangeability of within-donor prediction pairs between Method A and Method B (Chung & Romano, 2013); it is NOT an exact finite-sample test under the general equal-AUROC null H0: AUROC_A == AUROC_B. Primary inference is the source-stratified whole-donor cluster paired Bootstrap 95% CI for Delta_AUROC.",
+        "null_assumption": "CONDITIONAL_EXCHANGEABILITY_OF_WITHIN_DONOR_PREDICTION_PAIRS",
+        "primary_inference": "SOURCE_STRATIFIED_DONOR_CLUSTER_PAIRED_BOOTSTRAP_95CI"
+      },
+      "source_strata_counts": {
+        "GSE225857": 6,
+        "GSE315534": 3
+      },
+      "stratified_by_source": true,
+      "swap_permutation_n_reps": 512,
+      "swap_permutation_p_one_sided_a_gt_b": 0.921875,
+      "swap_permutation_p_two_sided": 0.234375
+    },
+    {
+      "auroc_a": 0.5432098765432098,
+      "auroc_b": 0.5432098765432098,
+      "boot_ci_hi": 0.22222222222222215,
+      "boot_ci_lo": -0.18518518518518523,
+      "cohort_scope": "EXT_E1",
+      "comparison_id": "C1_JointDev_scGPT-512",
+      "delta_auroc": 0.0,
+      "lineage": "T_NK",
+      "method_a": "PairedBgMIL",
+      "method_b": "MeanPool-Linear",
+      "n_boot_requested": 10000,
+      "n_boot_valid": 10000,
+      "n_common_tumor_donors": 9,
+      "n_common_tumor_lesions": 18,
+      "permutation_metadata": {
+        "citation": "Chung & Romano (2013), Annals of Statistics",
+        "exact_under_general_equal_auroc_null": false,
+        "interpretation_warning": "Donor-level prediction-pair swap permutation tests the stronger null of conditional exchangeability of within-donor prediction pairs between Method A and Method B (Chung & Romano, 2013); it is NOT an exact finite-sample test under the general equal-AUROC null H0: AUROC_A == AUROC_B. Primary inference is the source-stratified whole-donor cluster paired Bootstrap 95% CI for Delta_AUROC.",
+        "null_assumption": "CONDITIONAL_EXCHANGEABILITY_OF_WITHIN_DONOR_PREDICTION_PAIRS",
+        "primary_inference": "SOURCE_STRATIFIED_DONOR_CLUSTER_PAIRED_BOOTSTRAP_95CI"
+      },
+      "source_strata_counts": {
+        "GSE225857": 6,
+        "GSE315534": 3
+      },
+      "stratified_by_source": true,
+      "swap_permutation_n_reps": 512,
+      "swap_permutation_p_one_sided_a_gt_b": 0.51953125,
+      "swap_permutation_p_two_sided": 1.0
+    },
+    {
+      "auroc_a": 0.5432098765432098,
+      "auroc_b": 0.8395061728395062,
+      "boot_ci_hi": -0.0864197530864198,
+      "boot_ci_lo": -0.4938271604938271,
+      "cohort_scope": "EXT_E1",
+      "comparison_id": "C3_JointDev",
+      "delta_auroc": -0.2962962962962964,
+      "lineage": "T_NK",
+      "method_a": "PairedBgMIL(scGPT-512)",
+      "method_b": "PairedBgMIL(PCA-32)",
+      "n_boot_requested": 10000,
+      "n_boot_valid": 10000,
+      "n_common_tumor_donors": 9,
+      "n_common_tumor_lesions": 18,
+      "permutation_metadata": {
+        "citation": "Chung & Romano (2013), Annals of Statistics",
+        "exact_under_general_equal_auroc_null": false,
+        "interpretation_warning": "Donor-level prediction-pair swap permutation tests the stronger null of conditional exchangeability of within-donor prediction pairs between Method A and Method B (Chung & Romano, 2013); it is NOT an exact finite-sample test under the general equal-AUROC null H0: AUROC_A == AUROC_B. Primary inference is the source-stratified whole-donor cluster paired Bootstrap 95% CI for Delta_AUROC.",
+        "null_assumption": "CONDITIONAL_EXCHANGEABILITY_OF_WITHIN_DONOR_PREDICTION_PAIRS",
+        "primary_inference": "SOURCE_STRATIFIED_DONOR_CLUSTER_PAIRED_BOOTSTRAP_95CI"
+      },
+      "source_strata_counts": {
+        "GSE225857": 6,
+        "GSE315534": 3
+      },
+      "stratified_by_source": true,
+      "swap_permutation_n_reps": 512,
+      "swap_permutation_p_one_sided_a_gt_b": 0.9921875,
+      "swap_permutation_p_two_sided": 0.046875
+    },
+    {
+      "auroc_a": 0.7777777777777778,
+      "auroc_b": 1.0,
+      "boot_ci_hi": 0.0,
+      "boot_ci_lo": -0.2222222222222222,
+      "cohort_scope": "EXT_E1",
+      "comparison_id": "C1_JointDev_PCA-32",
+      "delta_auroc": -0.2222222222222222,
+      "lineage": "Myeloid",
+      "method_a": "PairedBgMIL",
+      "method_b": "MeanPool-Linear",
+      "n_boot_requested": 10000,
+      "n_boot_valid": 10000,
+      "n_common_tumor_donors": 3,
+      "n_common_tumor_lesions": 6,
+      "permutation_metadata": {
+        "citation": "Chung & Romano (2013), Annals of Statistics",
+        "exact_under_general_equal_auroc_null": false,
+        "interpretation_warning": "Donor-level prediction-pair swap permutation tests the stronger null of conditional exchangeability of within-donor prediction pairs between Method A and Method B (Chung & Romano, 2013); it is NOT an exact finite-sample test under the general equal-AUROC null H0: AUROC_A == AUROC_B. Primary inference is the source-stratified whole-donor cluster paired Bootstrap 95% CI for Delta_AUROC.",
+        "null_assumption": "CONDITIONAL_EXCHANGEABILITY_OF_WITHIN_DONOR_PREDICTION_PAIRS",
+        "primary_inference": "SOURCE_STRATIFIED_DONOR_CLUSTER_PAIRED_BOOTSTRAP_95CI"
+      },
+      "source_strata_counts": {
+        "GSE315534": 3
+      },
+      "stratified_by_source": true,
+      "swap_permutation_n_reps": 8,
+      "swap_permutation_p_one_sided_a_gt_b": 1.0,
+      "swap_permutation_p_two_sided": 1.0
+    },
+    {
+      "auroc_a": 0.8271604938271605,
+      "auroc_b": 0.8271604938271605,
+      "boot_ci_hi": 0.14814814814814814,
+      "boot_ci_lo": -0.14814814814814825,
+      "cohort_scope": "EXT_E1",
+      "comparison_id": "C1_JointDev_scGPT-512",
+      "delta_auroc": 0.0,
+      "lineage": "Myeloid",
+      "method_a": "PairedBgMIL",
+      "method_b": "MeanPool-Linear",
+      "n_boot_requested": 10000,
+      "n_boot_valid": 10000,
+      "n_common_tumor_donors": 9,
+      "n_common_tumor_lesions": 18,
+      "permutation_metadata": {
+        "citation": "Chung & Romano (2013), Annals of Statistics",
+        "exact_under_general_equal_auroc_null": false,
+        "interpretation_warning": "Donor-level prediction-pair swap permutation tests the stronger null of conditional exchangeability of within-donor prediction pairs between Method A and Method B (Chung & Romano, 2013); it is NOT an exact finite-sample test under the general equal-AUROC null H0: AUROC_A == AUROC_B. Primary inference is the source-stratified whole-donor cluster paired Bootstrap 95% CI for Delta_AUROC.",
+        "null_assumption": "CONDITIONAL_EXCHANGEABILITY_OF_WITHIN_DONOR_PREDICTION_PAIRS",
+        "primary_inference": "SOURCE_STRATIFIED_DONOR_CLUSTER_PAIRED_BOOTSTRAP_95CI"
+      },
+      "source_strata_counts": {
+        "GSE225857": 6,
+        "GSE315534": 3
+      },
+      "stratified_by_source": true,
+      "swap_permutation_n_reps": 512,
+      "swap_permutation_p_one_sided_a_gt_b": 0.546875,
+      "swap_permutation_p_two_sided": 1.0
+    },
+    {
+      "auroc_a": 0.7777777777777778,
+      "auroc_b": 0.7777777777777778,
+      "boot_ci_hi": 0.0,
+      "boot_ci_lo": 0.0,
+      "cohort_scope": "EXT_E1",
+      "comparison_id": "C3_JointDev",
+      "delta_auroc": 0.0,
+      "lineage": "Myeloid",
+      "method_a": "PairedBgMIL(scGPT-512)",
+      "method_b": "PairedBgMIL(PCA-32)",
+      "n_boot_requested": 10000,
+      "n_boot_valid": 10000,
+      "n_common_tumor_donors": 3,
+      "n_common_tumor_lesions": 6,
+      "permutation_metadata": {
+        "citation": "Chung & Romano (2013), Annals of Statistics",
+        "exact_under_general_equal_auroc_null": false,
+        "interpretation_warning": "Donor-level prediction-pair swap permutation tests the stronger null of conditional exchangeability of within-donor prediction pairs between Method A and Method B (Chung & Romano, 2013); it is NOT an exact finite-sample test under the general equal-AUROC null H0: AUROC_A == AUROC_B. Primary inference is the source-stratified whole-donor cluster paired Bootstrap 95% CI for Delta_AUROC.",
+        "null_assumption": "CONDITIONAL_EXCHANGEABILITY_OF_WITHIN_DONOR_PREDICTION_PAIRS",
+        "primary_inference": "SOURCE_STRATIFIED_DONOR_CLUSTER_PAIRED_BOOTSTRAP_95CI"
+      },
+      "source_strata_counts": {
+        "GSE315534": 3
+      },
+      "stratified_by_source": true,
+      "swap_permutation_n_reps": 8,
+      "swap_permutation_p_one_sided_a_gt_b": 0.625,
+      "swap_permutation_p_two_sided": 1.0
+    },
+    {
+      "auroc_a": 0.7125,
+      "auroc_b": 0.875,
+      "boot_ci_hi": -0.03703703703703698,
+      "boot_ci_lo": -0.3472222222222221,
+      "cohort_scope": "EXT_E1",
+      "comparison_id": "C1_JointDev_PCA-32",
+      "delta_auroc": -0.16249999999999998,
+      "lineage": "B_Plasma",
+      "method_a": "PairedBgMIL",
+      "method_b": "MeanPool-Linear",
+      "n_boot_requested": 10000,
+      "n_boot_valid": 10000,
+      "n_common_tumor_donors": 9,
+      "n_common_tumor_lesions": 17,
+      "permutation_metadata": {
+        "citation": "Chung & Romano (2013), Annals of Statistics",
+        "exact_under_general_equal_auroc_null": false,
+        "interpretation_warning": "Donor-level prediction-pair swap permutation tests the stronger null of conditional exchangeability of within-donor prediction pairs between Method A and Method B (Chung & Romano, 2013); it is NOT an exact finite-sample test under the general equal-AUROC null H0: AUROC_A == AUROC_B. Primary inference is the source-stratified whole-donor cluster paired Bootstrap 95% CI for Delta_AUROC.",
+        "null_assumption": "CONDITIONAL_EXCHANGEABILITY_OF_WITHIN_DONOR_PREDICTION_PAIRS",
+        "primary_inference": "SOURCE_STRATIFIED_DONOR_CLUSTER_PAIRED_BOOTSTRAP_95CI"
+      },
+      "source_strata_counts": {
+        "GSE225857": 6,
+        "GSE315534": 3
+      },
+      "stratified_by_source": true,
+      "swap_permutation_n_reps": 512,
+      "swap_permutation_p_one_sided_a_gt_b": 0.95703125,
+      "swap_permutation_p_two_sided": 0.1328125
+    },
+    {
+      "auroc_a": 0.5125,
+      "auroc_b": 0.8375,
+      "boot_ci_hi": -0.07407407407407418,
+      "boot_ci_lo": -0.5694444444444444,
+      "cohort_scope": "EXT_E1",
+      "comparison_id": "C1_JointDev_scGPT-512",
+      "delta_auroc": -0.32500000000000007,
+      "lineage": "B_Plasma",
+      "method_a": "PairedBgMIL",
+      "method_b": "MeanPool-Linear",
+      "n_boot_requested": 10000,
+      "n_boot_valid": 10000,
+      "n_common_tumor_donors": 9,
+      "n_common_tumor_lesions": 17,
+      "permutation_metadata": {
+        "citation": "Chung & Romano (2013), Annals of Statistics",
+        "exact_under_general_equal_auroc_null": false,
+        "interpretation_warning": "Donor-level prediction-pair swap permutation tests the stronger null of conditional exchangeability of within-donor prediction pairs between Method A and Method B (Chung & Romano, 2013); it is NOT an exact finite-sample test under the general equal-AUROC null H0: AUROC_A == AUROC_B. Primary inference is the source-stratified whole-donor cluster paired Bootstrap 95% CI for Delta_AUROC.",
+        "null_assumption": "CONDITIONAL_EXCHANGEABILITY_OF_WITHIN_DONOR_PREDICTION_PAIRS",
+        "primary_inference": "SOURCE_STRATIFIED_DONOR_CLUSTER_PAIRED_BOOTSTRAP_95CI"
+      },
+      "source_strata_counts": {
+        "GSE225857": 6,
+        "GSE315534": 3
+      },
+      "stratified_by_source": true,
+      "swap_permutation_n_reps": 512,
+      "swap_permutation_p_one_sided_a_gt_b": 0.99609375,
+      "swap_permutation_p_two_sided": 0.01171875
+    },
+    {
+      "auroc_a": 0.5125,
+      "auroc_b": 0.7125,
+      "boot_ci_hi": -0.012500000000000067,
+      "boot_ci_lo": -0.3374999999999999,
+      "cohort_scope": "EXT_E1",
+      "comparison_id": "C3_JointDev",
+      "delta_auroc": -0.20000000000000007,
+      "lineage": "B_Plasma",
+      "method_a": "PairedBgMIL(scGPT-512)",
+      "method_b": "PairedBgMIL(PCA-32)",
+      "n_boot_requested": 10000,
+      "n_boot_valid": 10000,
+      "n_common_tumor_donors": 9,
+      "n_common_tumor_lesions": 17,
+      "permutation_metadata": {
+        "citation": "Chung & Romano (2013), Annals of Statistics",
+        "exact_under_general_equal_auroc_null": false,
+        "interpretation_warning": "Donor-level prediction-pair swap permutation tests the stronger null of conditional exchangeability of within-donor prediction pairs between Method A and Method B (Chung & Romano, 2013); it is NOT an exact finite-sample test under the general equal-AUROC null H0: AUROC_A == AUROC_B. Primary inference is the source-stratified whole-donor cluster paired Bootstrap 95% CI for Delta_AUROC.",
+        "null_assumption": "CONDITIONAL_EXCHANGEABILITY_OF_WITHIN_DONOR_PREDICTION_PAIRS",
+        "primary_inference": "SOURCE_STRATIFIED_DONOR_CLUSTER_PAIRED_BOOTSTRAP_95CI"
+      },
+      "source_strata_counts": {
+        "GSE225857": 6,
+        "GSE315534": 3
+      },
+      "stratified_by_source": true,
+      "swap_permutation_n_reps": 512,
+      "swap_permutation_p_one_sided_a_gt_b": 0.986328125,
+      "swap_permutation_p_two_sided": 0.03515625
+    }
+  ],
+  "schema_version": "2.7.0",
+  "timestamp_utc": "2026-11-30T09:37:07.635768+00:00"
+}

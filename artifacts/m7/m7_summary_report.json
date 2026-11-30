@@ -1,0 +1,175 @@
+{
+  "freeze_lock_stage": "M5_FREEZE",
+  "liana_summary": {
+    "cohort_scope": "EXT_E1_POOLED",
+    "fdr_threshold": 0.05,
+    "n_estimable_axes": 0,
+    "n_frozen_axes": 0,
+    "n_significant_fdr05": 0,
+    "note": "Frozen M5 L-R family is empty (0 axes); delivered compliant empty-family report without post-hoc axis fabrication.",
+    "schema_version": "2.7.0",
+    "single_lib_fallback_prohibited_in_main": true,
+    "status": "EMPTY_FROZEN_LR_FAMILY",
+    "valid_formal_result": true
+  },
+  "n_candidates": 0,
+  "n_frozen_lr_axes": 0,
+  "n_wetlab_protocols": 0,
+  "pathway_summary": {
+    "evidence_layer": "DEV_BIOLOGICAL_ANNOTATION",
+    "explicit_background_size": 18906,
+    "fdr_threshold": 0.05,
+    "n_candidates_evaluated": 0,
+    "n_gsea_rows": 26883,
+    "n_gsea_significant_fdr05": 0,
+    "n_ora_rows": 53766,
+    "n_ora_significant_fdr05": 583,
+    "n_perm": 10000,
+    "schema_version": "2.7.0",
+    "verified_ontologies": {
+      "msigdb_gobp": {
+        "local_rel_path": "configs/ontologies/c5.go.bp.v2024.1.Hs.symbols.gmt",
+        "n_gene_sets_raw": 7608,
+        "name": "MSigDB C5 GO Biological Process (Human)",
+        "sha256": "71df041c352cc810c11847db328bb94925c5448a009f310d224f2e8baa60b792",
+        "version": "v2024.1.Hs"
+      },
+      "msigdb_hallmark": {
+        "local_rel_path": "configs/ontologies/h.all.v2024.1.Hs.symbols.gmt",
+        "n_gene_sets_raw": 50,
+        "name": "MSigDB Hallmark Gene Sets (Human)",
+        "sha256": "ee2463540042078bfa3f67828e1e223bb354446d9fbb4d22845866835ba5c772",
+        "version": "v2024.1.Hs"
+      },
+      "msigdb_reactome": {
+        "local_rel_path": "configs/ontologies/c2.cp.reactome.v2024.1.Hs.symbols.gmt",
+        "n_gene_sets_raw": 1736,
+        "name": "MSigDB C2 CP Reactome Gene Sets (Human)",
+        "sha256": "9ea1b5e656597daf423e41c5ebcaa9892bfedf3292fff768605d7b0d5e5e9703",
+        "version": "v2024.1.Hs"
+      }
+    }
+  },
+  "peak_cpu_rss_mib": 5077.38,
+  "sandbox_info": {
+    "mode": "permission_fallback (bwrap probe failed (rc=1): bwrap: Can't mount proc on /newroot/proc: Permission denied)",
+    "repo_root": "/content/crlm_v2/m6_work",
+    "stage": "M7_M8"
+  },
+  "schema_version": "2.7.0",
+  "spatial_summary": {
+    "n_disjoint_rows": 0,
+    "n_disjoint_significant_fdr05": 0,
+    "n_disjoint_slide_axis_tests": 0,
+    "n_disjoint_unique_axes_tested": 0,
+    "n_frozen_axes_evaluated": 0,
+    "n_homotypic_ring_rows": 0,
+    "n_perm_spatial": 1000,
+    "n_slides_loaded": 4,
+    "proxy_mask_disclaimer": "Occupancy verified strictly via 15 um coarse cell-occupancy proxy mask (cell_occupancy_proxy_mask_15um); does NOT claim absence of microscopic necrosis/empty voids without co-registered H&E/IMC histology masks.",
+    "proxy_mask_name": "cell_occupancy_proxy_mask_15um",
+    "roi_partitions": {
+      "GSM9815454_tumor1_M242T": {
+        "acta2_measured": true,
+        "disclosure_note": "EPCAM+_epithelial_enriched named strictly by measured EPCAM marker status.",
+        "epcam_measured": true,
+        "epcam_region_label": "EPCAM+_epithelial_enriched",
+        "hepatocyte_markers_measured": {
+          "ALB": false,
+          "ASGR1": false,
+          "TTR": false
+        },
+        "hepatocyte_roi_status": "UNESTIMABLE_NO_MARKERS",
+        "n_cells_qc_pass": 80025,
+        "n_cells_total": 80036,
+        "n_epcam_pos": 1340,
+        "n_genes": 462,
+        "n_hepatocyte_markers_measured": 0,
+        "n_other": 72284,
+        "n_stromal": 6401,
+        "normal_cholangiocyte_epcam_disclosure": false,
+        "slide_id": "GSM9815454_tumor1_M242T",
+        "stromal_region_label": "EPCAM-_ACTA2+_stromal_enriched",
+        "tissue_type": "LM",
+        "was_reordered_to_align": false
+      },
+      "GSM9815455_tumor2_M131T": {
+        "acta2_measured": true,
+        "disclosure_note": "EPCAM+_epithelial_enriched named strictly by measured EPCAM marker status.",
+        "epcam_measured": true,
+        "epcam_region_label": "EPCAM+_epithelial_enriched",
+        "hepatocyte_markers_measured": {
+          "ALB": false,
+          "ASGR1": false,
+          "TTR": false
+        },
+        "hepatocyte_roi_status": "UNESTIMABLE_NO_MARKERS",
+        "n_cells_qc_pass": 165992,
+        "n_cells_total": 166860,
+        "n_epcam_pos": 95036,
+        "n_genes": 462,
+        "n_hepatocyte_markers_measured": 0,
+        "n_other": 65393,
+        "n_stromal": 5563,
+        "normal_cholangiocyte_epcam_disclosure": false,
+        "slide_id": "GSM9815455_tumor2_M131T",
+        "stromal_region_label": "EPCAM-_ACTA2+_stromal_enriched",
+        "tissue_type": "LM",
+        "was_reordered_to_align": false
+      },
+      "GSM9815456_tumor3_M397T": {
+        "acta2_measured": true,
+        "disclosure_note": "EPCAM+_epithelial_enriched named strictly by measured EPCAM marker status.",
+        "epcam_measured": true,
+        "epcam_region_label": "EPCAM+_epithelial_enriched",
+        "hepatocyte_markers_measured": {
+          "ALB": false,
+          "ASGR1": false,
+          "TTR": false
+        },
+        "hepatocyte_roi_status": "UNESTIMABLE_NO_MARKERS",
+        "n_cells_qc_pass": 213210,
+        "n_cells_total": 213319,
+        "n_epcam_pos": 120724,
+        "n_genes": 319,
+        "n_hepatocyte_markers_measured": 0,
+        "n_other": 32155,
+        "n_stromal": 60331,
+        "normal_cholangiocyte_epcam_disclosure": false,
+        "slide_id": "GSM9815456_tumor3_M397T",
+        "stromal_region_label": "EPCAM-_ACTA2+_stromal_enriched",
+        "tissue_type": "LM",
+        "was_reordered_to_align": false
+      },
+      "GSM9815457_AdjNormal_M131N": {
+        "acta2_measured": true,
+        "disclosure_note": "Adjacent normal liver (M131N / NL) natively expresses EPCAM in normal cholangiocytes/biliary epithelium; EPCAM+_epithelial_enriched MUST NOT be interpreted as tumor epithelium.",
+        "epcam_measured": true,
+        "epcam_region_label": "EPCAM+_epithelial_enriched",
+        "hepatocyte_markers_measured": {
+          "ALB": false,
+          "ASGR1": false,
+          "TTR": false
+        },
+        "hepatocyte_roi_status": "UNESTIMABLE_NO_MARKERS",
+        "n_cells_qc_pass": 176990,
+        "n_cells_total": 186496,
+        "n_epcam_pos": 760,
+        "n_genes": 462,
+        "n_hepatocyte_markers_measured": 0,
+        "n_other": 175146,
+        "n_stromal": 1084,
+        "normal_cholangiocyte_epcam_disclosure": true,
+        "slide_id": "GSM9815457_AdjNormal_M131N",
+        "stromal_region_label": "EPCAM-_ACTA2+_stromal_enriched",
+        "tissue_type": "NL",
+        "was_reordered_to_align": false
+      }
+    },
+    "schema_version": "2.7.0"
+  },
+  "stage": "M7_M8",
+  "timestamp_utc": "2026-11-30T09:47:09.765302+00:00",
+  "total_wall_seconds": 71.62,
+  "wetlab_status": "EMPTY_CANDIDATE_FAMILY_NO_PROTOCOLS"
+}

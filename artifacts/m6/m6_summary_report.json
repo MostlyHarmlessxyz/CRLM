@@ -1,0 +1,39 @@
+{
+  "cohorts_evaluated": [
+    "E-MTAB-11536",
+    "GSE178318",
+    "GSE203608",
+    "GSE225857",
+    "GSE298084",
+    "GSE315534"
+  ],
+  "freeze_lock_sha256": "f32fa2bd7346e63259f937325c514358eaa50444887d3e16236e06ccd07f3f5a",
+  "freeze_lock_stage": "M5_FREEZE",
+  "gse225857_untraceable_codes_excluded_count": 1,
+  "gse315534_nonmet_crc_donors": [
+    "GSE315534::P4",
+    "GSE315534::P5",
+    "GSE315534::P6"
+  ],
+  "gse335552_strictly_excluded": true,
+  "m_cand": 0,
+  "n_adjudications": 0,
+  "n_c1_c3_comparisons": 18,
+  "n_c2_rows": 312,
+  "n_eight_dim_rows": 336,
+  "n_external_prediction_rows": 5280,
+  "n_frozen_lr_axes_scored": 0,
+  "n_task_b_common_rows": 42,
+  "peak_cpu_rss_mib": 8466.23,
+  "primary_external_bags_index_rel_path": "artifacts/m6_unsealed_staging/primary/m6_external_bags_index.parquet",
+  "primary_external_bags_index_sha256": "2225995c69a9546d55adb774476b53c6e4bbf66ab7d97a97e872c4179fff45fa",
+  "sandbox_info": {
+    "mode": "permission_fallback (bwrap probe failed (rc=1): bwrap: Can't mount proc on /newroot/proc: Permission denied)",
+    "repo_root": "/content/crlm_v2/m6_work",
+    "stage": "M6"
+  },
+  "schema_version": "2.7.0",
+  "stage": "M6",
+  "timestamp_utc": "2026-11-30T09:37:07.652774+00:00",
+  "total_wall_seconds": 923.48
+}

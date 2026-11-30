@@ -1,0 +1,1 @@
+candidate_id,program_id,lineage,bound_scope,subpop_enum,is_bound_scope,is_lineage_all,delta_prop_identically_zero,direction,panel_mode,mask_policy,cohort_id,donor_uid,state_PT,state_LM,state_NC,state_NL,signed_D_T,signed_D_N,is_state_tumor_pair,is_state_quartet,prop_PT,prop_LM,prop_NC,prop_NL,delta_prop_LM_minus_PT,delta_prop_NL_minus_NC,scientific_boundary_note

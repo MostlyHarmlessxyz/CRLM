@@ -1,0 +1,12 @@
+{
+  "cohort_scope": "EXT_E1_POOLED",
+  "fdr_threshold": 0.05,
+  "n_estimable_axes": 0,
+  "n_frozen_axes": 0,
+  "n_significant_fdr05": 0,
+  "note": "Frozen M5 L-R family is empty (0 axes); delivered compliant empty-family report without post-hoc axis fabrication.",
+  "schema_version": "2.7.0",
+  "single_lib_fallback_prohibited_in_main": true,
+  "status": "EMPTY_FROZEN_LR_FAMILY",
+  "valid_formal_result": true
+}

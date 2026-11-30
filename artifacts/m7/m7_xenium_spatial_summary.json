@@ -1,0 +1,111 @@
+{
+  "n_disjoint_rows": 0,
+  "n_disjoint_significant_fdr05": 0,
+  "n_disjoint_slide_axis_tests": 0,
+  "n_disjoint_unique_axes_tested": 0,
+  "n_frozen_axes_evaluated": 0,
+  "n_homotypic_ring_rows": 0,
+  "n_perm_spatial": 1000,
+  "n_slides_loaded": 4,
+  "proxy_mask_disclaimer": "Occupancy verified strictly via 15 um coarse cell-occupancy proxy mask (cell_occupancy_proxy_mask_15um); does NOT claim absence of microscopic necrosis/empty voids without co-registered H&E/IMC histology masks.",
+  "proxy_mask_name": "cell_occupancy_proxy_mask_15um",
+  "roi_partitions": {
+    "GSM9815454_tumor1_M242T": {
+      "acta2_measured": true,
+      "disclosure_note": "EPCAM+_epithelial_enriched named strictly by measured EPCAM marker status.",
+      "epcam_measured": true,
+      "epcam_region_label": "EPCAM+_epithelial_enriched",
+      "hepatocyte_markers_measured": {
+        "ALB": false,
+        "ASGR1": false,
+        "TTR": false
+      },
+      "hepatocyte_roi_status": "UNESTIMABLE_NO_MARKERS",
+      "n_cells_qc_pass": 80025,
+      "n_cells_total": 80036,
+      "n_epcam_pos": 1340,
+      "n_genes": 462,
+      "n_hepatocyte_markers_measured": 0,
+      "n_other": 72284,
+      "n_stromal": 6401,
+      "normal_cholangiocyte_epcam_disclosure": false,
+      "slide_id": "GSM9815454_tumor1_M242T",
+      "stromal_region_label": "EPCAM-_ACTA2+_stromal_enriched",
+      "tissue_type": "LM",
+      "was_reordered_to_align": false
+    },
+    "GSM9815455_tumor2_M131T": {
+      "acta2_measured": true,
+      "disclosure_note": "EPCAM+_epithelial_enriched named strictly by measured EPCAM marker status.",
+      "epcam_measured": true,
+      "epcam_region_label": "EPCAM+_epithelial_enriched",
+      "hepatocyte_markers_measured": {
+        "ALB": false,
+        "ASGR1": false,
+        "TTR": false
+      },
+      "hepatocyte_roi_status": "UNESTIMABLE_NO_MARKERS",
+      "n_cells_qc_pass": 165992,
+      "n_cells_total": 166860,
+      "n_epcam_pos": 95036,
+      "n_genes": 462,
+      "n_hepatocyte_markers_measured": 0,
+      "n_other": 65393,
+      "n_stromal": 5563,
+      "normal_cholangiocyte_epcam_disclosure": false,
+      "slide_id": "GSM9815455_tumor2_M131T",
+      "stromal_region_label": "EPCAM-_ACTA2+_stromal_enriched",
+      "tissue_type": "LM",
+      "was_reordered_to_align": false
+    },
+    "GSM9815456_tumor3_M397T": {
+      "acta2_measured": true,
+      "disclosure_note": "EPCAM+_epithelial_enriched named strictly by measured EPCAM marker status.",
+      "epcam_measured": true,
+      "epcam_region_label": "EPCAM+_epithelial_enriched",
+      "hepatocyte_markers_measured": {
+        "ALB": false,
+        "ASGR1": false,
+        "TTR": false
+      },
+      "hepatocyte_roi_status": "UNESTIMABLE_NO_MARKERS",
+      "n_cells_qc_pass": 213210,
+      "n_cells_total": 213319,
+      "n_epcam_pos": 120724,
+      "n_genes": 319,
+      "n_hepatocyte_markers_measured": 0,
+      "n_other": 32155,
+      "n_stromal": 60331,
+      "normal_cholangiocyte_epcam_disclosure": false,
+      "slide_id": "GSM9815456_tumor3_M397T",
+      "stromal_region_label": "EPCAM-_ACTA2+_stromal_enriched",
+      "tissue_type": "LM",
+      "was_reordered_to_align": false
+    },
+    "GSM9815457_AdjNormal_M131N": {
+      "acta2_measured": true,
+      "disclosure_note": "Adjacent normal liver (M131N / NL) natively expresses EPCAM in normal cholangiocytes/biliary epithelium; EPCAM+_epithelial_enriched MUST NOT be interpreted as tumor epithelium.",
+      "epcam_measured": true,
+      "epcam_region_label": "EPCAM+_epithelial_enriched",
+      "hepatocyte_markers_measured": {
+        "ALB": false,
+        "ASGR1": false,
+        "TTR": false
+      },
+      "hepatocyte_roi_status": "UNESTIMABLE_NO_MARKERS",
+      "n_cells_qc_pass": 176990,
+      "n_cells_total": 186496,
+      "n_epcam_pos": 760,
+      "n_genes": 462,
+      "n_hepatocyte_markers_measured": 0,
+      "n_other": 175146,
+      "n_stromal": 1084,
+      "normal_cholangiocyte_epcam_disclosure": true,
+      "slide_id": "GSM9815457_AdjNormal_M131N",
+      "stromal_region_label": "EPCAM-_ACTA2+_stromal_enriched",
+      "tissue_type": "NL",
+      "was_reordered_to_align": false
+    }
+  },
+  "schema_version": "2.7.0"
+}

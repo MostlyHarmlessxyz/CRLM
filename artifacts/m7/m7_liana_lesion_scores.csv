@@ -1,0 +1,1 @@
+axis_id,cohort_id,donor_uid,tissue_type,lesion_uid,library_uid,n_libraries_in_lesion,n_libraries_ok,sender_subpop,receiver_subpop,status,score,ligand_min_mean_cp10k,receptor_min_mean_cp10k,n_sender_cells,n_receiver_cells,n_denom_genes,n_missing_denom_genes,used_single_lib_fallback

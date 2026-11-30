@@ -101,6 +101,40 @@ def sha256_file(path: Path) -> str:
     return h.hexdigest()
 
 
+_FileVersion = tuple[int, int, int, int, int]
+_DigestCache = dict[Path, tuple[_FileVersion, str]]
+_ReadAuthorizations = dict[tuple[str, Path], _FileVersion]
+
+
+def _file_version(info: os.stat_result) -> _FileVersion:
+    return info.st_dev, info.st_ino, info.st_size, info.st_mtime_ns, info.st_ctime_ns
+
+
+def _file_size_and_digest(path: Path, cache: _DigestCache) -> tuple[int, str]:
+    info = path.stat()
+    version = _file_version(info)
+    entry = cache.get(path)
+    if entry is None or entry[0] != version:
+        entry = (version, sha256_file(path))
+        cache[path] = entry
+    return info.st_size, entry[1]
+
+
+def _authorize_provenance_read(
+    path: Path, stage: str, root: Path, authorizations: _ReadAuthorizations,
+) -> None:
+    try:
+        version = _file_version(path.stat())
+    except (FileNotFoundError, NotADirectoryError):
+        version = None
+    key = (stage, path)
+    if version is not None and authorizations.get(key) == version:
+        return
+    validate_path_access(path, stage=stage, mode="r", repo_root=root, compute_sha256=False)
+    if version is not None:
+        authorizations[key] = version
+
+
 def _rel_posix(path: Path, root: Path) -> str:
     return path.resolve().relative_to(root.resolve()).as_posix()
 
@@ -308,6 +342,8 @@ class ProvenanceDAG:
         self.schema_version = "2.7.0"
         self.nodes: Dict[str, Dict[str, Any]] = {}
         self._dirty_keys: Set[str] = set()
+        self._input_digests: _DigestCache = {}
+        self._input_authorizations: _ReadAuthorizations = {}
         if self.dag_path.is_file():
             self.load()
 
@@ -355,13 +391,7 @@ class ProvenanceDAG:
         for inp in inputs:
             abs_inp = inp.resolve()
             _rel_posix(abs_inp, self.repo_root)
-            validate_path_access(
-                abs_inp,
-                stage=stage,
-                mode="r",
-                repo_root=self.repo_root,
-                compute_sha256=False,
-            )
+            _authorize_provenance_read(abs_inp, stage, self.repo_root, self._input_authorizations)
             if not abs_inp.is_file():
                 raise FileNotFoundError(f"Cannot record non-existent input: {abs_inp}")
             resolved_inputs.append(abs_inp)
@@ -381,11 +411,12 @@ class ProvenanceDAG:
             rel_inp = _rel_posix(abs_inp, self.repo_root)
             if rel_inp == rel_art:
                 raise ValueError(f"Self-referential provenance cycle on {rel_art}")
+            size, digest = _file_size_and_digest(abs_inp, self._input_digests)
             input_entries.append(
                 {
                     "path": rel_inp,
-                    "sha256": sha256_file(abs_inp),
-                    "size_bytes": abs_inp.stat().st_size,
+                    "sha256": digest,
+                    "size_bytes": size,
                 }
             )
 
@@ -448,6 +479,7 @@ class ProvenanceDAG:
                 # Commit in-memory state & clear dirty keys ONLY after atomic os.replace() succeeds
                 self.nodes = sorted_nodes
                 self._dirty_keys.clear()
+                self._input_authorizations.clear()
             finally:
                 fcntl.flock(lock_fh.fileno(), fcntl.LOCK_UN)
 
@@ -558,18 +590,14 @@ def verify_v2_integrity(
     verified_nodes = 0
     verified_inputs = 0
     skipped_nodes = 0
+    digests: _DigestCache = {}
+    authorizations: _ReadAuthorizations = {}
 
     def _guard_read(abs_target: Path, rel_label: str) -> bool:
         if firewall_stage is None:
             return True
         try:
-            validate_path_access(
-                abs_target,
-                stage=firewall_stage,
-                mode="r",
-                repo_root=root,
-                compute_sha256=False,
-            )
+            _authorize_provenance_read(abs_target, firewall_stage, root, authorizations)
             return True
         except FirewallViolationError as exc:
             issues.append(
@@ -600,9 +628,8 @@ def verify_v2_integrity(
             )
             continue
 
-        actual_size = abs_path.stat().st_size
+        actual_size, actual_sha = _file_size_and_digest(abs_path, digests)
         expected_size = node.get("size_bytes")
-        actual_sha = sha256_file(abs_path)
         expected_sha = node.get("sha256")
 
         if expected_sha != actual_sha:
@@ -649,7 +676,7 @@ def verify_v2_integrity(
                     )
                 )
                 continue
-            inp_sha_actual = sha256_file(inp_abs)
+            _, inp_sha_actual = _file_size_and_digest(inp_abs, digests)
             if inp_sha_recorded != inp_sha_actual:
                 issues.append(
                     IntegrityIssue(

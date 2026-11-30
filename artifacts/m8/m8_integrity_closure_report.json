@@ -1,0 +1,26 @@
+{
+  "ast_hygiene_ok": true,
+  "dag_ok": true,
+  "freeze_lock_ok": true,
+  "freeze_lock_stage": "M5_FREEZE",
+  "issues": [],
+  "m0_audit_ok": true,
+  "n_figures_generated": 2,
+  "n_issues": 0,
+  "n_ledger_keys_verified": 70,
+  "n_markdown_bindings_verified": 141,
+  "n_tables_generated": 5,
+  "ok": true,
+  "report_binding_ok": true,
+  "sandbox_info": {
+    "mode": "bwrap",
+    "repo_root": "/home/mostly_harmless/Projects/CRLM",
+    "stage": "M7_M8"
+  },
+  "schema_version": "2.7.0",
+  "stage_m7_m8_tests_ok": true,
+  "timestamp_utc": "2026-11-30T09:52:44.144293+00:00",
+  "total_wall_seconds": 291.0,
+  "verified_dag_inputs": 203871,
+  "verified_dag_nodes": 1723
+}

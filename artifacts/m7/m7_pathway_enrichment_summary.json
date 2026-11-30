@@ -1,0 +1,35 @@
+{
+  "evidence_layer": "DEV_BIOLOGICAL_ANNOTATION",
+  "explicit_background_size": 18906,
+  "fdr_threshold": 0.05,
+  "n_candidates_evaluated": 0,
+  "n_gsea_rows": 26883,
+  "n_gsea_significant_fdr05": 0,
+  "n_ora_rows": 53766,
+  "n_ora_significant_fdr05": 583,
+  "n_perm": 10000,
+  "schema_version": "2.7.0",
+  "verified_ontologies": {
+    "msigdb_gobp": {
+      "local_rel_path": "configs/ontologies/c5.go.bp.v2024.1.Hs.symbols.gmt",
+      "n_gene_sets_raw": 7608,
+      "name": "MSigDB C5 GO Biological Process (Human)",
+      "sha256": "71df041c352cc810c11847db328bb94925c5448a009f310d224f2e8baa60b792",
+      "version": "v2024.1.Hs"
+    },
+    "msigdb_hallmark": {
+      "local_rel_path": "configs/ontologies/h.all.v2024.1.Hs.symbols.gmt",
+      "n_gene_sets_raw": 50,
+      "name": "MSigDB Hallmark Gene Sets (Human)",
+      "sha256": "ee2463540042078bfa3f67828e1e223bb354446d9fbb4d22845866835ba5c772",
+      "version": "v2024.1.Hs"
+    },
+    "msigdb_reactome": {
+      "local_rel_path": "configs/ontologies/c2.cp.reactome.v2024.1.Hs.symbols.gmt",
+      "n_gene_sets_raw": 1736,
+      "name": "MSigDB C2 CP Reactome Gene Sets (Human)",
+      "sha256": "9ea1b5e656597daf423e41c5ebcaa9892bfedf3292fff768605d7b0d5e5e9703",
+      "version": "v2024.1.Hs"
+    }
+  }
+}

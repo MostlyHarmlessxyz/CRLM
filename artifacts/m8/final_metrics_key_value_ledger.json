@@ -1,0 +1,1490 @@
+{
+  "binding_syntax": "`{formatted}`<!-- @kv:{key} -->",
+  "entries": {
+    "config.all_dev_legacy_author_myeloid_quartets": {
+      "expected_narrative_occurrences": 1,
+      "expected_narrative_slots": [
+        {
+          "bullet_header": "Development Four-Tissue Sampling & Historical Reference Concentration (`GSE164522` vs `ALL_DEV`)",
+          "slot_index": 3
+        }
+      ],
+      "expected_total_occurrences": 2,
+      "formatted": "6",
+      "key": "config.all_dev_legacy_author_myeloid_quartets",
+      "source_artifact": "docs/v2_plan/00_master_specification.md",
+      "source_locator": "spec:all_dev_historical_author_myeloid_quartets",
+      "source_sha256": "6e9f4004c1687cbdb42f55f942ae3954cdffa7a2a349f21c4a51dda8d1335fc1",
+      "stage": "M0",
+      "value": 6
+    },
+    "config.all_dev_sampling_quartet_donors": {
+      "expected_narrative_occurrences": 1,
+      "expected_narrative_slots": [
+        {
+          "bullet_header": "Development Four-Tissue Sampling & Historical Reference Concentration (`GSE164522` vs `ALL_DEV`)",
+          "slot_index": 1
+        }
+      ],
+      "expected_total_occurrences": 2,
+      "formatted": "11",
+      "key": "config.all_dev_sampling_quartet_donors",
+      "source_artifact": "configs/datasets_v2.yaml",
+      "source_locator": "yaml_sum:cohorts.GSE164522.clinical_ceilings.n_quartet_donors+cohorts.GSE245552.clinical_ceilings.n_quartet_donors",
+      "source_sha256": "edd7c4cc0969345f8f0f9f71607af54eace972b03e9bfb70f9ca8c959798b95a",
+      "stage": "M0",
+      "value": 11
+    },
+    "config.gse164522_legacy_author_myeloid_quartets": {
+      "expected_narrative_occurrences": 1,
+      "expected_narrative_slots": [
+        {
+          "bullet_header": "Development Four-Tissue Sampling & Historical Reference Concentration (`GSE164522` vs `ALL_DEV`)",
+          "slot_index": 2
+        }
+      ],
+      "expected_total_occurrences": 2,
+      "formatted": "5",
+      "key": "config.gse164522_legacy_author_myeloid_quartets",
+      "source_artifact": "configs/datasets_v2.yaml",
+      "source_locator": "yaml:cohorts.GSE164522.clinical_ceilings.legacy_author_label_ge50_reference_only.quartets.Myeloid",
+      "source_sha256": "edd7c4cc0969345f8f0f9f71607af54eace972b03e9bfb70f9ca8c959798b95a",
+      "stage": "M0",
+      "value": 5
+    },
+    "config.gse164522_sampling_quartet_donors": {
+      "expected_narrative_occurrences": 1,
+      "expected_narrative_slots": [
+        {
+          "bullet_header": "Development Four-Tissue Sampling & Historical Reference Concentration (`GSE164522` vs `ALL_DEV`)",
+          "slot_index": 0
+        }
+      ],
+      "expected_total_occurrences": 2,
+      "formatted": "10",
+      "key": "config.gse164522_sampling_quartet_donors",
+      "source_artifact": "configs/datasets_v2.yaml",
+      "source_locator": "yaml:cohorts.GSE164522.clinical_ceilings.n_quartet_donors",
+      "source_sha256": "edd7c4cc0969345f8f0f9f71607af54eace972b03e9bfb70f9ca8c959798b95a",
+      "stage": "M0",
+      "value": 10
+    },
+    "config.n_cohorts": {
+      "expected_narrative_occurrences": 1,
+      "expected_narrative_slots": [
+        {
+          "bullet_header": "Configured Cohorts (`datasets_v2.yaml`)",
+          "slot_index": 0
+        }
+      ],
+      "expected_total_occurrences": 2,
+      "formatted": "9",
+      "key": "config.n_cohorts",
+      "source_artifact": "configs/datasets_v2.yaml",
+      "source_locator": "yaml_len:cohorts",
+      "source_sha256": "edd7c4cc0969345f8f0f9f71607af54eace972b03e9bfb70f9ca8c959798b95a",
+      "stage": "M0",
+      "value": 9
+    },
+    "m0.ext_e1_combined_n_pair_max": {
+      "expected_narrative_occurrences": 1,
+      "expected_narrative_slots": [
+        {
+          "bullet_header": "M0 Ext-E1 Combined Max Tumor Pairs",
+          "slot_index": 0
+        }
+      ],
+      "expected_total_occurrences": 2,
+      "formatted": "9",
+      "key": "m0.ext_e1_combined_n_pair_max",
+      "source_artifact": "artifacts/m0/external_feasibility_gate.json",
+      "source_locator": "json:gate_decision.verified_ceilings.ext_e1_combined_n_pair_max",
+      "source_sha256": "f48b22de51d0c211cb96f0f2cbbd99eb0b267e800572675ab28a2280e911f9c3",
+      "stage": "M0",
+      "value": 9
+    },
+    "m0.ext_e1_combined_n_quartet_max": {
+      "expected_narrative_occurrences": 1,
+      "expected_narrative_slots": [
+        {
+          "bullet_header": "M0 Ext-E1 Combined Max Quartets",
+          "slot_index": 0
+        }
+      ],
+      "expected_total_occurrences": 2,
+      "formatted": "5",
+      "key": "m0.ext_e1_combined_n_quartet_max",
+      "source_artifact": "artifacts/m0/external_feasibility_gate.json",
+      "source_locator": "json:gate_decision.verified_ceilings.ext_e1_combined_n_quartet_max",
+      "source_sha256": "f48b22de51d0c211cb96f0f2cbbd99eb0b267e800572675ab28a2280e911f9c3",
+      "stage": "M0",
+      "value": 5
+    },
+    "m0.level1_structurally_reachable": {
+      "expected_narrative_occurrences": 1,
+      "expected_narrative_slots": [
+        {
+          "bullet_header": "M0 Level-1 Structurally Reachable",
+          "slot_index": 0
+        }
+      ],
+      "expected_total_occurrences": 2,
+      "formatted": "true",
+      "key": "m0.level1_structurally_reachable",
+      "source_artifact": "artifacts/m0/external_feasibility_gate.json",
+      "source_locator": "json:gate_decision.level1_structurally_reachable",
+      "source_sha256": "f48b22de51d0c211cb96f0f2cbbd99eb0b267e800572675ab28a2280e911f9c3",
+      "stage": "M0",
+      "value": true
+    },
+    "m0.pascient_status": {
+      "expected_narrative_occurrences": 1,
+      "expected_narrative_slots": [
+        {
+          "bullet_header": "PaSCient Public Weight Availability",
+          "slot_index": 0
+        }
+      ],
+      "expected_total_occurrences": 2,
+      "formatted": "UNAVAILABLE_AUTHOR_GATED",
+      "key": "m0.pascient_status",
+      "source_artifact": "artifacts/m0/pascient_availability.json",
+      "source_locator": "json:status",
+      "source_sha256": "61b3c3e04dd4c38bdff633d374bddef7b6028e2b93fe874d4e26a4122e7cfb1b",
+      "stage": "M0",
+      "value": "UNAVAILABLE_AUTHOR_GATED"
+    },
+    "m0.recommended_route": {
+      "expected_narrative_occurrences": 1,
+      "expected_narrative_slots": [
+        {
+          "bullet_header": "M0 External Feasibility Route",
+          "slot_index": 0
+        }
+      ],
+      "expected_total_occurrences": 2,
+      "formatted": "DUAL_SOURCE_FEASIBLE",
+      "key": "m0.recommended_route",
+      "source_artifact": "artifacts/m0/external_feasibility_gate.json",
+      "source_locator": "json:gate_decision.recommended_route",
+      "source_sha256": "f48b22de51d0c211cb96f0f2cbbd99eb0b267e800572675ab28a2280e911f9c3",
+      "stage": "M0",
+      "value": "DUAL_SOURCE_FEASIBLE"
+    },
+    "m1.n_dev_donors": {
+      "expected_narrative_occurrences": 1,
+      "expected_narrative_slots": [
+        {
+          "bullet_header": "M1 Development Donors / Libraries",
+          "slot_index": 0
+        }
+      ],
+      "expected_total_occurrences": 2,
+      "formatted": "26",
+      "key": "m1.n_dev_donors",
+      "source_artifact": "artifacts/m1/donor_splits.json",
+      "source_locator": "json:n_donors_total",
+      "source_sha256": "8aaac88820ebdc0eb56cefe3f5287180f378291bfe505c10dfa66b23510dd631",
+      "stage": "M1_M2",
+      "value": 26
+    },
+    "m1.n_dev_libraries": {
+      "expected_narrative_occurrences": 1,
+      "expected_narrative_slots": [
+        {
+          "bullet_header": "M1 Development Donors / Libraries",
+          "slot_index": 1
+        }
+      ],
+      "expected_total_occurrences": 2,
+      "formatted": "81",
+      "key": "m1.n_dev_libraries",
+      "source_artifact": "artifacts/m1/donor_splits.json",
+      "source_locator": "json:n_libraries_total",
+      "source_sha256": "8aaac88820ebdc0eb56cefe3f5287180f378291bfe505c10dfa66b23510dd631",
+      "stage": "M1_M2",
+      "value": 81
+    },
+    "m1.n_dev_quartets_clinical": {
+      "expected_narrative_occurrences": 1,
+      "expected_narrative_slots": [
+        {
+          "bullet_header": "M1 Development Clinical Tumor Pairs / Quartets",
+          "slot_index": 1
+        }
+      ],
+      "expected_total_occurrences": 2,
+      "formatted": "11",
+      "key": "m1.n_dev_quartets_clinical",
+      "source_artifact": "artifacts/m1/donor_splits.json",
+      "source_locator": "json:sampling_counts_all_dev.n_Q",
+      "source_sha256": "8aaac88820ebdc0eb56cefe3f5287180f378291bfe505c10dfa66b23510dd631",
+      "stage": "M1_M2",
+      "value": 11
+    },
+    "m1.n_dev_tumor_pairs": {
+      "expected_narrative_occurrences": 1,
+      "expected_narrative_slots": [
+        {
+          "bullet_header": "M1 Development Clinical Tumor Pairs / Quartets",
+          "slot_index": 0
+        }
+      ],
+      "expected_total_occurrences": 2,
+      "formatted": "23",
+      "key": "m1.n_dev_tumor_pairs",
+      "source_artifact": "artifacts/m1/donor_splits.json",
+      "source_locator": "json:sampling_counts_all_dev.n_P_tum",
+      "source_sha256": "8aaac88820ebdc0eb56cefe3f5287180f378291bfe505c10dfa66b23510dd631",
+      "stage": "M1_M2",
+      "value": 23
+    },
+    "m2.b_plasma.all_dev_n_pair": {
+      "expected_narrative_occurrences": 1,
+      "expected_narrative_slots": [
+        {
+          "bullet_header": "M2 Current Frozen Kleene Gate Quartet Eligibility (`GSE164522_ONLY` vs `ALL_DEV`)",
+          "slot_index": 8
+        }
+      ],
+      "expected_total_occurrences": 2,
+      "formatted": "18",
+      "key": "m2.b_plasma.all_dev_n_pair",
+      "source_artifact": "artifacts/m2/donor_pair_quartet_counts.csv",
+      "source_locator": "csv_lookup:protocol=ALL_DEV&partition=all&lineage=B_Plasma:n_P_tum",
+      "source_sha256": "fa958aa58cdf8f4a1eac8b9709d1974d5902614df94c61560e697ec8b50415ab",
+      "stage": "M1_M2",
+      "value": 18
+    },
+    "m2.b_plasma.all_dev_n_quartet": {
+      "expected_narrative_occurrences": 1,
+      "expected_narrative_slots": [
+        {
+          "bullet_header": "M2 Current Frozen Kleene Gate Quartet Eligibility (`GSE164522_ONLY` vs `ALL_DEV`)",
+          "slot_index": 7
+        }
+      ],
+      "expected_total_occurrences": 2,
+      "formatted": "9",
+      "key": "m2.b_plasma.all_dev_n_quartet",
+      "source_artifact": "artifacts/m2/donor_pair_quartet_counts.csv",
+      "source_locator": "csv_lookup:protocol=ALL_DEV&partition=all&lineage=B_Plasma:n_Q",
+      "source_sha256": "fa958aa58cdf8f4a1eac8b9709d1974d5902614df94c61560e697ec8b50415ab",
+      "stage": "M1_M2",
+      "value": 9
+    },
+    "m2.b_plasma.gse164522_n_quartet": {
+      "expected_narrative_occurrences": 1,
+      "expected_narrative_slots": [
+        {
+          "bullet_header": "M2 Current Frozen Kleene Gate Quartet Eligibility (`GSE164522_ONLY` vs `ALL_DEV`)",
+          "slot_index": 6
+        }
+      ],
+      "expected_total_occurrences": 2,
+      "formatted": "9",
+      "key": "m2.b_plasma.gse164522_n_quartet",
+      "source_artifact": "artifacts/m2/donor_pair_quartet_counts.csv",
+      "source_locator": "csv_lookup:protocol=GSE164522_ONLY&partition=all&lineage=B_Plasma:n_Q",
+      "source_sha256": "fa958aa58cdf8f4a1eac8b9709d1974d5902614df94c61560e697ec8b50415ab",
+      "stage": "M1_M2",
+      "value": 9
+    },
+    "m2.myeloid.all_dev_n_pair": {
+      "expected_narrative_occurrences": 1,
+      "expected_narrative_slots": [
+        {
+          "bullet_header": "M2 Current Frozen Kleene Gate Quartet Eligibility (`GSE164522_ONLY` vs `ALL_DEV`)",
+          "slot_index": 5
+        }
+      ],
+      "expected_total_occurrences": 2,
+      "formatted": "19",
+      "key": "m2.myeloid.all_dev_n_pair",
+      "source_artifact": "artifacts/m2/donor_pair_quartet_counts.csv",
+      "source_locator": "csv_lookup:protocol=ALL_DEV&partition=all&lineage=Myeloid:n_P_tum",
+      "source_sha256": "fa958aa58cdf8f4a1eac8b9709d1974d5902614df94c61560e697ec8b50415ab",
+      "stage": "M1_M2",
+      "value": 19
+    },
+    "m2.myeloid.all_dev_n_quartet": {
+      "expected_narrative_occurrences": 1,
+      "expected_narrative_slots": [
+        {
+          "bullet_header": "M2 Current Frozen Kleene Gate Quartet Eligibility (`GSE164522_ONLY` vs `ALL_DEV`)",
+          "slot_index": 4
+        }
+      ],
+      "expected_total_occurrences": 2,
+      "formatted": "6",
+      "key": "m2.myeloid.all_dev_n_quartet",
+      "source_artifact": "artifacts/m2/donor_pair_quartet_counts.csv",
+      "source_locator": "csv_lookup:protocol=ALL_DEV&partition=all&lineage=Myeloid:n_Q",
+      "source_sha256": "fa958aa58cdf8f4a1eac8b9709d1974d5902614df94c61560e697ec8b50415ab",
+      "stage": "M1_M2",
+      "value": 6
+    },
+    "m2.myeloid.gse164522_n_quartet": {
+      "expected_narrative_occurrences": 1,
+      "expected_narrative_slots": [
+        {
+          "bullet_header": "M2 Current Frozen Kleene Gate Quartet Eligibility (`GSE164522_ONLY` vs `ALL_DEV`)",
+          "slot_index": 3
+        }
+      ],
+      "expected_total_occurrences": 2,
+      "formatted": "5",
+      "key": "m2.myeloid.gse164522_n_quartet",
+      "source_artifact": "artifacts/m2/donor_pair_quartet_counts.csv",
+      "source_locator": "csv_lookup:protocol=GSE164522_ONLY&partition=all&lineage=Myeloid:n_Q",
+      "source_sha256": "fa958aa58cdf8f4a1eac8b9709d1974d5902614df94c61560e697ec8b50415ab",
+      "stage": "M1_M2",
+      "value": 5
+    },
+    "m2.tnk.all_dev_n_pair": {
+      "expected_narrative_occurrences": 1,
+      "expected_narrative_slots": [
+        {
+          "bullet_header": "M2 Current Frozen Kleene Gate Quartet Eligibility (`GSE164522_ONLY` vs `ALL_DEV`)",
+          "slot_index": 2
+        }
+      ],
+      "expected_total_occurrences": 2,
+      "formatted": "23",
+      "key": "m2.tnk.all_dev_n_pair",
+      "source_artifact": "artifacts/m2/donor_pair_quartet_counts.csv",
+      "source_locator": "csv_lookup:protocol=ALL_DEV&partition=all&lineage=T_NK:n_P_tum",
+      "source_sha256": "fa958aa58cdf8f4a1eac8b9709d1974d5902614df94c61560e697ec8b50415ab",
+      "stage": "M1_M2",
+      "value": 23
+    },
+    "m2.tnk.all_dev_n_quartet": {
+      "expected_narrative_occurrences": 1,
+      "expected_narrative_slots": [
+        {
+          "bullet_header": "M2 Current Frozen Kleene Gate Quartet Eligibility (`GSE164522_ONLY` vs `ALL_DEV`)",
+          "slot_index": 1
+        }
+      ],
+      "expected_total_occurrences": 2,
+      "formatted": "11",
+      "key": "m2.tnk.all_dev_n_quartet",
+      "source_artifact": "artifacts/m2/donor_pair_quartet_counts.csv",
+      "source_locator": "csv_lookup:protocol=ALL_DEV&partition=all&lineage=T_NK:n_Q",
+      "source_sha256": "fa958aa58cdf8f4a1eac8b9709d1974d5902614df94c61560e697ec8b50415ab",
+      "stage": "M1_M2",
+      "value": 11
+    },
+    "m2.tnk.gse164522_n_quartet": {
+      "expected_narrative_occurrences": 1,
+      "expected_narrative_slots": [
+        {
+          "bullet_header": "M2 Current Frozen Kleene Gate Quartet Eligibility (`GSE164522_ONLY` vs `ALL_DEV`)",
+          "slot_index": 0
+        }
+      ],
+      "expected_total_occurrences": 2,
+      "formatted": "10",
+      "key": "m2.tnk.gse164522_n_quartet",
+      "source_artifact": "artifacts/m2/donor_pair_quartet_counts.csv",
+      "source_locator": "csv_lookup:protocol=GSE164522_ONLY&partition=all&lineage=T_NK:n_Q",
+      "source_sha256": "fa958aa58cdf8f4a1eac8b9709d1974d5902614df94c61560e697ec8b50415ab",
+      "stage": "M1_M2",
+      "value": 10
+    },
+    "m3.bound.b_plasma": {
+      "expected_narrative_occurrences": 1,
+      "expected_narrative_slots": [
+        {
+          "bullet_header": "M3 Consensus Program Discovery",
+          "slot_index": 7
+        }
+      ],
+      "expected_total_occurrences": 2,
+      "formatted": "0",
+      "key": "m3.bound.b_plasma",
+      "source_artifact": "artifacts/m3/m3_summary_report.json",
+      "source_locator": "json:n_bound_programs_by_lineage.B_Plasma",
+      "source_sha256": "955c85c7216d15a9d315401781446429f4f72310e5e63bcc4d38a6495eed576f",
+      "stage": "M3",
+      "value": 0
+    },
+    "m3.bound.myeloid": {
+      "expected_narrative_occurrences": 1,
+      "expected_narrative_slots": [
+        {
+          "bullet_header": "M3 Consensus Program Discovery",
+          "slot_index": 6
+        }
+      ],
+      "expected_total_occurrences": 2,
+      "formatted": "0",
+      "key": "m3.bound.myeloid",
+      "source_artifact": "artifacts/m3/m3_summary_report.json",
+      "source_locator": "json:n_bound_programs_by_lineage.Myeloid",
+      "source_sha256": "955c85c7216d15a9d315401781446429f4f72310e5e63bcc4d38a6495eed576f",
+      "stage": "M3",
+      "value": 0
+    },
+    "m3.bound.tnk": {
+      "expected_narrative_occurrences": 1,
+      "expected_narrative_slots": [
+        {
+          "bullet_header": "M3 Consensus Program Discovery",
+          "slot_index": 5
+        }
+      ],
+      "expected_total_occurrences": 2,
+      "formatted": "0",
+      "key": "m3.bound.tnk",
+      "source_artifact": "artifacts/m3/m3_summary_report.json",
+      "source_locator": "json:n_bound_programs_by_lineage.T_NK",
+      "source_sha256": "955c85c7216d15a9d315401781446429f4f72310e5e63bcc4d38a6495eed576f",
+      "stage": "M3",
+      "value": 0
+    },
+    "m3.hk_panel_status": {
+      "expected_narrative_occurrences": 1,
+      "expected_narrative_slots": [
+        {
+          "bullet_header": "M3 Reference Housekeeping Panel Status",
+          "slot_index": 0
+        }
+      ],
+      "expected_total_occurrences": 2,
+      "formatted": "OK_HK200_AND_HK400",
+      "key": "m3.hk_panel_status",
+      "source_artifact": "artifacts/m3/m3_summary_report.json",
+      "source_locator": "json:hk_panel_status",
+      "source_sha256": "955c85c7216d15a9d315401781446429f4f72310e5e63bcc4d38a6495eed576f",
+      "stage": "M3",
+      "value": "OK_HK200_AND_HK400"
+    },
+    "m3.n_bound_programs_total": {
+      "expected_narrative_occurrences": 1,
+      "expected_narrative_slots": [
+        {
+          "bullet_header": "M3 Consensus Program Discovery",
+          "slot_index": 4
+        }
+      ],
+      "expected_total_occurrences": 2,
+      "formatted": "0",
+      "key": "m3.n_bound_programs_total",
+      "source_artifact": "artifacts/m3/m3_discovered_programs.json",
+      "source_locator": "json:n_bound_programs_total",
+      "source_sha256": "0cbbd7d18f047ba7745a885bcc89a5e56438b00739d639718a201cb515d810e2",
+      "stage": "M3",
+      "value": 0
+    },
+    "m3.n_hk200_genes": {
+      "expected_narrative_occurrences": 1,
+      "expected_narrative_slots": [
+        {
+          "bullet_header": "M3 Reference Housekeeping Panel Status",
+          "slot_index": 1
+        }
+      ],
+      "expected_total_occurrences": 2,
+      "formatted": "200",
+      "key": "m3.n_hk200_genes",
+      "source_artifact": "artifacts/m3/m3_summary_report.json",
+      "source_locator": "json:n_hk200_genes",
+      "source_sha256": "955c85c7216d15a9d315401781446429f4f72310e5e63bcc4d38a6495eed576f",
+      "stage": "M3",
+      "value": 200
+    },
+    "m3.n_stable_programs_total": {
+      "expected_narrative_occurrences": 1,
+      "expected_narrative_slots": [
+        {
+          "bullet_header": "M3 Consensus Program Discovery",
+          "slot_index": 0
+        }
+      ],
+      "expected_total_occurrences": 2,
+      "formatted": "14",
+      "key": "m3.n_stable_programs_total",
+      "source_artifact": "artifacts/m3/m3_discovered_programs.json",
+      "source_locator": "json:n_stable_programs_total",
+      "source_sha256": "0cbbd7d18f047ba7745a885bcc89a5e56438b00739d639718a201cb515d810e2",
+      "stage": "M3",
+      "value": 14
+    },
+    "m3.stable.b_plasma": {
+      "expected_narrative_occurrences": 1,
+      "expected_narrative_slots": [
+        {
+          "bullet_header": "M3 Consensus Program Discovery",
+          "slot_index": 3
+        }
+      ],
+      "expected_total_occurrences": 2,
+      "formatted": "4",
+      "key": "m3.stable.b_plasma",
+      "source_artifact": "artifacts/m3/m3_summary_report.json",
+      "source_locator": "json:n_stable_programs_by_lineage.B_Plasma",
+      "source_sha256": "955c85c7216d15a9d315401781446429f4f72310e5e63bcc4d38a6495eed576f",
+      "stage": "M3",
+      "value": 4
+    },
+    "m3.stable.myeloid": {
+      "expected_narrative_occurrences": 1,
+      "expected_narrative_slots": [
+        {
+          "bullet_header": "M3 Consensus Program Discovery",
+          "slot_index": 2
+        }
+      ],
+      "expected_total_occurrences": 2,
+      "formatted": "3",
+      "key": "m3.stable.myeloid",
+      "source_artifact": "artifacts/m3/m3_summary_report.json",
+      "source_locator": "json:n_stable_programs_by_lineage.Myeloid",
+      "source_sha256": "955c85c7216d15a9d315401781446429f4f72310e5e63bcc4d38a6495eed576f",
+      "stage": "M3",
+      "value": 3
+    },
+    "m3.stable.tnk": {
+      "expected_narrative_occurrences": 1,
+      "expected_narrative_slots": [
+        {
+          "bullet_header": "M3 Consensus Program Discovery",
+          "slot_index": 1
+        }
+      ],
+      "expected_total_occurrences": 2,
+      "formatted": "7",
+      "key": "m3.stable.tnk",
+      "source_artifact": "artifacts/m3/m3_summary_report.json",
+      "source_locator": "json:n_stable_programs_by_lineage.T_NK",
+      "source_sha256": "955c85c7216d15a9d315401781446429f4f72310e5e63bcc4d38a6495eed576f",
+      "stage": "M3",
+      "value": 7
+    },
+    "m4.tier1_n_outer_predictions": {
+      "expected_narrative_occurrences": 1,
+      "expected_narrative_slots": [
+        {
+          "bullet_header": "M4 Tier-1 Outer-Fold Predictions",
+          "slot_index": 0
+        }
+      ],
+      "expected_total_occurrences": 2,
+      "formatted": "4824",
+      "key": "m4.tier1_n_outer_predictions",
+      "source_artifact": "artifacts/m4/tier1/tier1_summary_report.json",
+      "source_locator": "json:n_outer_prediction_rows",
+      "source_sha256": "7d72690b6717cdb8221047172cec196ea359e07107037505f04f4e746cfb0101",
+      "stage": "M4_TIER0_TIER1",
+      "value": 4824
+    },
+    "m4.tier2_n_combined_predictions": {
+      "expected_narrative_occurrences": 1,
+      "expected_narrative_slots": [
+        {
+          "bullet_header": "M4 Tier-2 Combined Baseline Predictions",
+          "slot_index": 0
+        }
+      ],
+      "expected_total_occurrences": 2,
+      "formatted": "18705",
+      "key": "m4.tier2_n_combined_predictions",
+      "source_artifact": "artifacts/m4/tier2/tier2_summary_report.json",
+      "source_locator": "json:n_combined_prediction_rows",
+      "source_sha256": "5f9bed5efe47738935874457db1c8c7ab0fdced7dd3b18fab0fa05e56c553a75",
+      "stage": "M4_TIER2",
+      "value": 18705
+    },
+    "m5.freeze_lock_stage": {
+      "expected_narrative_occurrences": 1,
+      "expected_narrative_slots": [
+        {
+          "bullet_header": "M5 Freeze Lock Stage",
+          "slot_index": 0
+        }
+      ],
+      "expected_total_occurrences": 2,
+      "formatted": "M5_FREEZE",
+      "key": "m5.freeze_lock_stage",
+      "source_artifact": "artifacts/m5/FREEZE_LOCK.json",
+      "source_locator": "json:stage",
+      "source_sha256": "f32fa2bd7346e63259f937325c514358eaa50444887d3e16236e06ccd07f3f5a",
+      "stage": "M5_FREEZE",
+      "value": "M5_FREEZE"
+    },
+    "m5.m_cand": {
+      "expected_narrative_occurrences": 1,
+      "expected_narrative_slots": [
+        {
+          "bullet_header": "M5 Nominated Candidate Family Size (`M_cand`)",
+          "slot_index": 0
+        }
+      ],
+      "expected_total_occurrences": 2,
+      "formatted": "0",
+      "key": "m5.m_cand",
+      "source_artifact": "artifacts/m5/nominated_candidates.json",
+      "source_locator": "json_len:candidates",
+      "source_sha256": "8603091c6e0972329697b06286265c4d00d1ea9d72678f671e5012ab3d7d2f13",
+      "stage": "M5_FREEZE",
+      "value": 0
+    },
+    "m5.n_frozen_artifacts": {
+      "expected_narrative_occurrences": 1,
+      "expected_narrative_slots": [
+        {
+          "bullet_header": "M5 Frozen Artifact Digests Locked",
+          "slot_index": 0
+        }
+      ],
+      "expected_total_occurrences": 2,
+      "formatted": "420",
+      "key": "m5.n_frozen_artifacts",
+      "source_artifact": "artifacts/m5/FREEZE_LOCK.json",
+      "source_locator": "json_len:frozen_artifact_sha256",
+      "source_sha256": "f32fa2bd7346e63259f937325c514358eaa50444887d3e16236e06ccd07f3f5a",
+      "stage": "M5_FREEZE",
+      "value": 420
+    },
+    "m5.n_frozen_lr_axes": {
+      "expected_narrative_occurrences": 1,
+      "expected_narrative_slots": [
+        {
+          "bullet_header": "M5 Frozen L-R Family Size (`|F_LR|`)",
+          "slot_index": 0
+        }
+      ],
+      "expected_total_occurrences": 2,
+      "formatted": "0",
+      "key": "m5.n_frozen_lr_axes",
+      "source_artifact": "artifacts/m5/frozen_lr_family.json",
+      "source_locator": "json_len:axes",
+      "source_sha256": "b398c49dc8e90c82fee36419a276ef7ae9c8110e7f1fa2e2e5709322b4bcab06",
+      "stage": "M5_FREEZE",
+      "value": 0
+    },
+    "m6.eight_dim_n_rows": {
+      "expected_narrative_occurrences": 1,
+      "expected_narrative_slots": [
+        {
+          "bullet_header": "M6 Eight-Dimension Metric Rows",
+          "slot_index": 0
+        }
+      ],
+      "expected_total_occurrences": 2,
+      "formatted": "336",
+      "key": "m6.eight_dim_n_rows",
+      "source_artifact": "artifacts/m6/m6_eight_dim_metrics.csv",
+      "source_locator": "csv_nrows",
+      "source_sha256": "daa5879193893ce192b2c32912f2d6055213c8e7cc6025b18d0c3cd7422060c0",
+      "stage": "M6",
+      "value": 336
+    },
+    "m6.gse335552_strictly_excluded": {
+      "expected_narrative_occurrences": 1,
+      "expected_narrative_slots": [
+        {
+          "bullet_header": "M6 Spatial Cohort `GSE335552` Strictly Excluded",
+          "slot_index": 0
+        }
+      ],
+      "expected_total_occurrences": 2,
+      "formatted": "true",
+      "key": "m6.gse335552_strictly_excluded",
+      "source_artifact": "artifacts/m6/m6_summary_report.json",
+      "source_locator": "json:gse335552_strictly_excluded",
+      "source_sha256": "d3694fc7dfc90aed62d1079668d6ac1649c715d703c8277a5f23b8d4aea0bad3",
+      "stage": "M6",
+      "value": true
+    },
+    "m6.n_adjudications": {
+      "expected_narrative_occurrences": 1,
+      "expected_narrative_slots": [
+        {
+          "bullet_header": "M6 External Adjudications Completed",
+          "slot_index": 0
+        }
+      ],
+      "expected_total_occurrences": 2,
+      "formatted": "0",
+      "key": "m6.n_adjudications",
+      "source_artifact": "artifacts/m6/m6_summary_report.json",
+      "source_locator": "json:n_adjudications",
+      "source_sha256": "d3694fc7dfc90aed62d1079668d6ac1649c715d703c8277a5f23b8d4aea0bad3",
+      "stage": "M6",
+      "value": 0
+    },
+    "m6.n_c1_c3_comparisons": {
+      "expected_narrative_occurrences": 1,
+      "expected_narrative_slots": [
+        {
+          "bullet_header": "M6 Method Comparisons (`C1/C3`)",
+          "slot_index": 0
+        }
+      ],
+      "expected_total_occurrences": 2,
+      "formatted": "18",
+      "key": "m6.n_c1_c3_comparisons",
+      "source_artifact": "artifacts/m6/m6_c1_c3_comparisons.json",
+      "source_locator": "json_len:comparisons",
+      "source_sha256": "02e3e9d5365af7ffd8d85c5067b6f47eab520648f765ed03497d1fd7127f4ae7",
+      "stage": "M6",
+      "value": 18
+    },
+    "m6.n_c2_comparisons": {
+      "expected_narrative_occurrences": 1,
+      "expected_narrative_slots": [
+        {
+          "bullet_header": "M6 Normal Specificity Comparisons (`C2`)",
+          "slot_index": 0
+        }
+      ],
+      "expected_total_occurrences": 2,
+      "formatted": "312",
+      "key": "m6.n_c2_comparisons",
+      "source_artifact": "artifacts/m6/m6_c2_normal_fp_comparisons.csv",
+      "source_locator": "csv_nrows",
+      "source_sha256": "353839590d7e6d89b2cda7fb33d79ffac8812a810e9c9cdcabb7bc40ad29ad9c",
+      "stage": "M6",
+      "value": 312
+    },
+    "m6.n_external_prediction_rows": {
+      "expected_narrative_occurrences": 1,
+      "expected_narrative_slots": [
+        {
+          "bullet_header": "M6 External Prediction Rows",
+          "slot_index": 0
+        }
+      ],
+      "expected_total_occurrences": 2,
+      "formatted": "5280",
+      "key": "m6.n_external_prediction_rows",
+      "source_artifact": "artifacts/m6/m6_summary_report.json",
+      "source_locator": "json:n_external_prediction_rows",
+      "source_sha256": "d3694fc7dfc90aed62d1079668d6ac1649c715d703c8277a5f23b8d4aea0bad3",
+      "stage": "M6",
+      "value": 5280
+    },
+    "m6.subpop_decomp_n_rows": {
+      "expected_narrative_occurrences": 1,
+      "expected_narrative_slots": [
+        {
+          "bullet_header": "M6 External Fine-Subpopulation State/Composition Decomposition Rows (`table_03`)",
+          "slot_index": 0
+        }
+      ],
+      "expected_total_occurrences": 2,
+      "formatted": "0",
+      "key": "m6.subpop_decomp_n_rows",
+      "source_artifact": "artifacts/m6/m6_external_subpop_decomposition.csv",
+      "source_locator": "csv_nrows",
+      "source_sha256": "7f910a68c93868541b782fd38af14692b9390741bbfce1901b3c7c6eb8e03167",
+      "stage": "M6",
+      "value": 0
+    },
+    "m6.waterfall_n_rows": {
+      "expected_narrative_occurrences": 1,
+      "expected_narrative_slots": [
+        {
+          "bullet_header": "M6 Branched Waterfall Rows (`table_03`)",
+          "slot_index": 0
+        }
+      ],
+      "expected_total_occurrences": 2,
+      "formatted": "0",
+      "key": "m6.waterfall_n_rows",
+      "source_artifact": "artifacts/m6/m6_branched_waterfall.csv",
+      "source_locator": "csv_nrows",
+      "source_sha256": "60f0a8724804c76176d3e8f1807b04d39e064d63de40406dff1dbf6e7b82e3ed",
+      "stage": "M6",
+      "value": 0
+    },
+    "m7.liana.fdr_threshold": {
+      "expected_narrative_occurrences": 1,
+      "expected_narrative_slots": [
+        {
+          "bullet_header": "M7 LIANA+ Frozen Axes / Estimable / Significant (FDR < @m7.liana.fdr_threshold)",
+          "slot_index": 0
+        }
+      ],
+      "expected_total_occurrences": 2,
+      "formatted": "0.0500",
+      "key": "m7.liana.fdr_threshold",
+      "source_artifact": "artifacts/m7/m7_liana_frozen_family_summary.json",
+      "source_locator": "json:fdr_threshold",
+      "source_sha256": "ba7606055d97d37185129181fc371866bdd4f941fb4cb2bf344b75d09d298d96",
+      "stage": "M7_M8",
+      "value": 0.05
+    },
+    "m7.liana.n_estimable_axes": {
+      "expected_narrative_occurrences": 1,
+      "expected_narrative_slots": [
+        {
+          "bullet_header": "M7 LIANA+ Frozen Axes / Estimable / Significant (FDR < @m7.liana.fdr_threshold)",
+          "slot_index": 2
+        }
+      ],
+      "expected_total_occurrences": 2,
+      "formatted": "0",
+      "key": "m7.liana.n_estimable_axes",
+      "source_artifact": "artifacts/m7/m7_liana_frozen_family_summary.json",
+      "source_locator": "json:n_estimable_axes",
+      "source_sha256": "ba7606055d97d37185129181fc371866bdd4f941fb4cb2bf344b75d09d298d96",
+      "stage": "M7_M8",
+      "value": 0
+    },
+    "m7.liana.n_frozen_axes": {
+      "expected_narrative_occurrences": 1,
+      "expected_narrative_slots": [
+        {
+          "bullet_header": "M7 LIANA+ Frozen Axes / Estimable / Significant (FDR < @m7.liana.fdr_threshold)",
+          "slot_index": 1
+        }
+      ],
+      "expected_total_occurrences": 2,
+      "formatted": "0",
+      "key": "m7.liana.n_frozen_axes",
+      "source_artifact": "artifacts/m7/m7_liana_frozen_family_summary.json",
+      "source_locator": "json:n_frozen_axes",
+      "source_sha256": "ba7606055d97d37185129181fc371866bdd4f941fb4cb2bf344b75d09d298d96",
+      "stage": "M7_M8",
+      "value": 0
+    },
+    "m7.liana.n_significant_fdr05": {
+      "expected_narrative_occurrences": 1,
+      "expected_narrative_slots": [
+        {
+          "bullet_header": "M7 LIANA+ Frozen Axes / Estimable / Significant (FDR < @m7.liana.fdr_threshold)",
+          "slot_index": 3
+        }
+      ],
+      "expected_total_occurrences": 2,
+      "formatted": "0",
+      "key": "m7.liana.n_significant_fdr05",
+      "source_artifact": "artifacts/m7/m7_liana_frozen_family_summary.json",
+      "source_locator": "json:n_significant_fdr05",
+      "source_sha256": "ba7606055d97d37185129181fc371866bdd4f941fb4cb2bf344b75d09d298d96",
+      "stage": "M7_M8",
+      "value": 0
+    },
+    "m7.liana.single_lib_fallback_prohibited": {
+      "expected_narrative_occurrences": 1,
+      "expected_narrative_slots": [
+        {
+          "bullet_header": "M7 LIANA+ Single-Library Fallback Prohibited in Main",
+          "slot_index": 0
+        }
+      ],
+      "expected_total_occurrences": 2,
+      "formatted": "true",
+      "key": "m7.liana.single_lib_fallback_prohibited",
+      "source_artifact": "artifacts/m7/m7_liana_frozen_family_summary.json",
+      "source_locator": "json:single_lib_fallback_prohibited_in_main",
+      "source_sha256": "ba7606055d97d37185129181fc371866bdd4f941fb4cb2bf344b75d09d298d96",
+      "stage": "M7_M8",
+      "value": true
+    },
+    "m7.liana.status": {
+      "expected_narrative_occurrences": 1,
+      "expected_narrative_slots": [
+        {
+          "bullet_header": "M7 Frozen-Family LIANA+ Status",
+          "slot_index": 0
+        }
+      ],
+      "expected_total_occurrences": 2,
+      "formatted": "EMPTY_FROZEN_LR_FAMILY",
+      "key": "m7.liana.status",
+      "source_artifact": "artifacts/m7/m7_liana_frozen_family_summary.json",
+      "source_locator": "json:status",
+      "source_sha256": "ba7606055d97d37185129181fc371866bdd4f941fb4cb2bf344b75d09d298d96",
+      "stage": "M7_M8",
+      "value": "EMPTY_FROZEN_LR_FAMILY"
+    },
+    "m7.pathway.evidence_layer": {
+      "expected_narrative_occurrences": 1,
+      "expected_narrative_slots": [
+        {
+          "bullet_header": "M7 Pathway Evidence Layer",
+          "slot_index": 0
+        }
+      ],
+      "expected_total_occurrences": 2,
+      "formatted": "DEV_BIOLOGICAL_ANNOTATION",
+      "key": "m7.pathway.evidence_layer",
+      "source_artifact": "artifacts/m7/m7_pathway_enrichment_summary.json",
+      "source_locator": "json:evidence_layer",
+      "source_sha256": "0f703300229e1d0da86a3e7b3ccb09433fbbbd6367cd9526ced9cb51935c8990",
+      "stage": "M7_M8",
+      "value": "DEV_BIOLOGICAL_ANNOTATION"
+    },
+    "m7.pathway.explicit_background_size": {
+      "expected_narrative_occurrences": 1,
+      "expected_narrative_slots": [
+        {
+          "bullet_header": "M7 Pathway Explicit `G_gate` Background Size",
+          "slot_index": 0
+        }
+      ],
+      "expected_total_occurrences": 2,
+      "formatted": "18906",
+      "key": "m7.pathway.explicit_background_size",
+      "source_artifact": "artifacts/m7/m7_pathway_enrichment_summary.json",
+      "source_locator": "json:explicit_background_size",
+      "source_sha256": "0f703300229e1d0da86a3e7b3ccb09433fbbbd6367cd9526ced9cb51935c8990",
+      "stage": "M7_M8",
+      "value": 18906
+    },
+    "m7.pathway.fdr_threshold": {
+      "expected_narrative_occurrences": 2,
+      "expected_narrative_slots": [
+        {
+          "bullet_header": "M7 ORA Significant (FDR < @m7.pathway.fdr_threshold)",
+          "slot_index": 0
+        },
+        {
+          "bullet_header": "M7 Pre-Ranked GSEA Significant (FDR < @m7.pathway.fdr_threshold)",
+          "slot_index": 0
+        }
+      ],
+      "expected_total_occurrences": 3,
+      "formatted": "0.0500",
+      "key": "m7.pathway.fdr_threshold",
+      "source_artifact": "artifacts/m7/m7_pathway_enrichment_summary.json",
+      "source_locator": "json:fdr_threshold",
+      "source_sha256": "0f703300229e1d0da86a3e7b3ccb09433fbbbd6367cd9526ced9cb51935c8990",
+      "stage": "M7_M8",
+      "value": 0.05
+    },
+    "m7.pathway.n_gsea_significant_fdr05": {
+      "expected_narrative_occurrences": 1,
+      "expected_narrative_slots": [
+        {
+          "bullet_header": "M7 Pre-Ranked GSEA Significant (FDR < @m7.pathway.fdr_threshold)",
+          "slot_index": 1
+        }
+      ],
+      "expected_total_occurrences": 2,
+      "formatted": "0",
+      "key": "m7.pathway.n_gsea_significant_fdr05",
+      "source_artifact": "artifacts/m7/m7_pathway_enrichment_summary.json",
+      "source_locator": "json:n_gsea_significant_fdr05",
+      "source_sha256": "0f703300229e1d0da86a3e7b3ccb09433fbbbd6367cd9526ced9cb51935c8990",
+      "stage": "M7_M8",
+      "value": 0
+    },
+    "m7.pathway.n_ora_significant_fdr05": {
+      "expected_narrative_occurrences": 1,
+      "expected_narrative_slots": [
+        {
+          "bullet_header": "M7 ORA Significant (FDR < @m7.pathway.fdr_threshold)",
+          "slot_index": 1
+        }
+      ],
+      "expected_total_occurrences": 2,
+      "formatted": "583",
+      "key": "m7.pathway.n_ora_significant_fdr05",
+      "source_artifact": "artifacts/m7/m7_pathway_enrichment_summary.json",
+      "source_locator": "json:n_ora_significant_fdr05",
+      "source_sha256": "0f703300229e1d0da86a3e7b3ccb09433fbbbd6367cd9526ced9cb51935c8990",
+      "stage": "M7_M8",
+      "value": 583
+    },
+    "m7.spatial.hepatocyte_roi_status": {
+      "expected_narrative_occurrences": 1,
+      "expected_narrative_slots": [
+        {
+          "bullet_header": "M7 Hepatocyte Parenchyma Marker Audit (`ALB/ASGR1/TTR`)",
+          "slot_index": 0
+        }
+      ],
+      "expected_total_occurrences": 2,
+      "formatted": "UNESTIMABLE_NO_MARKERS",
+      "key": "m7.spatial.hepatocyte_roi_status",
+      "source_artifact": "artifacts/m7/m7_xenium_spatial_summary.json",
+      "source_locator": "json:roi_partitions.GSM9815454_tumor1_M242T.hepatocyte_roi_status",
+      "source_sha256": "6c8f92aa0179e64e97f4e6872aa8d31c68ccf4d9f92b1d23c3dc6f353d0cfb6e",
+      "stage": "M7_M8",
+      "value": "UNESTIMABLE_NO_MARKERS"
+    },
+    "m7.spatial.m131n_epcam_disclosure_flag": {
+      "expected_narrative_occurrences": 1,
+      "expected_narrative_slots": [
+        {
+          "bullet_header": "M7 Adjacent Normal Liver (`M131N`) `EPCAM+` Cholangiocyte Disclosure",
+          "slot_index": 0
+        }
+      ],
+      "expected_total_occurrences": 2,
+      "formatted": "true",
+      "key": "m7.spatial.m131n_epcam_disclosure_flag",
+      "source_artifact": "artifacts/m7/m7_xenium_spatial_summary.json",
+      "source_locator": "json:roi_partitions.GSM9815457_AdjNormal_M131N.normal_cholangiocyte_epcam_disclosure",
+      "source_sha256": "6c8f92aa0179e64e97f4e6872aa8d31c68ccf4d9f92b1d23c3dc6f353d0cfb6e",
+      "stage": "M7_M8",
+      "value": true
+    },
+    "m7.spatial.m131n_epcam_disclosure_note": {
+      "expected_narrative_occurrences": 1,
+      "expected_narrative_slots": [
+        {
+          "bullet_header": "M7 Adjacent Normal Liver (`M131N`) `EPCAM+` Cholangiocyte Disclosure",
+          "slot_index": 1
+        }
+      ],
+      "expected_total_occurrences": 2,
+      "formatted": "Adjacent normal liver (M131N / NL) natively expresses EPCAM in normal cholangiocytes/biliary epithelium; EPCAM+_epithelial_enriched MUST NOT be interpreted as tumor epithelium.",
+      "key": "m7.spatial.m131n_epcam_disclosure_note",
+      "source_artifact": "artifacts/m7/m7_xenium_spatial_summary.json",
+      "source_locator": "json:roi_partitions.GSM9815457_AdjNormal_M131N.disclosure_note",
+      "source_sha256": "6c8f92aa0179e64e97f4e6872aa8d31c68ccf4d9f92b1d23c3dc6f353d0cfb6e",
+      "stage": "M7_M8",
+      "value": "Adjacent normal liver (M131N / NL) natively expresses EPCAM in normal cholangiocytes/biliary epithelium; EPCAM+_epithelial_enriched MUST NOT be interpreted as tumor epithelium."
+    },
+    "m7.spatial.n_disjoint_slide_axis_tests": {
+      "expected_narrative_occurrences": 1,
+      "expected_narrative_slots": [
+        {
+          "bullet_header": "M7 Disjoint Tile-Swap Slide-Axis Tests Executed",
+          "slot_index": 0
+        }
+      ],
+      "expected_total_occurrences": 2,
+      "formatted": "0",
+      "key": "m7.spatial.n_disjoint_slide_axis_tests",
+      "source_artifact": "artifacts/m7/m7_xenium_spatial_summary.json",
+      "source_locator": "json:n_disjoint_slide_axis_tests",
+      "source_sha256": "6c8f92aa0179e64e97f4e6872aa8d31c68ccf4d9f92b1d23c3dc6f353d0cfb6e",
+      "stage": "M7_M8",
+      "value": 0
+    },
+    "m7.spatial.n_disjoint_unique_axes_tested": {
+      "expected_narrative_occurrences": 1,
+      "expected_narrative_slots": [
+        {
+          "bullet_header": "M7 Disjoint Unique Axes Tested",
+          "slot_index": 0
+        }
+      ],
+      "expected_total_occurrences": 2,
+      "formatted": "0",
+      "key": "m7.spatial.n_disjoint_unique_axes_tested",
+      "source_artifact": "artifacts/m7/m7_xenium_spatial_summary.json",
+      "source_locator": "json:n_disjoint_unique_axes_tested",
+      "source_sha256": "6c8f92aa0179e64e97f4e6872aa8d31c68ccf4d9f92b1d23c3dc6f353d0cfb6e",
+      "stage": "M7_M8",
+      "value": 0
+    },
+    "m7.spatial.n_hepatocyte_markers_measured": {
+      "expected_narrative_occurrences": 1,
+      "expected_narrative_slots": [
+        {
+          "bullet_header": "M7 Hepatocyte Parenchyma Marker Audit (`ALB/ASGR1/TTR`)",
+          "slot_index": 1
+        }
+      ],
+      "expected_total_occurrences": 2,
+      "formatted": "0",
+      "key": "m7.spatial.n_hepatocyte_markers_measured",
+      "source_artifact": "artifacts/m7/m7_xenium_spatial_summary.json",
+      "source_locator": "json:roi_partitions.GSM9815454_tumor1_M242T.n_hepatocyte_markers_measured",
+      "source_sha256": "6c8f92aa0179e64e97f4e6872aa8d31c68ccf4d9f92b1d23c3dc6f353d0cfb6e",
+      "stage": "M7_M8",
+      "value": 0
+    },
+    "m7.spatial.n_homotypic_ring_rows": {
+      "expected_narrative_occurrences": 1,
+      "expected_narrative_slots": [
+        {
+          "bullet_header": "M7 Homotypic/Nested Descriptive Ring Rows (No Permutation)",
+          "slot_index": 0
+        }
+      ],
+      "expected_total_occurrences": 2,
+      "formatted": "0",
+      "key": "m7.spatial.n_homotypic_ring_rows",
+      "source_artifact": "artifacts/m7/m7_xenium_spatial_summary.json",
+      "source_locator": "json:n_homotypic_ring_rows",
+      "source_sha256": "6c8f92aa0179e64e97f4e6872aa8d31c68ccf4d9f92b1d23c3dc6f353d0cfb6e",
+      "stage": "M7_M8",
+      "value": 0
+    },
+    "m7.spatial.n_slides_loaded": {
+      "expected_narrative_occurrences": 1,
+      "expected_narrative_slots": [
+        {
+          "bullet_header": "M7 `GSE335552` Xenium Slides Loaded",
+          "slot_index": 0
+        }
+      ],
+      "expected_total_occurrences": 2,
+      "formatted": "4",
+      "key": "m7.spatial.n_slides_loaded",
+      "source_artifact": "artifacts/m7/m7_xenium_spatial_summary.json",
+      "source_locator": "json:n_slides_loaded",
+      "source_sha256": "6c8f92aa0179e64e97f4e6872aa8d31c68ccf4d9f92b1d23c3dc6f353d0cfb6e",
+      "stage": "M7_M8",
+      "value": 4
+    },
+    "m7.spatial.proxy_mask_name": {
+      "expected_narrative_occurrences": 1,
+      "expected_narrative_slots": [
+        {
+          "bullet_header": "M7 Occupancy Mask Designation",
+          "slot_index": 0
+        }
+      ],
+      "expected_total_occurrences": 2,
+      "formatted": "cell_occupancy_proxy_mask_15um",
+      "key": "m7.spatial.proxy_mask_name",
+      "source_artifact": "artifacts/m7/m7_xenium_spatial_summary.json",
+      "source_locator": "json:proxy_mask_name",
+      "source_sha256": "6c8f92aa0179e64e97f4e6872aa8d31c68ccf4d9f92b1d23c3dc6f353d0cfb6e",
+      "stage": "M7_M8",
+      "value": "cell_occupancy_proxy_mask_15um"
+    },
+    "m7.stage": {
+      "expected_narrative_occurrences": 1,
+      "expected_narrative_slots": [
+        {
+          "bullet_header": "M7 Execution Stage Tag",
+          "slot_index": 0
+        }
+      ],
+      "expected_total_occurrences": 2,
+      "formatted": "M7_M8",
+      "key": "m7.stage",
+      "source_artifact": "artifacts/m7/m7_summary_report.json",
+      "source_locator": "json:stage",
+      "source_sha256": "9779d0f5fc445c62abd4c856423a087690819d58fc856af5a46e2ded2e335a3f",
+      "stage": "M7_M8",
+      "value": "M7_M8"
+    },
+    "m7.wetlab.n_protocols_generated": {
+      "expected_narrative_occurrences": 1,
+      "expected_narrative_slots": [
+        {
+          "bullet_header": "M7 Wet-Lab Protocols Generated",
+          "slot_index": 0
+        }
+      ],
+      "expected_total_occurrences": 2,
+      "formatted": "0",
+      "key": "m7.wetlab.n_protocols_generated",
+      "source_artifact": "artifacts/m7/wetlab_falsification_protocols.json",
+      "source_locator": "json:n_protocols_generated",
+      "source_sha256": "d428011baba93c8bbb011281603e8d93c76495642383daf0de992ee29219cc48",
+      "stage": "M7_M8",
+      "value": 0
+    },
+    "m7.wetlab.status": {
+      "expected_narrative_occurrences": 1,
+      "expected_narrative_slots": [
+        {
+          "bullet_header": "M7 Falsifiable Wet-Lab Protocols Status",
+          "slot_index": 0
+        }
+      ],
+      "expected_total_occurrences": 2,
+      "formatted": "EMPTY_CANDIDATE_FAMILY_NO_PROTOCOLS",
+      "key": "m7.wetlab.status",
+      "source_artifact": "artifacts/m7/wetlab_falsification_protocols.json",
+      "source_locator": "json:status",
+      "source_sha256": "d428011baba93c8bbb011281603e8d93c76495642383daf0de992ee29219cc48",
+      "stage": "M7_M8",
+      "value": "EMPTY_CANDIDATE_FAMILY_NO_PROTOCOLS"
+    }
+  },
+  "n_bound_keys": 70,
+  "narrative_bullet_slot_order": [
+    {
+      "bullet_header": "Configured Cohorts (`datasets_v2.yaml`)",
+      "keys": [
+        "config.n_cohorts"
+      ]
+    },
+    {
+      "bullet_header": "M5 Freeze Lock Stage",
+      "keys": [
+        "m5.freeze_lock_stage"
+      ]
+    },
+    {
+      "bullet_header": "M5 Frozen Artifact Digests Locked",
+      "keys": [
+        "m5.n_frozen_artifacts"
+      ]
+    },
+    {
+      "bullet_header": "M5 Nominated Candidate Family Size (`M_cand`)",
+      "keys": [
+        "m5.m_cand"
+      ]
+    },
+    {
+      "bullet_header": "M5 Frozen L-R Family Size (`|F_LR|`)",
+      "keys": [
+        "m5.n_frozen_lr_axes"
+      ]
+    },
+    {
+      "bullet_header": "M0 External Feasibility Route",
+      "keys": [
+        "m0.recommended_route"
+      ]
+    },
+    {
+      "bullet_header": "M0 Level-1 Structurally Reachable",
+      "keys": [
+        "m0.level1_structurally_reachable"
+      ]
+    },
+    {
+      "bullet_header": "M0 Ext-E1 Combined Max Tumor Pairs",
+      "keys": [
+        "m0.ext_e1_combined_n_pair_max"
+      ]
+    },
+    {
+      "bullet_header": "M0 Ext-E1 Combined Max Quartets",
+      "keys": [
+        "m0.ext_e1_combined_n_quartet_max"
+      ]
+    },
+    {
+      "bullet_header": "PaSCient Public Weight Availability",
+      "keys": [
+        "m0.pascient_status"
+      ]
+    },
+    {
+      "bullet_header": "M1 Development Donors / Libraries",
+      "keys": [
+        "m1.n_dev_donors",
+        "m1.n_dev_libraries"
+      ]
+    },
+    {
+      "bullet_header": "M1 Development Clinical Tumor Pairs / Quartets",
+      "keys": [
+        "m1.n_dev_tumor_pairs",
+        "m1.n_dev_quartets_clinical"
+      ]
+    },
+    {
+      "bullet_header": "Development Four-Tissue Sampling & Historical Reference Concentration (`GSE164522` vs `ALL_DEV`)",
+      "keys": [
+        "config.gse164522_sampling_quartet_donors",
+        "config.all_dev_sampling_quartet_donors",
+        "config.gse164522_legacy_author_myeloid_quartets",
+        "config.all_dev_legacy_author_myeloid_quartets"
+      ]
+    },
+    {
+      "bullet_header": "M2 Current Frozen Kleene Gate Quartet Eligibility (`GSE164522_ONLY` vs `ALL_DEV`)",
+      "keys": [
+        "m2.tnk.gse164522_n_quartet",
+        "m2.tnk.all_dev_n_quartet",
+        "m2.tnk.all_dev_n_pair",
+        "m2.myeloid.gse164522_n_quartet",
+        "m2.myeloid.all_dev_n_quartet",
+        "m2.myeloid.all_dev_n_pair",
+        "m2.b_plasma.gse164522_n_quartet",
+        "m2.b_plasma.all_dev_n_quartet",
+        "m2.b_plasma.all_dev_n_pair"
+      ]
+    },
+    {
+      "bullet_header": "M3 Consensus Program Discovery",
+      "keys": [
+        "m3.n_stable_programs_total",
+        "m3.stable.tnk",
+        "m3.stable.myeloid",
+        "m3.stable.b_plasma",
+        "m3.n_bound_programs_total",
+        "m3.bound.tnk",
+        "m3.bound.myeloid",
+        "m3.bound.b_plasma"
+      ]
+    },
+    {
+      "bullet_header": "M3 Reference Housekeeping Panel Status",
+      "keys": [
+        "m3.hk_panel_status",
+        "m3.n_hk200_genes"
+      ]
+    },
+    {
+      "bullet_header": "M4 Tier-1 Outer-Fold Predictions",
+      "keys": [
+        "m4.tier1_n_outer_predictions"
+      ]
+    },
+    {
+      "bullet_header": "M4 Tier-2 Combined Baseline Predictions",
+      "keys": [
+        "m4.tier2_n_combined_predictions"
+      ]
+    },
+    {
+      "bullet_header": "M6 External Adjudications Completed",
+      "keys": [
+        "m6.n_adjudications"
+      ]
+    },
+    {
+      "bullet_header": "M6 External Prediction Rows",
+      "keys": [
+        "m6.n_external_prediction_rows"
+      ]
+    },
+    {
+      "bullet_header": "M6 Spatial Cohort `GSE335552` Strictly Excluded",
+      "keys": [
+        "m6.gse335552_strictly_excluded"
+      ]
+    },
+    {
+      "bullet_header": "M6 Branched Waterfall Rows (`table_03`)",
+      "keys": [
+        "m6.waterfall_n_rows"
+      ]
+    },
+    {
+      "bullet_header": "M6 Eight-Dimension Metric Rows",
+      "keys": [
+        "m6.eight_dim_n_rows"
+      ]
+    },
+    {
+      "bullet_header": "M6 Method Comparisons (`C1/C3`)",
+      "keys": [
+        "m6.n_c1_c3_comparisons"
+      ]
+    },
+    {
+      "bullet_header": "M6 Normal Specificity Comparisons (`C2`)",
+      "keys": [
+        "m6.n_c2_comparisons"
+      ]
+    },
+    {
+      "bullet_header": "M6 External Fine-Subpopulation State/Composition Decomposition Rows (`table_03`)",
+      "keys": [
+        "m6.subpop_decomp_n_rows"
+      ]
+    },
+    {
+      "bullet_header": "M7 Execution Stage Tag",
+      "keys": [
+        "m7.stage"
+      ]
+    },
+    {
+      "bullet_header": "M7 Pathway Explicit `G_gate` Background Size",
+      "keys": [
+        "m7.pathway.explicit_background_size"
+      ]
+    },
+    {
+      "bullet_header": "M7 Pathway Evidence Layer",
+      "keys": [
+        "m7.pathway.evidence_layer"
+      ]
+    },
+    {
+      "bullet_header": "M7 ORA Significant (FDR < @m7.pathway.fdr_threshold)",
+      "keys": [
+        "m7.pathway.fdr_threshold",
+        "m7.pathway.n_ora_significant_fdr05"
+      ]
+    },
+    {
+      "bullet_header": "M7 Pre-Ranked GSEA Significant (FDR < @m7.pathway.fdr_threshold)",
+      "keys": [
+        "m7.pathway.fdr_threshold",
+        "m7.pathway.n_gsea_significant_fdr05"
+      ]
+    },
+    {
+      "bullet_header": "M7 Frozen-Family LIANA+ Status",
+      "keys": [
+        "m7.liana.status"
+      ]
+    },
+    {
+      "bullet_header": "M7 LIANA+ Frozen Axes / Estimable / Significant (FDR < @m7.liana.fdr_threshold)",
+      "keys": [
+        "m7.liana.fdr_threshold",
+        "m7.liana.n_frozen_axes",
+        "m7.liana.n_estimable_axes",
+        "m7.liana.n_significant_fdr05"
+      ]
+    },
+    {
+      "bullet_header": "M7 LIANA+ Single-Library Fallback Prohibited in Main",
+      "keys": [
+        "m7.liana.single_lib_fallback_prohibited"
+      ]
+    },
+    {
+      "bullet_header": "M7 `GSE335552` Xenium Slides Loaded",
+      "keys": [
+        "m7.spatial.n_slides_loaded"
+      ]
+    },
+    {
+      "bullet_header": "M7 Disjoint Tile-Swap Slide-Axis Tests Executed",
+      "keys": [
+        "m7.spatial.n_disjoint_slide_axis_tests"
+      ]
+    },
+    {
+      "bullet_header": "M7 Disjoint Unique Axes Tested",
+      "keys": [
+        "m7.spatial.n_disjoint_unique_axes_tested"
+      ]
+    },
+    {
+      "bullet_header": "M7 Homotypic/Nested Descriptive Ring Rows (No Permutation)",
+      "keys": [
+        "m7.spatial.n_homotypic_ring_rows"
+      ]
+    },
+    {
+      "bullet_header": "M7 Occupancy Mask Designation",
+      "keys": [
+        "m7.spatial.proxy_mask_name"
+      ]
+    },
+    {
+      "bullet_header": "M7 Hepatocyte Parenchyma Marker Audit (`ALB/ASGR1/TTR`)",
+      "keys": [
+        "m7.spatial.hepatocyte_roi_status",
+        "m7.spatial.n_hepatocyte_markers_measured"
+      ]
+    },
+    {
+      "bullet_header": "M7 Adjacent Normal Liver (`M131N`) `EPCAM+` Cholangiocyte Disclosure",
+      "keys": [
+        "m7.spatial.m131n_epcam_disclosure_flag",
+        "m7.spatial.m131n_epcam_disclosure_note"
+      ]
+    },
+    {
+      "bullet_header": "M7 Falsifiable Wet-Lab Protocols Status",
+      "keys": [
+        "m7.wetlab.status"
+      ]
+    },
+    {
+      "bullet_header": "M7 Wet-Lab Protocols Generated",
+      "keys": [
+        "m7.wetlab.n_protocols_generated"
+      ]
+    }
+  ],
+  "schema_version": "2.7.0",
+  "timestamp_utc": "2026-11-30T09:47:54.496685+00:00"
+}
