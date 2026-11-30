@@ -1,0 +1,88 @@
+{
+  "schema_version": "crlm_v2.7_m0_pascient_availability_v1",
+  "audit_timestamp_utc": "2026-11-29T14:59:58Z",
+  "model_name": "PaSCient",
+  "organization": "Genentech",
+  "status": "UNAVAILABLE_AUTHOR_GATED",
+  "public_weights_downloadable_without_author_contact": false,
+  "author_request_required": true,
+  "author_contact_performed": false,
+  "baseline_disposition": "OMIT_PRETRAINED_WEIGHTS_WITH_EXPLICIT_DISCLOSURE_UNAVAILABLE_AUTHOR_GATED",
+  "publication": {
+    "title": "Learning multi-cellular representations of single-cell transcriptomics data enables characterization of patient-level disease states.",
+    "journal": "Cell systems",
+    "doi": "10.1016/j.cels.2026.101570",
+    "pmid": "41923638",
+    "pub_year": "2026",
+    "preprint_doi": "10.1101/2024.11.18.624166"
+  },
+  "checks": {
+    "github_official_repo": {
+      "url": "https://github.com/Genentech/pascient",
+      "default_branch": "main",
+      "pushed_at": "2025-04-30T15:49:53Z",
+      "license_github_spdx": "NOASSERTION",
+      "license_declared_in_file": "Apache-2.0",
+      "releases_count": 0,
+      "release_weight_assets": [],
+      "total_repo_files": 105,
+      "weight_files_in_repo": [],
+      "readme_weight_statements": [
+        "## Request model weights",
+        "Model weights are available upon request to `debroue1@gene.com`",
+        "If you have any questions, please contact Tianyu Liu (tianyu.liu@yale.edu) or Edward De Brouwer (debroue1@gene.com)."
+      ],
+      "inference_notebook_hardcoded_resources_path": "/homefs/home/debroue1/projects/pascient_github/resources/multilabel_model",
+      "inference_notebook_hardcoded_checkpoint_path": "{resources_path}/checkpoints/pascient.ckpt",
+      "issue_3_model_checkpoint": {
+        "url": "https://github.com/Genentech/pascient/issues/3",
+        "state": "closed",
+        "title": "model checkpoint",
+        "comments": [
+          {
+            "author": "HelloWorldLTY",
+            "created_at": "2025-01-27T16:53:40Z",
+            "body": "Hi, thanks for your interests of our work. We are still preparing the reproduced codes, documents, and approvals for releasing model weights. Please stay tuned and we will update the weights as soon as possible."
+          }
+        ],
+        "public_checkpoint_url_posted": false
+      }
+    },
+    "zenodo": {
+      "search_total_hits": 1,
+      "record_id": 17372950,
+      "doi": "10.5281/zenodo.17372950",
+      "resource_type": "software",
+      "publication_date": "2025-10-16",
+      "archive_file": "pascient-2025-10-16.zip",
+      "archive_bytes": 7952447,
+      "archive_md5_computed": "f4a6795e9e0bae0db45699d15e5ec763",
+      "archive_md5_published": "f4a6795e9e0bae0db45699d15e5ec763",
+      "archive_md5_matches_published": true,
+      "archive_total_entries": 139,
+      "weight_files_in_archive": [],
+      "finding": "Software-only snapshot of Genentech/pascient source code and notebooks; contains 0 model checkpoint/weight files."
+    },
+    "huggingface_hub": {
+      "search_url": "https://huggingface.co/api/models?search=pascient",
+      "total_returned_models": 0,
+      "pascient_model_matches": [],
+      "verified_official_ungated_weight_repos": []
+    }
+  },
+  "primary_source_urls_checked": {
+    "github_repo": "https://api.github.com/repos/Genentech/pascient",
+    "github_tree": "https://api.github.com/repos/Genentech/pascient/git/trees/main?recursive=1",
+    "github_releases": "https://api.github.com/repos/Genentech/pascient/releases",
+    "github_issues": "https://api.github.com/repos/Genentech/pascient/issues?state=all",
+    "github_issue_3_comments": "https://api.github.com/repos/Genentech/pascient/issues/3/comments",
+    "github_readme": "https://raw.githubusercontent.com/Genentech/pascient/main/README.md",
+    "github_license": "https://raw.githubusercontent.com/Genentech/pascient/main/LICENSE",
+    "github_inference_notebook": "https://raw.githubusercontent.com/Genentech/pascient/main/pascient/notebooks/paper_figures/model_inference_example.ipynb",
+    "huggingface_search": "https://huggingface.co/api/models?search=pascient",
+    "zenodo_search": "https://zenodo.org/api/records?q=PaSCient",
+    "zenodo_record_17372950": "https://zenodo.org/api/records/17372950",
+    "zenodo_record_17372950_zip": "https://zenodo.org/api/records/17372950/files/pascient-2025-10-16.zip/content",
+    "europepmc_cell_systems": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI:10.1016/j.cels.2026.101570&resultType=core&format=json"
+  }
+}

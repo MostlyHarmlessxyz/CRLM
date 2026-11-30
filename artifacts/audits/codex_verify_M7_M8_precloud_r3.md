@@ -1,0 +1,87 @@
+**FAIL — 1 P0, 9 P1, 4 P2, 0 P3 across the 11 owned M7/M8 files.** The release-blocking result is a wrong frozen L–R decision at the production family entry point. On a five-donor integer-count fixture, M7 reported **FDR `0.0625`**. Independent enumeration of all 32 sign assignments gave **`0.03125`**, crossing the prespecified `0.05` threshold.
+
+**Round 2 closure: 7 CLOSED, 11 OPEN.** Unchanged Test 15 passed all five cases on CPU. It killed all 25 historical mutations and all four requested Round 3 mutations. Eight additional, narrower mutations survived.
+
+## Round 2 closure matrix
+
+An OPEN item can have a passing historical example. The last column identifies the part of the original requirement that still fails.
+
+| R2 item | Status | Round 3 result |
+|---|---|---|
+| P0-1 | **OPEN** | The original three-donor example now returns `1/8` and `2/8`. The replacement tolerance admits unequal sign assignments and changes a five-donor family decision. |
+| P0-2 | **OPEN** | Default selection finds the actual M6 primary index. Strict M7 also consumes that index when neither the M6 summary nor the DAG pins its digest. |
+| P0-3 | **CLOSED** | M7 selects the two primary cohorts before opening payloads or enforcing their mask policy. A writer-produced index containing auxiliary `GSE203608` loaded successfully. |
+| P0-4 | **OPEN** | The public M8 builder rejects a stale freeze and protects canonical descendants. A caller can still write the canonical report from an M6 sandbox by passing `stage="M6"`. |
+| P0-5 | **CLOSED** | A deliberately failing inner test reaches the caller. Replacing live `verify_stage` with unconditional success fails Test 15. |
+| P1-1 | **CLOSED** | Canonical M7 rejects the caller’s donor override and uses the M0 roster. |
+| P1-2 | **CLOSED** | Primary bags require nonempty, matching index and payload mask modes. M7 recomputes the measurement-mask digest. |
+| P1-3 | **OPEN** | Shared Python fixtures, pytest configuration, and incomplete digest maps are covered. The verdict still omits checked-in inputs read by Tests 04 and 15. |
+| P1-4 | **CLOSED** | Post-write and standalone inventory checks require the 14 M7 outputs and the M8 receipt. Removing a required deliverable and its DAG node fails closure. |
+| P1-5 | **OPEN** | The original whole-token swap and boundary-note edits are rejected. Unsupported prose and a valid key rebound to the wrong source still pass. |
+| P1-6 | **CLOSED** | The Markdown renders M3’s actual per-lineage and total fields. Housekeeping status renders independently. A separate table-label defect is listed under P2. |
+| P1-7 | **OPEN** | Canonical builds require both M4 summaries and the M6 decomposition. The report still describes parent and zero-pair rows as evaluable fine-subpopulation results. |
+| P1-8 | **OPEN** | Sampling `10/11` and historical `5/6` appear separately from current M2 eligibility. The historical denominator still uses a clinical sampling count for one cohort. |
+| P1-9 | **OPEN** | Figure 01 separates deployments and overlapping populations. It can still publish a one-lineage estimate as a three-lineage macro. |
+| P1-10 | **OPEN** | `D_T=+1, D_N=−0.6` now correctly yields opposite-sign nonreproduction. The decision rule still claims specificity or subdominance when the confidence interval cannot establish it. |
+| P1-11 | **OPEN** | All five historical survivors are killed. Splitting ties only in the GSEA null or disabling shared draws only for M4 still passes every case. |
+| P2-1 | **CLOSED** | Spatial routing computes QC-qualified cell overlap before the missing-gene return. Overlap counts and descriptive-ring routing survive that return. |
+| P2-2 | **OPEN** | Table 02 now has its two M4 sources. Tables 01 and 03 still acquire inputs used only by the ledger or narrative. |
+
+## P0
+
+1. **The exact L–R test can reverse the formal discovery decision.** I ran `evaluate_frozen_lr_family` on five paired donors with integer counts, 200 measured housekeeping genes, and ten cells per endpoint. Four oriented differences were between `1190` and `5834` CP10k. The fifth was `6.4144e-12`, above M7’s `1e-12` non-tie cutoff. M7 returned one- and two-sided p-values of `0.0625` and `0.125`. Independent enumeration gave `0.03125` and `0.0625`. The comparison tolerance grows with the absolute sum and admits the assignment that reverses the fifth donor. Use the same accurately summed statistic for observation and draws, apply the specified `1e-15` mean tolerance, and assert the family-level FDR decision on this fixture. [Non-tie selection](/home/mostly_harmless/Projects/CRLM/src/crlm_v2/mechanism/liana_frozen_family.py:116) · [Tolerance](/home/mostly_harmless/Projects/CRLM/src/crlm_v2/mechanism/liana_frozen_family.py:144) · [Tail counts](/home/mostly_harmless/Projects/CRLM/src/crlm_v2/mechanism/liana_frozen_family.py:158) · [Specified test](/home/mostly_harmless/Projects/CRLM/docs/v2_plan/00_master_specification.md:119)
+
+## P1
+
+1. **Strict M7 accepts an unpinned external index.** With an actual M6-exporter-format index at `artifacts/m6_unsealed_staging/primary/m6_external_bags_index.parquet`, the resolver returned the canonical path and `None` when both pins were absent. The loader admitted both primary payloads. A supplied wrong digest was rejected. Require an authoritative M6 digest whenever strict M7 consumes the index. This finding is in the M7 consumer. [Resolver return](/home/mostly_harmless/Projects/CRLM/scripts/m7_run_mechanism_and_spatial.py:289) · [Conditional verification](/home/mostly_harmless/Projects/CRLM/scripts/m7_run_mechanism_and_spatial.py:317) · [Canonical call](/home/mostly_harmless/Projects/CRLM/scripts/m7_run_mechanism_and_spatial.py:836)
+
+2. **The public M8 builder accepts the caller’s stage as its authorization check.** With a valid freeze, canonical-layout inputs, and an M6 stage environment, `stage="M6"` produced `artifacts/m8/CRLM_V2_FINAL_REPORT.md`. Its binding check passed. Require the fixed `M7_M8` stage at the public entry point before artifact I/O. [Public parameter](/home/mostly_harmless/Projects/CRLM/src/crlm_v2/reporting/build_tables_and_figures.py:547) · [Sandbox assertion](/home/mostly_harmless/Projects/CRLM/src/crlm_v2/reporting/build_tables_and_figures.py:559)
+
+3. **A failed M8 gate blocks the next packaging run.** M8 writes the final receipt, raises on failed closure, and leaves that receipt outside the DAG. I made one nested fixture test fail, restored the condition under which all 16 passed, and retried. The runner stopped at its own orphan-receipt check before reaching the live tests. Check `closure.ok` before publishing the final receipt. The stage-verification report already records the failure. [Retry check](/home/mostly_harmless/Projects/CRLM/scripts/m8_verify_and_package_report.py:62) · [Receipt write and failure branch](/home/mostly_harmless/Projects/CRLM/scripts/m8_verify_and_package_report.py:280)
+
+4. **The semantic verifier accepts false published claims.** Adding the ordinary paragraph `External AUROC was 0.999.` before section 3 returned `ok=True` with zero issues. Rebinding the nominated-candidate count to the frozen L–R count, updating its visible value, and leaving both source artifacts intact also returned `ok=True`. The verifier scans selected bullet shapes and trusts the ledger’s own source locator. Validate each result field against its expected source and locator, and validate result-bearing prose across the narrative. The DAG still detects subsequent edits to an already sealed report. [Source selection](/home/mostly_harmless/Projects/CRLM/src/crlm_v2/reporting/verify_v2_integrity.py:379) · [Narrative scan](/home/mostly_harmless/Projects/CRLM/src/crlm_v2/reporting/verify_v2_integrity.py:540) · [Field check](/home/mostly_harmless/Projects/CRLM/src/crlm_v2/reporting/verify_v2_integrity.py:559)
+
+5. **The candidate narrative overstates decomposition evidence.** The builder counted two rows as evaluable fine-subpopulation results when one was `All_Myeloid`, both had zero paired and quartet donors, and neither had a state estimate. The locator counts every row matching `candidate_id`. Keep the descriptive rows in table 03 and count only fine scopes with the donor support and finite contrast required for the stated result. [Count](/home/mostly_harmless/Projects/CRLM/src/crlm_v2/reporting/build_tables_and_figures.py:1275) · [Published claim](/home/mostly_harmless/Projects/CRLM/src/crlm_v2/reporting/build_tables_and_figures.py:1776)
+
+6. **Figure 01 publishes an incomplete lineage macro.** For a pooled deployment with lineage AUROCs `[0.9, NaN, NaN]`, M8 plotted `0.9`. M6’s three-lineage macro is unavailable for those same inputs. M8 drops missing values before taking the mean. Consume the M6 macro output or require one finite value from each of the three canonical lineages for each plotted metric. [Missing-value removal](/home/mostly_harmless/Projects/CRLM/src/crlm_v2/reporting/build_tables_and_figures.py:371) · [Figure aggregation](/home/mostly_harmless/Projects/CRLM/src/crlm_v2/reporting/build_tables_and_figures.py:396) · [M6 macro contract](/home/mostly_harmless/Projects/CRLM/src/crlm_v2/evaluation/metrics_eight_dims.py:1178)
+
+7. **The wet-lab rule makes conclusions unsupported by the interval.** For `D_T=1`, `D_N=0.6`, and lower bounds of `0.4`, omitting the optional upper bound returned `PASS_METASTASIS_SPECIFIC_BEYOND_ORGAN_BG`. Supplying `0.8` returned `INCONCLUSIVE_UNDERPOWERED`. A ratio of `1.2` with interval `[0.7, 1.5]` also returned `NOT_DOMINANT`, while the card says the background remains smaller. Require an upper bound below `0.5` for specificity and below `1` for a conclusive subdominance claim. Otherwise report the threshold conclusion the interval supports. [Subdominance branch](/home/mostly_harmless/Projects/CRLM/src/crlm_v2/mechanism/wetlab_hypothesis_spec.py:218) · [Specificity branch](/home/mostly_harmless/Projects/CRLM/src/crlm_v2/mechanism/wetlab_hypothesis_spec.py:234) · [Card wording](/home/mostly_harmless/Projects/CRLM/src/crlm_v2/mechanism/wetlab_hypothesis_spec.py:479)
+
+8. **The wet-lab card applies candidate direction twice.** A `T_NK` candidate with `direction=-1` produced a card requiring an *increase* in an endpoint already multiplied by `direction`. If raw LM–PT lysis moves from `−10` to `−5` under blockade, the oriented endpoint moves from `+10` to `+5`, a 50% attenuation. The card asks for movement the other way. Define attenuation once on the oriented endpoint and use that definition for both candidate directions. [Endpoint definition](/home/mostly_harmless/Projects/CRLM/src/crlm_v2/mechanism/wetlab_hypothesis_spec.py:163) · [Direction-dependent wording](/home/mostly_harmless/Projects/CRLM/src/crlm_v2/mechanism/wetlab_hypothesis_spec.py:362) · [Emitted criterion](/home/mostly_harmless/Projects/CRLM/src/crlm_v2/mechanism/wetlab_hypothesis_spec.py:469)
+
+9. **Test 15 still permits changes to scientific results and the canonical handoff.** Eight targeted changes each passed all five unmodified tests. The most consequential discarded donor signs, changed the batched GSEA null, or disabled canonical index selection or digest comparison. Add independent signed-tail and tied-null expectations, exercise both GSEA callers, run the canonical index default with a stale digest case, and assert the meaning of the emitted report and protocol text. [Sign fixture](/home/mostly_harmless/Projects/CRLM/tests/test_15_xenium_coords_and_proxy_mask.py:1188) · [GSEA assertions](/home/mostly_harmless/Projects/CRLM/tests/test_15_xenium_coords_and_proxy_mask.py:1442) · [Shared-draw assertion](/home/mostly_harmless/Projects/CRLM/tests/test_15_xenium_coords_and_proxy_mask.py:1541) · [Card assertion](/home/mostly_harmless/Projects/CRLM/tests/test_15_xenium_coords_and_proxy_mask.py:1904) · [Explicit index fixture](/home/mostly_harmless/Projects/CRLM/tests/test_15_xenium_coords_and_proxy_mask.py:2541)
+
+## P2
+
+1. **The cached test verdict omits actual test inputs.** The collected dependency map excluded the three frozen GMTs used by Test 15 and the checked-in nuclear-gene panel used by Test 04. Changing fixture copies of both input types left the map identical. Add those consumed resources to the verdict dependency set. The separate upstream DAG provides independent protection for registered resources. [Collector](/home/mostly_harmless/Projects/CRLM/src/crlm_v2/reporting/verify_v2_integrity.py:289) · [Python-only traversal](/home/mostly_harmless/Projects/CRLM/src/crlm_v2/reporting/verify_v2_integrity.py:310) · [Test 04 input](/home/mostly_harmless/Projects/CRLM/tests/test_04_library_mask_invariance.py:559) · [Test 15 input](/home/mostly_harmless/Projects/CRLM/tests/test_15_xenium_coords_and_proxy_mask.py:1288)
+
+2. **The historical `5/6` denominator mixes two populations.** M8 adds GSE164522’s historical author-labeled myeloid ≥50 count to GSE245552’s clinical four-tissue sampling count. The displayed number agrees with the specification. Its second source does not establish historical myeloid eligibility. Bind the denominator to a source that records that historical population. [Historical locator](/home/mostly_harmless/Projects/CRLM/src/crlm_v2/reporting/build_tables_and_figures.py:740) · [Specified population](/home/mostly_harmless/Projects/CRLM/docs/v2_plan/00_master_specification.md:13)
+
+3. **Two table DAG nodes retain unrelated inputs.** Table 01 acquires PaSCient status, and table 03 acquires M5 lock metadata used only in the ledger and narrative. Remove those inputs from the corresponding table-specific lists while retaining their ledger and report edges. [Table 01](/home/mostly_harmless/Projects/CRLM/src/crlm_v2/reporting/build_tables_and_figures.py:803) · [Table 03](/home/mostly_harmless/Projects/CRLM/src/crlm_v2/reporting/build_tables_and_figures.py:1087)
+
+4. **Table 01 labels program totals as clinical counts.** Six stable programs and two bound programs produced `n_pairs=6` and `n_quartets=2` on the `hk_panel_status` row. Emit named program-count rows and leave the clinical-count columns empty for those metrics. [Table 01 row construction](/home/mostly_harmless/Projects/CRLM/src/crlm_v2/reporting/build_tables_and_figures.py:1025)
+
+**P3 — 0.**
+
+## Test 15 mutation falsification
+
+Each mutation changed production behavior in memory and ran the unchanged Test 15 module in a fresh CPU process. **Killed** means pytest detected the change. **Survived** means all five cases passed.
+
+| Set | Killed | Survived | Changes exercised |
+|---|---:|---:|---|
+| R1 spatial and disclosure | 11 | 0 | Shuffled centroid order, self-neighbor inclusion, 63/64 occupancy acceptance, overlap routed to permutation, disabled panel intersection, broken rigid translation, ignored empirical overlap, forced `b=0`, strict `>` tail, identity across-slide BH, false M131N disclosure flag |
+| R1 remaining | 5 | 0 | Deleted M131N disclosure wording, enabled strict-scorer fallback, exploratory leakage into the primary family, accepted changed bound value, accepted changed source digest |
+| R2 previously killed | 4 | 0 | Counted nonexchangeable senders, admitted `d=0` to the inner ring, retained the previous closure node, shrank the M4 GSEA universe |
+| **R2 previous survivors** | **5** | **0** | Stubbed live M8 `verify_stage`, split all equal-score GSEA blocks, averaged only exporting M4 folds, removed both figure 01 metric bars, restored collection-specific GSEA seeds and disabled shared draws |
+| **Requested R3 additions** | **4** | **0** | Restored the inconsistent sign-flip reduction, accepted a positional `@kv:` swap, classified negative `D_N` as reproduction, admitted the auxiliary M6 cohort to the primary loader |
+| Additional focused mutations | 0 | 8 | Listed below |
+| **Total** | **29** | **8** | **37 mutations** |
+
+The eight survivors were:
+
+- **L–R, two.** Replacing accepted donor differences with their absolute values passed. A second mutation using different unguarded mean reductions also passed, although an independent four-donor fixture then returned `p=0` where exact enumeration gave `1/16`.
+- **GSEA, two.** Splitting ties only in the batched null passed. Disabling shared draws only on the M4 attribution path also passed. The current cross-collection assertion observes the candidate path.
+- **M7 index, two.** Removing index digest comparison passed. Removing automatic selection of the canonical index also passed. The end-to-end test supplies its index explicitly.
+- **Published wording, two.** Changing “evaluable” to “unevaluable” around intact report bindings passed. Changing the wet-lab card from “NEVER constitutes reproduction” to “constitutes reproduction” also passed with the decision-code token intact.
+
+**Verification scope.** I reviewed all 11 owned files on branch `V2`. The baseline was **5 passed in 7.87 seconds**. Two successive canonical-layout fixture packaging runs passed with real subprocess execution of their 16 synthetic stage tests. That verifies packaging behavior on those fixtures. Production release-gate status remains unverified. All probes used the requested CPU environment. The workspace was unchanged, and none of the prohibited data, cache paths, or branch history was opened.

@@ -1,0 +1,244 @@
+schema_version: "2.7.0"
+root_raw_dir: "data/raw"
+dev_root: "data/raw/dev"
+vault_external_root: "data/raw/vault_external"
+
+cohorts:
+  GSE245552:
+    role: "Dev-D1"
+    partition: "dev"
+    tier: "development_primary"
+    raw_dir: "data/raw/dev/GSE245552"
+    physical_format: "10x_mtx_per_library"
+    platform: "10x_5prime_v2"
+    expression_scale: "raw_integer_umi"
+    n_libraries: 39
+    n_tumor_libraries: 33
+    n_normal_libraries: 6
+    tumor_feature_count: 29569
+    normal_feature_count: 29922
+    tumor_missing_feature_count: 353
+    tumor_missing_mt_count: 13
+    clinical_ceilings:
+      n_donors: 16
+      n_pt_libraries: 16
+      n_pt_donors: 15
+      n_lm_libraries: 17
+      n_lm_donors: 14
+      n_tumor_pairs: 13
+      n_rectal_primary: 7
+      n_donors_with_normal: 5
+      n_nc_libraries: 4
+      n_nl_libraries: 2
+      n_tumor_only_donors: 11
+      n_quartet_donors: 1
+      quartet_donors: ["Pt18"]
+      multi_lesion_donors:
+        Pt08: "2_PT_plus_2_LM"
+      lm_only_donors: ["Pt16"]
+      treatment_status: "unknown"
+    qc_policy:
+      shared_nuclear_gene_subset_before_cp10k: true
+      shared_nuclear_gene_count: 29569
+      symmetric_mt_free_qc: true
+      apply_mt_filter_on_normal: false
+      min_genes_nuclear: 250
+      within_library_mad_max: 4.0
+      scrublet_enabled: true
+      scrublet_seed_adapter: "derive_seed32"
+    pretraining_overlap_tag: "NOT_IN_CONFIG_CELL_OVERLAP_UNPROVEN"
+    clinical_overlap_audit_pair: "GSE178318"
+
+  GSE164522:
+    role: "Dev-D2"
+    partition: "dev"
+    tier: "development_primary"
+    raw_dir: "data/raw/dev/GSE164522"
+    physical_format: "dense_csv_gz_with_meta"
+    platform: "10x_5prime_cd45_sorted"
+    expression_scale: "continuous_log1p_cp10k"
+    n_genes: 24662
+    excluded_tissues: ["PBMC", "LN"]
+    clinical_ceilings:
+      n_donors: 10
+      n_pt_samples: 10
+      n_lm_samples: 11
+      n_nc_samples: 10
+      n_nl_samples: 11
+      n_tumor_pairs: 10
+      n_quartet_donors: 10
+      multi_lesion_donors:
+        patient09: "2_LM_plus_2_NL"
+      legacy_author_label_ge50_reference_only:
+        tumor_pairs: {T_NK: 10, Myeloid: 8, B_Plasma: 10}
+        quartets: {T_NK: 10, Myeloid: 5, B_Plasma: 10}
+    qc_policy:
+      symmetric_mt_free_qc: true
+      min_genes_nuclear: 250
+      within_library_mad_max: 4.0
+      scrublet_enabled: false
+      fabricate_log_umi_allowed: false
+      fabricate_integer_counts_via_round_expm1_allowed: false
+    pretraining_overlap_tag: "POTENTIAL_PRETRAINING_OVERLAP"
+
+  GSE315534:
+    role: "Ext-E1a"
+    partition: "vault_external"
+    tier: "external_primary_confirmatory"
+    raw_dir: "data/raw/vault_external/GSE315534"
+    physical_format: "10x_mtx_per_library"
+    platform: "10x"
+    expression_scale: "raw_integer_umi"
+    n_libraries: 15
+    approximate_size_gb: 0.88
+    clinical_ceilings:
+      n_donors: 6
+      treatment_status: "neoadjuvant_naive_all_6"
+      n_crlm_donors: 3
+      n_non_metastatic_crc_donors: 3
+      n_tumor_pairs_max: 3
+      n_quartet_donors_max: 0
+      min_one_sided_sign_flip_p: 0.125
+      crlm_tissues: ["PT", "LM", "NC"]
+      non_metastatic_tissues: ["PT", "NC"]
+      has_nl: false
+    evaluation_policy:
+      task_a_primary_scope: "3_CRLM_PT_vs_3_LM_only"
+      non_metastatic_pt_role: "metastasis_specificity_auxiliary_table"
+      symmetric_mt_filter_max_pct: 20.0
+    pretraining_overlap_tag: "POST_CUTOFF_PUBLIC_NOT_IN_CONFIG"
+
+  GSE225857:
+    role: "Ext-E1b"
+    partition: "vault_external"
+    tier: "external_primary_confirmatory_conditional"
+    raw_dir: "data/raw/vault_external/GSE225857"
+    physical_format: "merged_union_zeropad_txt_gz_with_meta"
+    platform: "BD_Rhapsody_WTA_7AbSeq"
+    expression_scale: "raw_integer_umi"
+    merged_matrix_gsms: ["GSM7058754", "GSM7058755"]
+    excluded_modalities: ["6_unpaired_Visium_slides"]
+    approximate_size_gb: 0.64
+    clinical_ceilings:
+      n_donors_clinical: 6
+      clinical_patient_ids: ["P0107", "P0115", "P0813", "P0920", "P1125", "P1231"]
+      treatment_status: "chemotherapy_treated_all_6"
+      donor_without_nc: "P0920"
+      n_tumor_pairs_max: 6
+      n_quartet_donors_max: 5
+    evaluation_policy:
+      requires_m0_traceability_gate: true
+      include_only_traceable_unique_in_primary: true
+      fallback_if_untraceable: "code_level_descriptive_only_disable_level1"
+      unknown_zero_mask_policy: "UNKNOWN_ZERO_MASKED_OUT"
+      known_literature_direction_suffix: "[KNOWN_225857_LIT_DIR]"
+      symmetric_mt_filter_max_pct: 20.0
+
+  E-MTAB-11536:
+    role: "Ext-E1c"
+    partition: "vault_external"
+    tier: "external_normal_organ_specificity"
+    raw_dir: "data/raw/vault_external/E-MTAB-11536"
+    physical_format: "backed_h5ad"
+    platform: "10x_cross_tissue_immune_atlas"
+    expression_scale: "raw_integer_umi_CountAdded"
+    approximate_size_gb: 5.13
+    clinical_ceilings:
+      n_deceased_donors: 12
+      n_liver_lv_donors: 7
+      n_true_colon_cl_donors: 1
+      true_colon_donor: "A29"
+      n_cecum_ca_donors: 4
+      ge50_liver_colon_myeloid_pairs: 0
+      ge50_liver_colon_b_plasma_pairs: 0
+    evaluation_policy:
+      filter_stimulation_condition: "unstimulated"
+      prohibit_celltypist_prior_or_truth: true
+      report_organs_separately: ["LV", "CL", "CA"]
+      symmetric_mt_filter_max_pct: 20.0
+    pretraining_overlap_tag: "IN_CELLXGENE_AND_CELLTYPIST"
+
+  GSE178318:
+    role: "Ext-E2a"
+    partition: "vault_external"
+    tier: "external_historical_review"
+    raw_dir: "data/raw/vault_external/GSE178318"
+    physical_format: "10x_mtx_merged"
+    platform: "10x"
+    expression_scale: "raw_integer_umi"
+    clinical_ceilings:
+      n_donors: 6
+      n_tumor_pairs: 6
+      n_untreated_pairs: 3
+      n_chemo_pairs: 3
+      has_normal: false
+    evaluation_policy:
+      report_stratified: ["3_untreated", "3_chemo", "6_pooled"]
+      clinical_overlap_audit_pair: "GSE245552"
+
+  GSE203608:
+    role: "Ext-E2b"
+    partition: "vault_external"
+    tier: "external_historical_review"
+    raw_dir: "data/raw/vault_external/GSE203608"
+    physical_format: "annotated_expression_with_v1_meta"
+    platform: "10x"
+    expression_scale: "raw_integer_umi"
+    annotation_lock:
+      version: "v1_126014_rows"
+      in_vivo_allowed_sample_types: ["Colon", "Tumor", "Liver", "LiverMet"]
+      in_vivo_cell_count: 59661
+      excluded_v2_cultured_or_na_rows: 20974
+    clinical_ceilings:
+      n_donors: 15
+      n_donor_tissue_units: 24
+      n_mss_tumor_pairs: 4
+      n_quartet_donors: 1
+      quartet_donor: "09"
+      conflict_sensitivity_donor: "49"
+
+  GSE298084:
+    role: "Ext-E2c"
+    partition: "vault_external"
+    tier: "external_peritumoral_boundary_exploratory"
+    raw_dir: "data/raw/vault_external/GSE298084"
+    physical_format: "10x_mtx_per_library"
+    platform: "10x_5prime_cd45_sorted"
+    expression_scale: "raw_integer_umi"
+    excluded_libraries: ["2_PBMC_libraries"]
+    clinical_ceilings:
+      n_peritumoral_pairs: 3
+      tissues: ["peritumoral_colon", "peritumoral_liver"]
+      treatment_status: "unknown"
+
+  GSE335552:
+    role: "Ext-E3"
+    partition: "vault_external"
+    tier: "external_m7_spatial_local_association"
+    raw_dir: "data/raw/vault_external/GSE335552"
+    physical_format: "xenium_h5_plus_cells_parquet"
+    platform: "10x_Xenium"
+    expression_scale: "targeted_panel_counts"
+    clinical_ceilings:
+      n_slides: 4
+      n_donors: 3
+      slides:
+        GSM9815454_tumor1_M242T: {donor: "M242", tissue: "LM", n_genes: 462}
+        GSM9815455_tumor2_M131T: {donor: "M131", tissue: "LM", n_genes: 462}
+        GSM9815456_tumor3_M397T: {donor: "M397", tissue: "LM", n_genes: 319}
+        GSM9815457_AdjNormal_M131N: {donor: "M131", tissue: "NL", n_genes: 462}
+      shared_panel_intersection: 309
+      paired_tumor_normal_donors: ["M131"]
+      has_pt: false
+    spatial_policy:
+      hepatocyte_markers_measured: {ALB: false, ASGR1: false, TTR: false}
+      hepatocyte_roi_status: "UNESTIMABLE_NO_MARKERS"
+      epcam_region_label: "EPCAM+_epithelial_enriched"
+      normal_cholangiocyte_epcam_disclosure: true
+      tile_size_um: 150.0
+      proxy_subgrid_um: 15.0
+      sender_core_bounds_um: [45.0, 105.0]
+      support_frame_bounds_um: [15.0, 135.0]
+      neighborhood_radius_um: 30.0
+      exclude_self_neighbor: true
+      require_disjoint_subpops_for_tile_permutation: true

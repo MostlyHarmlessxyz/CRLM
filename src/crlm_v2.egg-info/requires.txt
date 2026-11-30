@@ -1,0 +1,15 @@
+numpy<3.0,>=1.26
+scipy>=1.13
+pandas>=2.2
+scikit-learn>=1.5
+h5py>=3.11
+pyarrow>=16.0
+anndata>=0.10
+scanpy>=1.10
+torch>=2.5
+xgboost>=2.1
+scrublet>=0.2.3
+pyyaml>=6.0
+matplotlib>=3.9
+psutil>=6.0
+pytest>=8.2

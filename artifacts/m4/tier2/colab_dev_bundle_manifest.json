@@ -1,0 +1,1752 @@
+{
+  "bundle_rel_path": "artifacts/v2_cache/colab_bundles/m4_tier2_dev_bundle.tar",
+  "bundle_sha256": "5994b6340bec292b0516e0e7e028ec7b1e051790618ca840ecd2bc63300d2e1f",
+  "bundle_size_bytes": 3217346560,
+  "dev_cohorts_verified_only": [
+    "GSE164522",
+    "GSE245552"
+  ],
+  "files": [
+    {
+      "path": "artifacts/m0/pascient_availability.json",
+      "sha256": "61b3c3e04dd4c38bdff633d374bddef7b6028e2b93fe874d4e26a4122e7cfb1b",
+      "size_bytes": 4500
+    },
+    {
+      "path": "artifacts/m1/donor_splits.json",
+      "sha256": "8aaac88820ebdc0eb56cefe3f5287180f378291bfe505c10dfa66b23510dd631",
+      "size_bytes": 166475
+    },
+    {
+      "path": "artifacts/m1/libraries/GSE164522__patient08__metastasis_normal/library_meta.json",
+      "sha256": "5338b40f5d15bfdb94352bf92026e3eba0872238b7949994e1a8ef35107123c9",
+      "size_bytes": 885364
+    },
+    {
+      "path": "artifacts/m1/libraries/GSE164522__patient08__metastasis_normal/qc_pass_matrix.npz",
+      "sha256": "c74f3c1e9226149548480f5680f6ca7d91d9f32905d8b868aeff57d5c06901f4",
+      "size_bytes": 9810484
+    },
+    {
+      "path": "artifacts/m1/libraries/GSE164522__patient08__metastasis_tumor/library_meta.json",
+      "sha256": "be6acc5d3c0e1fcd3a6f4418e36a16c4887e84831f1a2dccc211185adee2e7d8",
+      "size_bytes": 839833
+    },
+    {
+      "path": "artifacts/m1/libraries/GSE164522__patient08__metastasis_tumor/qc_pass_matrix.npz",
+      "sha256": "8124cd26142eb23b746db8a513fc67d922b269bf8f9fd0991db6763f87bb5f91",
+      "size_bytes": 6623733
+    },
+    {
+      "path": "artifacts/m1/libraries/GSE164522__patient08__primary_normal/library_meta.json",
+      "sha256": "387511c32388a175c07306506411ec4491d734082ca499850e800f536fa8af55",
+      "size_bytes": 830023
+    },
+    {
+      "path": "artifacts/m1/libraries/GSE164522__patient08__primary_normal/qc_pass_matrix.npz",
+      "sha256": "58396add9c5f4f113d415b44c313d6bf6bbec8acd20c0ee986421caac4e97aa9",
+      "size_bytes": 4492643
+    },
+    {
+      "path": "artifacts/m1/libraries/GSE164522__patient08__primary_tumor/library_meta.json",
+      "sha256": "75238d23b469feb0e8ad340273fc8d9cdfd51a44ee81465b2a1315e4546451d1",
+      "size_bytes": 812361
+    },
+    {
+      "path": "artifacts/m1/libraries/GSE164522__patient08__primary_tumor/qc_pass_matrix.npz",
+      "sha256": "8b78c305980cf38b386c47515b6cb1c3bcb6271d695ca18186994c69d981ab6c",
+      "size_bytes": 2234399
+    },
+    {
+      "path": "artifacts/m1/libraries/GSE164522__patient09__metastasis_normal1/library_meta.json",
+      "sha256": "1dd4257dc3076e50fab383d73a4fb0a5a7364827ccef1bfe11e270c62771a9e0",
+      "size_bytes": 907883
+    },
+    {
+      "path": "artifacts/m1/libraries/GSE164522__patient09__metastasis_normal1/qc_pass_matrix.npz",
+      "sha256": "fae7dad1e02d62691c4305e4e0b931741e33aa6c328e5d33723e3138809b13b5",
+      "size_bytes": 13996101
+    },
+    {
+      "path": "artifacts/m1/libraries/GSE164522__patient09__metastasis_normal2/library_meta.json",
+      "sha256": "24ee322f9b3d0703a14db883c7ceaecbe8093d57d32057d81441a69a14529ef2",
+      "size_bytes": 861315
+    },
+    {
+      "path": "artifacts/m1/libraries/GSE164522__patient09__metastasis_normal2/qc_pass_matrix.npz",
+      "sha256": "a4bcbf71c7910d6c54bd993c19e005a8a99c38a3627db6c06f76dc57342511b9",
+      "size_bytes": 8612469
+    },
+    {
+      "path": "artifacts/m1/libraries/GSE164522__patient09__metastasis_tumor1/library_meta.json",
+      "sha256": "01c4f17c955a017497c03599603175716324fff840f5740d02f7397f8d1d9514",
+      "size_bytes": 810116
+    },
+    {
+      "path": "artifacts/m1/libraries/GSE164522__patient09__metastasis_tumor1/qc_pass_matrix.npz",
+      "sha256": "4531e7c04bf2199e9723216f47a70bbac10256b23bfc5a84e457c03189aa7a43",
+      "size_bytes": 3374151
+    },
+    {
+      "path": "artifacts/m1/libraries/GSE164522__patient09__metastasis_tumor2/library_meta.json",
+      "sha256": "16d0b064713af995baf52e33dd3c8daeac6ef2ad22603a726c88f6bfd725befc",
+      "size_bytes": 800851
+    },
+    {
+      "path": "artifacts/m1/libraries/GSE164522__patient09__metastasis_tumor2/qc_pass_matrix.npz",
+      "sha256": "902f41e67fbda4b9ecfa35e1022b104f72ad5beab1c19a852ea4e33ddb2e4827",
+      "size_bytes": 1208578
+    },
+    {
+      "path": "artifacts/m1/libraries/GSE164522__patient09__primary_normal/library_meta.json",
+      "sha256": "999553214f69fded039b7f87ee16901ca14da2fb6efdfc2337ad5ac8bdcbdba3",
+      "size_bytes": 840911
+    },
+    {
+      "path": "artifacts/m1/libraries/GSE164522__patient09__primary_normal/qc_pass_matrix.npz",
+      "sha256": "d3de6f788d93b5874218477968274acb80fbf899ee28123ae0db34a6c4661b96",
+      "size_bytes": 5772660
+    },
+    {
+      "path": "artifacts/m1/libraries/GSE164522__patient09__primary_tumor/library_meta.json",
+      "sha256": "0dd39f0ccca6f1da76f963ea8c9c8221e28cfaf965298130c5fec6e27ecd059d",
+      "size_bytes": 835964
+    },
+    {
+      "path": "artifacts/m1/libraries/GSE164522__patient09__primary_tumor/qc_pass_matrix.npz",
+      "sha256": "58ef1bbab186743a917afaa813dfe0306787f8e43d4ebc2a97c428c9dbe38657",
+      "size_bytes": 6363771
+    },
+    {
+      "path": "artifacts/m1/libraries/GSE164522__patient10__metastasis_normal/library_meta.json",
+      "sha256": "02d628b4293b2effbaf88a63858b5ec2c680b6b6a326e3f75a55edfffd9c1461",
+      "size_bytes": 901350
+    },
+    {
+      "path": "artifacts/m1/libraries/GSE164522__patient10__metastasis_normal/qc_pass_matrix.npz",
+      "sha256": "83fd3c1ea48b57ef57209544de2dcb66cf7e3a2c97618a4ce7dfd23f77557313",
+      "size_bytes": 13496863
+    },
+    {
+      "path": "artifacts/m1/libraries/GSE164522__patient10__metastasis_tumor/library_meta.json",
+      "sha256": "6cb89556f89d252295bb5c47c2666378d6c6ae688087ceb676ac6c89178df704",
+      "size_bytes": 850099
+    },
+    {
+      "path": "artifacts/m1/libraries/GSE164522__patient10__metastasis_tumor/qc_pass_matrix.npz",
+      "sha256": "b9678ec2b7a2c98c5dae93e8896a1397cc8472e49c939be2e2e19bdddf618ebd",
+      "size_bytes": 8803692
+    },
+    {
+      "path": "artifacts/m1/libraries/GSE164522__patient10__primary_normal/library_meta.json",
+      "sha256": "7d2d7212f52d1ce364b5915a0642a44c8f3eac5493f064c77cf00d203ac564c4",
+      "size_bytes": 833242
+    },
+    {
+      "path": "artifacts/m1/libraries/GSE164522__patient10__primary_normal/qc_pass_matrix.npz",
+      "sha256": "78abb2fe8e3a3ddc5acd57a351bfa6012b4cc79afe685897bd58942693d6ecb1",
+      "size_bytes": 6072290
+    },
+    {
+      "path": "artifacts/m1/libraries/GSE164522__patient10__primary_tumor/library_meta.json",
+      "sha256": "d823e5e8b4fbd908857b92cf5583568d2a34cfe76dfdc528a0d1f64e7ad26847",
+      "size_bytes": 884269
+    },
+    {
+      "path": "artifacts/m1/libraries/GSE164522__patient10__primary_tumor/qc_pass_matrix.npz",
+      "sha256": "596df715dfcf24ff9ae3d7f7170c30456e8abe69db686b6b66d787859bd0adff",
+      "size_bytes": 16805883
+    },
+    {
+      "path": "artifacts/m1/libraries/GSE164522__patient11__metastasis_normal/library_meta.json",
+      "sha256": "568af09c77e5c6b10b85edff8f9e43ba06810d301437e7090d634c8af1f98dda",
+      "size_bytes": 976274
+    },
+    {
+      "path": "artifacts/m1/libraries/GSE164522__patient11__metastasis_normal/qc_pass_matrix.npz",
+      "sha256": "62b5e4f4eee9e5ba777bc4e422bb9de46edead8d23127b8f08d7507591995a27",
+      "size_bytes": 33045830
+    },
+    {
+      "path": "artifacts/m1/libraries/GSE164522__patient11__metastasis_tumor/library_meta.json",
+      "sha256": "d807b1ded79c9d661f11d4299bb7fc813f11003c000ac0fade03fa3d976eb09b",
+      "size_bytes": 933150
+    },
+    {
+      "path": "artifacts/m1/libraries/GSE164522__patient11__metastasis_tumor/qc_pass_matrix.npz",
+      "sha256": "85ccf740f78aeae7989fee0b6dfa64c1227209b17dd247fb19670df113a8d968",
+      "size_bytes": 19946087
+    },
+    {
+      "path": "artifacts/m1/libraries/GSE164522__patient11__primary_normal/library_meta.json",
+      "sha256": "01b4a94c7d959344cf0ee36b4b32708c99bfaeb6cbef5bd210065a1cd28409ae",
+      "size_bytes": 883220
+    },
+    {
+      "path": "artifacts/m1/libraries/GSE164522__patient11__primary_normal/qc_pass_matrix.npz",
+      "sha256": "cc89c44e992734ae23879baa4eec5c3ee592bef5fc6b4969c11b845fb4f1a443",
+      "size_bytes": 12993476
+    },
+    {
+      "path": "artifacts/m1/libraries/GSE164522__patient11__primary_tumor/library_meta.json",
+      "sha256": "a39b91aea66b3157cce431a93b97c67c62987c476bc3f800fed7688593f861b3",
+      "size_bytes": 883269
+    },
+    {
+      "path": "artifacts/m1/libraries/GSE164522__patient11__primary_tumor/qc_pass_matrix.npz",
+      "sha256": "237dd1640742cef51ea911af1e37d0a8c0da1a1beeb4a9b9713cf766a3d515ef",
+      "size_bytes": 14146825
+    },
+    {
+      "path": "artifacts/m1/libraries/GSE164522__patient12__metastasis_normal/library_meta.json",
+      "sha256": "55180d887422f975a518a1dbe61ff769f9306732df86b1b7b85917d50222dce8",
+      "size_bytes": 1078418
+    },
+    {
+      "path": "artifacts/m1/libraries/GSE164522__patient12__metastasis_normal/qc_pass_matrix.npz",
+      "sha256": "7cf0f27dec2886ffc6445f6067faa57ccbcf9994686fb9f701047ee0d2cb3eb3",
+      "size_bytes": 37247468
+    },
+    {
+      "path": "artifacts/m1/libraries/GSE164522__patient12__metastasis_tumor/library_meta.json",
+      "sha256": "f9ce7e8b65ac70b427403066b348f9e2c1e5b40e9f272ddea235f090c867d51f",
+      "size_bytes": 952915
+    },
+    {
+      "path": "artifacts/m1/libraries/GSE164522__patient12__metastasis_tumor/qc_pass_matrix.npz",
+      "sha256": "a1db636d9583f2f4433e931b0665270974c990a5181efbdd806c3faecc69d159",
+      "size_bytes": 21533613
+    },
+    {
+      "path": "artifacts/m1/libraries/GSE164522__patient12__primary_normal/library_meta.json",
+      "sha256": "29b8d5e88709ce72259796cf6562d57db88841e0e444b7a75644de6097a53fa9",
+      "size_bytes": 976260
+    },
+    {
+      "path": "artifacts/m1/libraries/GSE164522__patient12__primary_normal/qc_pass_matrix.npz",
+      "sha256": "d0511629af030e6bb0d2b5912ccd6c5ee523e18e3a86f6fae427f0b883604a08",
+      "size_bytes": 24099565
+    },
+    {
+      "path": "artifacts/m1/libraries/GSE164522__patient12__primary_tumor/library_meta.json",
+      "sha256": "8c6616e6e7e5f8573d3c20a006d969b98556b1f04490a3935e881e1f2f768df4",
+      "size_bytes": 906731
+    },
+    {
+      "path": "artifacts/m1/libraries/GSE164522__patient12__primary_tumor/qc_pass_matrix.npz",
+      "sha256": "bfd3a8304911494e36b866481d89a9b181d49e75e3c07a8ecc43a818cf76ca89",
+      "size_bytes": 16654562
+    },
+    {
+      "path": "artifacts/m1/libraries/GSE164522__patient13__metastasis_normal/library_meta.json",
+      "sha256": "2c2b16cfd1760e2c6ff679e37ced1de439dbeedfce776b5e2addcb5113d9eed6",
+      "size_bytes": 913661
+    },
+    {
+      "path": "artifacts/m1/libraries/GSE164522__patient13__metastasis_normal/qc_pass_matrix.npz",
+      "sha256": "c377662bd2880ec0d9f653e30d919916d5528afd792b83800465fa5503e15c92",
+      "size_bytes": 17320560
+    },
+    {
+      "path": "artifacts/m1/libraries/GSE164522__patient13__metastasis_tumor/library_meta.json",
+      "sha256": "45e13199fbd18263e5f0e46f04cebcb91f7ff4a05e70829b656a81349098efe3",
+      "size_bytes": 963742
+    },
+    {
+      "path": "artifacts/m1/libraries/GSE164522__patient13__metastasis_tumor/qc_pass_matrix.npz",
+      "sha256": "9e6dbaebc575b870be36674ed63b1af66c28d210f594d224eb454edc22e053f2",
+      "size_bytes": 22955522
+    },
+    {
+      "path": "artifacts/m1/libraries/GSE164522__patient13__primary_normal/library_meta.json",
+      "sha256": "091c6ea68b1c6b675568e71d33e84c1950c1b6b6e9639ed1106f703d7fb42ea7",
+      "size_bytes": 817497
+    },
+    {
+      "path": "artifacts/m1/libraries/GSE164522__patient13__primary_normal/qc_pass_matrix.npz",
+      "sha256": "1de983c51dd68087764624c3bf3ab020c93347e59014236284642f8f202df61c",
+      "size_bytes": 3635950
+    },
+    {
+      "path": "artifacts/m1/libraries/GSE164522__patient13__primary_tumor/library_meta.json",
+      "sha256": "15f445f303225ea67a92ca6179f230835dcaf55fb9dff983684ddbfa5be8aa74",
+      "size_bytes": 935459
+    },
+    {
+      "path": "artifacts/m1/libraries/GSE164522__patient13__primary_tumor/qc_pass_matrix.npz",
+      "sha256": "b42d7ec75b6619b42639a97a3948b6a28327c71d2696235f83067dbed19f8773",
+      "size_bytes": 20077962
+    },
+    {
+      "path": "artifacts/m1/libraries/GSE164522__patient14__metastasis_normal/library_meta.json",
+      "sha256": "89ba93d81d407d8dc8e018240ba9fd3185274a85d2c873c5619f760967565c98",
+      "size_bytes": 879829
+    },
+    {
+      "path": "artifacts/m1/libraries/GSE164522__patient14__metastasis_normal/qc_pass_matrix.npz",
+      "sha256": "643f5bcda1462a6d85abac6d6b33bb9561cd22144fa08bcc30e29d8e62e3bacf",
+      "size_bytes": 10574347
+    },
+    {
+      "path": "artifacts/m1/libraries/GSE164522__patient14__metastasis_tumor/library_meta.json",
+      "sha256": "7c864074a8d68616790f6c475df4ba6975bf57c51341babca5b971061ff22f42",
+      "size_bytes": 934664
+    },
+    {
+      "path": "artifacts/m1/libraries/GSE164522__patient14__metastasis_tumor/qc_pass_matrix.npz",
+      "sha256": "be97f6b8deb721cda81989a730e5305efc44c8ad4d0c029b615c9a2a8daa7945",
+      "size_bytes": 18491533
+    },
+    {
+      "path": "artifacts/m1/libraries/GSE164522__patient14__primary_normal/library_meta.json",
+      "sha256": "e1cc302f9f04265de6e48f5584535a94956dbb5e5e461ece41b6d432807cda1d",
+      "size_bytes": 923018
+    },
+    {
+      "path": "artifacts/m1/libraries/GSE164522__patient14__primary_normal/qc_pass_matrix.npz",
+      "sha256": "43fcb06355b594d9aae9eae41d9ccc779dce7c9b03de3c56f6f29a592d091fc0",
+      "size_bytes": 20552372
+    },
+    {
+      "path": "artifacts/m1/libraries/GSE164522__patient14__primary_tumor/library_meta.json",
+      "sha256": "46c396d98616f565e0f35bb53b75188a0cfba963f902d81682e213693b859e19",
+      "size_bytes": 960085
+    },
+    {
+      "path": "artifacts/m1/libraries/GSE164522__patient14__primary_tumor/qc_pass_matrix.npz",
+      "sha256": "dece0005216f86ebc2b7742c808e298f17129d9f5f0cf3cfe20762ff3ad3d537",
+      "size_bytes": 23400055
+    },
+    {
+      "path": "artifacts/m1/libraries/GSE164522__patient15__metastasis_normal/library_meta.json",
+      "sha256": "9d68a4a74d2a19e127f52785a9504949bdc2d3894bfc4cf6c64d3e392f297f80",
+      "size_bytes": 878345
+    },
+    {
+      "path": "artifacts/m1/libraries/GSE164522__patient15__metastasis_normal/qc_pass_matrix.npz",
+      "sha256": "716f64ff14502475292dbb76072f255bb8278f6c4243de7f9388426c56eb936a",
+      "size_bytes": 13623875
+    },
+    {
+      "path": "artifacts/m1/libraries/GSE164522__patient15__metastasis_tumor/library_meta.json",
+      "sha256": "0f5b0f139eead2da467dc39801472b5a6e410ae0f366229ca6a185faf9ba3342",
+      "size_bytes": 842133
+    },
+    {
+      "path": "artifacts/m1/libraries/GSE164522__patient15__metastasis_tumor/qc_pass_matrix.npz",
+      "sha256": "dbb4890c84689b4172b588e4a0796bbcca5c6f4932a3eccb2e772da6f211dc86",
+      "size_bytes": 9682044
+    },
+    {
+      "path": "artifacts/m1/libraries/GSE164522__patient15__primary_normal/library_meta.json",
+      "sha256": "04deb5cf6dd354e3081bb33bf7f20015751dbe393a01e6649a18e892fd67afd8",
+      "size_bytes": 839561
+    },
+    {
+      "path": "artifacts/m1/libraries/GSE164522__patient15__primary_normal/qc_pass_matrix.npz",
+      "sha256": "8e791c6d6d473c7d00c77198896aff57e902befd1f3b8ff383a1fae60ee4868e",
+      "size_bytes": 8947610
+    },
+    {
+      "path": "artifacts/m1/libraries/GSE164522__patient15__primary_tumor/library_meta.json",
+      "sha256": "c5377677c21df77f0b03b40d63087517b1238a0c365fe291115e47a41d55b819",
+      "size_bytes": 905733
+    },
+    {
+      "path": "artifacts/m1/libraries/GSE164522__patient15__primary_tumor/qc_pass_matrix.npz",
+      "sha256": "9d30c471fb7798dfcebc97ccd02c44b607bdc00a5cb3cbbd21c6129bbe6e450c",
+      "size_bytes": 21241399
+    },
+    {
+      "path": "artifacts/m1/libraries/GSE164522__patient16__metastasis_normal/library_meta.json",
+      "sha256": "d05bd3406a36c19dbd06fc9423b069e7e4ac373b3f8ccb54bcbcc6aaa3a3cf76",
+      "size_bytes": 1050389
+    },
+    {
+      "path": "artifacts/m1/libraries/GSE164522__patient16__metastasis_normal/qc_pass_matrix.npz",
+      "sha256": "fcb0e5c0a20524d3c25fe5137bc0306bb5ccde0f21791af6e3c87ff173806fca",
+      "size_bytes": 35550784
+    },
+    {
+      "path": "artifacts/m1/libraries/GSE164522__patient16__metastasis_tumor/library_meta.json",
+      "sha256": "da7caa9c39de47c2ba1cc5bcfb9d99dcd90e5166d9112429ad4f7fe5c53530d0",
+      "size_bytes": 898725
+    },
+    {
+      "path": "artifacts/m1/libraries/GSE164522__patient16__metastasis_tumor/qc_pass_matrix.npz",
+      "sha256": "34d94dc652c7d26f9a8fd87ac54560967428d44f0b365b690b9f794072947806",
+      "size_bytes": 21629561
+    },
+    {
+      "path": "artifacts/m1/libraries/GSE164522__patient16__primary_normal/library_meta.json",
+      "sha256": "6e6565c7a6e2247b60875eb4d0ca1c4b87ef461693d9344fe525c42c7fca054b",
+      "size_bytes": 888673
+    },
+    {
+      "path": "artifacts/m1/libraries/GSE164522__patient16__primary_normal/qc_pass_matrix.npz",
+      "sha256": "8700f64a03fd644904016401b5e28825d062bad2afe62687b54fc7f17317c07c",
+      "size_bytes": 15111234
+    },
+    {
+      "path": "artifacts/m1/libraries/GSE164522__patient16__primary_tumor/library_meta.json",
+      "sha256": "7069c84cd0dfc8469b41fd19a2102d8d19a9937000a0a60c9a70cfcd57634b98",
+      "size_bytes": 930491
+    },
+    {
+      "path": "artifacts/m1/libraries/GSE164522__patient16__primary_tumor/qc_pass_matrix.npz",
+      "sha256": "2c38068cde0f21e97e6a4bf47da6a030b6d975187916b9f5607124a1cac871de",
+      "size_bytes": 21926496
+    },
+    {
+      "path": "artifacts/m1/libraries/GSE164522__patient17__metastasis_normal/library_meta.json",
+      "sha256": "c7973b2534c8e5acc0f1bcf1fcd6768a5eeca7f183d27b41a3e022e48c9ff804",
+      "size_bytes": 950759
+    },
+    {
+      "path": "artifacts/m1/libraries/GSE164522__patient17__metastasis_normal/qc_pass_matrix.npz",
+      "sha256": "465f1ffd242005540fea6ade8cda4457dbe43d30b650331297e13b05c9985af0",
+      "size_bytes": 23806025
+    },
+    {
+      "path": "artifacts/m1/libraries/GSE164522__patient17__metastasis_tumor/library_meta.json",
+      "sha256": "030c18991c7c544569acb3b38e9b2469e56888778602256effc1ac6522505312",
+      "size_bytes": 893620
+    },
+    {
+      "path": "artifacts/m1/libraries/GSE164522__patient17__metastasis_tumor/qc_pass_matrix.npz",
+      "sha256": "ea3fc90207ad24eb194a2bdd2a509d476fd06eedf2fc8255073a68d312e674e6",
+      "size_bytes": 16384061
+    },
+    {
+      "path": "artifacts/m1/libraries/GSE164522__patient17__primary_normal/library_meta.json",
+      "sha256": "c7aa99974f9a8f5f515533322f4e21841d04631c8ba648ab0e35ef493778ef1c",
+      "size_bytes": 901283
+    },
+    {
+      "path": "artifacts/m1/libraries/GSE164522__patient17__primary_normal/qc_pass_matrix.npz",
+      "sha256": "089e1d45b5a522f3474f2ce014bd843141044e794eb9bd545ccf0f44c6bafea6",
+      "size_bytes": 16020746
+    },
+    {
+      "path": "artifacts/m1/libraries/GSE164522__patient17__primary_tumor/library_meta.json",
+      "sha256": "13fea8d5b903226d95f69e6a6ac3d4544b4d469bdd0e4ec8b5e29976ad459712",
+      "size_bytes": 890668
+    },
+    {
+      "path": "artifacts/m1/libraries/GSE164522__patient17__primary_tumor/qc_pass_matrix.npz",
+      "sha256": "99df527347b08c20f75d0ac6e58edd7e5e8d15497ed5b82b3b556aecf08140b4",
+      "size_bytes": 17026840
+    },
+    {
+      "path": "artifacts/m1/libraries/GSE245552__GSM7844812_Pt01_T1/library_meta.json",
+      "sha256": "03186292b25b3d695857fdfa8d8f3cca8d10a497012d036b3a41a57d4341bd16",
+      "size_bytes": 1101992
+    },
+    {
+      "path": "artifacts/m1/libraries/GSE245552__GSM7844812_Pt01_T1/qc_pass_matrix.npz",
+      "sha256": "16481fd62593c3cea3fe5da601cde647a193aa61dd73744ab36505930dc2652d",
+      "size_bytes": 19344217
+    },
+    {
+      "path": "artifacts/m1/libraries/GSE245552__GSM7844813_Pt01_T2/library_meta.json",
+      "sha256": "cd6a5093b1bda1244dcceda32b5a5d8f82c35cd6c6f4729ee4b05f0f5e7e49d3",
+      "size_bytes": 1167646
+    },
+    {
+      "path": "artifacts/m1/libraries/GSE245552__GSM7844813_Pt01_T2/qc_pass_matrix.npz",
+      "sha256": "9f9953758b59029cbb5df019f81257b561e8e56e618594d56208ced14684302a",
+      "size_bytes": 36477791
+    },
+    {
+      "path": "artifacts/m1/libraries/GSE245552__GSM7844814_Pt02_T1/library_meta.json",
+      "sha256": "1c6692e7c0a7755d1a69f36a088828dd82b0be1826a6734dfbee8d1e28a69aef",
+      "size_bytes": 1073770
+    },
+    {
+      "path": "artifacts/m1/libraries/GSE245552__GSM7844814_Pt02_T1/qc_pass_matrix.npz",
+      "sha256": "9849bc4fa3b388d0e44a150b86580c95ce89a375070593d48c7e0098e724dbbe",
+      "size_bytes": 21713816
+    },
+    {
+      "path": "artifacts/m1/libraries/GSE245552__GSM7844815_Pt02_T2/library_meta.json",
+      "sha256": "7adf191419fa33fbc5fef523163cc6e5eea432197dc8629b72c9ee20dfa61d37",
+      "size_bytes": 1160673
+    },
+    {
+      "path": "artifacts/m1/libraries/GSE245552__GSM7844815_Pt02_T2/qc_pass_matrix.npz",
+      "sha256": "02a66963172239e55ed775c55135b7c0adc490a25269e178c3628df22bc5e32c",
+      "size_bytes": 35324728
+    },
+    {
+      "path": "artifacts/m1/libraries/GSE245552__GSM7844816_Pt03_T1/library_meta.json",
+      "sha256": "d4a7446c2697212221221ec28daffc4b6edf5a5fe4eba9c451df47ada49d4f55",
+      "size_bytes": 1034365
+    },
+    {
+      "path": "artifacts/m1/libraries/GSE245552__GSM7844816_Pt03_T1/qc_pass_matrix.npz",
+      "sha256": "608bfc6e5575fb419d589dc1c5eb111d9ba9ee0eb485e341ebb9b9374691c5ac",
+      "size_bytes": 15960008
+    },
+    {
+      "path": "artifacts/m1/libraries/GSE245552__GSM7844817_Pt03_T2/library_meta.json",
+      "sha256": "b688b5b14be97db4ccf1bc698142c6a638ff30725fa67ff8df231c78517ae039",
+      "size_bytes": 1073669
+    },
+    {
+      "path": "artifacts/m1/libraries/GSE245552__GSM7844817_Pt03_T2/qc_pass_matrix.npz",
+      "sha256": "f804f6db6db48f4fb5b3a0627f1852ed143efa146bd3a34fa8d669eab47716b6",
+      "size_bytes": 21091880
+    },
+    {
+      "path": "artifacts/m1/libraries/GSE245552__GSM7844818_Pt04_T1/library_meta.json",
+      "sha256": "ea1d9944fec84ad116eefb0274e3626f630b8b3ba58d7260c32179833d81fca9",
+      "size_bytes": 1042220
+    },
+    {
+      "path": "artifacts/m1/libraries/GSE245552__GSM7844818_Pt04_T1/qc_pass_matrix.npz",
+      "sha256": "1a63afce084ada75a1fd9ede29c8b265621455feec0bc36a9d5db3b8fdce3e66",
+      "size_bytes": 10034860
+    },
+    {
+      "path": "artifacts/m1/libraries/GSE245552__GSM7844819_Pt04_T2/library_meta.json",
+      "sha256": "24534fa90b3a3d9ffe1fad102e586fef737563567a00487e1e76bad19db5fe45",
+      "size_bytes": 1087642
+    },
+    {
+      "path": "artifacts/m1/libraries/GSE245552__GSM7844819_Pt04_T2/qc_pass_matrix.npz",
+      "sha256": "dd4e78131d9b1bf81b1d6e3d767897c4cffd4a87754ea10dea4aef14d523eb80",
+      "size_bytes": 18116418
+    },
+    {
+      "path": "artifacts/m1/libraries/GSE245552__GSM7844820_Pt05_T1/library_meta.json",
+      "sha256": "0559a4f63fb45ad17412efa571abb256a7cd0db40820263c596760ea94bfbe2a",
+      "size_bytes": 1056670
+    },
+    {
+      "path": "artifacts/m1/libraries/GSE245552__GSM7844820_Pt05_T1/qc_pass_matrix.npz",
+      "sha256": "c9d57f506bbfc1f1c8621ce71e7158fee4786a414ac5d1c72017de73439255df",
+      "size_bytes": 5319909
+    },
+    {
+      "path": "artifacts/m1/libraries/GSE245552__GSM7844821_Pt05_T2/library_meta.json",
+      "sha256": "46cbc91d4798c71bf7c4a453df4c86c7a100004c7868e4fcc6c76bdd05106859",
+      "size_bytes": 1099068
+    },
+    {
+      "path": "artifacts/m1/libraries/GSE245552__GSM7844821_Pt05_T2/qc_pass_matrix.npz",
+      "sha256": "ae42105c4c607e27f3183ed791def60d107bce4020785d2b943f3312292f03ea",
+      "size_bytes": 14508006
+    },
+    {
+      "path": "artifacts/m1/libraries/GSE245552__GSM7844822_Pt05_T3/library_meta.json",
+      "sha256": "03ad70515f60910b52598bfe0c566cd58f6b13fe359e80d346825115a49b2810",
+      "size_bytes": 1047557
+    },
+    {
+      "path": "artifacts/m1/libraries/GSE245552__GSM7844822_Pt05_T3/qc_pass_matrix.npz",
+      "sha256": "dddb9453bab5cabe38f15d30172a7f8bda1d72a3a8f239d9c0e83578efefc037",
+      "size_bytes": 12003987
+    },
+    {
+      "path": "artifacts/m1/libraries/GSE245552__GSM7844823_Pt06_T1/library_meta.json",
+      "sha256": "259de0e5d3678b28beb092d0990f79f0eb8148be4fa2a01630a948b0a9ec3b14",
+      "size_bytes": 976084
+    },
+    {
+      "path": "artifacts/m1/libraries/GSE245552__GSM7844823_Pt06_T1/qc_pass_matrix.npz",
+      "sha256": "2bba2c6dbde753cc0f9cbdc1509e6a144bd7e6441a1acab798007e94971516fc",
+      "size_bytes": 4382297
+    },
+    {
+      "path": "artifacts/m1/libraries/GSE245552__GSM7844824_Pt06_T2/library_meta.json",
+      "sha256": "cca5fe21229ac4419440390d483f1a46d2eec6c67ea18530a8254b361708d9af",
+      "size_bytes": 997962
+    },
+    {
+      "path": "artifacts/m1/libraries/GSE245552__GSM7844824_Pt06_T2/qc_pass_matrix.npz",
+      "sha256": "160fa26d50a58e49c63ebd6270fc04b5165dc4dbe2a76f466449f71c15be1dc6",
+      "size_bytes": 8011086
+    },
+    {
+      "path": "artifacts/m1/libraries/GSE245552__GSM7844825_Pt06_T3/library_meta.json",
+      "sha256": "ff326033ace1cf5c32d38fd3a0f1d31140478bf8d08d9fb9b18aed988bea4d84",
+      "size_bytes": 1192648
+    },
+    {
+      "path": "artifacts/m1/libraries/GSE245552__GSM7844825_Pt06_T3/qc_pass_matrix.npz",
+      "sha256": "8e67a35159d526efaeb7e7adfe3a56082022a498d25291b4f4dc942ab48e70f1",
+      "size_bytes": 29142104
+    },
+    {
+      "path": "artifacts/m1/libraries/GSE245552__GSM7844826_Pt07_T1/library_meta.json",
+      "sha256": "a6198a142a27c49dca51717710eb6acdf6d19027961806f34c9322f25787011a",
+      "size_bytes": 1102896
+    },
+    {
+      "path": "artifacts/m1/libraries/GSE245552__GSM7844826_Pt07_T1/qc_pass_matrix.npz",
+      "sha256": "eb610a8e48dcf675843a13799233e93e97ea3c1d2fafc2aae65d1fbc7b0774ac",
+      "size_bytes": 13284229
+    },
+    {
+      "path": "artifacts/m1/libraries/GSE245552__GSM7844827_Pt07_T2/library_meta.json",
+      "sha256": "8b94b6bc5d0cc5ea985d4f94a95eea86c5021f076ba939fa457726cce58037da",
+      "size_bytes": 1121898
+    },
+    {
+      "path": "artifacts/m1/libraries/GSE245552__GSM7844827_Pt07_T2/qc_pass_matrix.npz",
+      "sha256": "702a74e2cda627ee2d26e5a98a43c4f5cd55be8c7cde72ddf8f7a0a9a3909ba6",
+      "size_bytes": 14941771
+    },
+    {
+      "path": "artifacts/m1/libraries/GSE245552__GSM7844828_Pt08_T1/library_meta.json",
+      "sha256": "4543ce7f38f6c086129c3c3900b451af0d2ea0c0afaee79ca2c8bea5dbcb1cad",
+      "size_bytes": 1208073
+    },
+    {
+      "path": "artifacts/m1/libraries/GSE245552__GSM7844828_Pt08_T1/qc_pass_matrix.npz",
+      "sha256": "d94eccdb3e419fba96b3621dbefea30aae16c0bccc2d9550141a514973cbb030",
+      "size_bytes": 28960451
+    },
+    {
+      "path": "artifacts/m1/libraries/GSE245552__GSM7844829_Pt08_T2/library_meta.json",
+      "sha256": "90396b06fe69cfa851a29e3eeecd9b0a9f9c26a811f878b405ef2e31f0395256",
+      "size_bytes": 1080774
+    },
+    {
+      "path": "artifacts/m1/libraries/GSE245552__GSM7844829_Pt08_T2/qc_pass_matrix.npz",
+      "sha256": "25a5e86cabf5b47ef824369140e4c53a09ac3df935964178479c36e17b16564d",
+      "size_bytes": 13909993
+    },
+    {
+      "path": "artifacts/m1/libraries/GSE245552__GSM7844830_Pt08_T3/library_meta.json",
+      "sha256": "36b89c43d520286442af364e190638b34c12807b3936376f8083fafeb065450f",
+      "size_bytes": 1152108
+    },
+    {
+      "path": "artifacts/m1/libraries/GSE245552__GSM7844830_Pt08_T3/qc_pass_matrix.npz",
+      "sha256": "f20ecea06819cc96a159b96e3f84796cdbe3b8852694c048890c2e8500ee481b",
+      "size_bytes": 18195698
+    },
+    {
+      "path": "artifacts/m1/libraries/GSE245552__GSM7844831_Pt08_T4/library_meta.json",
+      "sha256": "0be86b2de648d3e5ad88ae7903060c182b5d7dbafb8170084fa9454ee8ee7896",
+      "size_bytes": 1135857
+    },
+    {
+      "path": "artifacts/m1/libraries/GSE245552__GSM7844831_Pt08_T4/qc_pass_matrix.npz",
+      "sha256": "f56e9d8c490e722eeb696fda8355a90b6566376bceee363266e0500c8b9b3bf4",
+      "size_bytes": 24828594
+    },
+    {
+      "path": "artifacts/m1/libraries/GSE245552__GSM7844832_Pt09_T1/library_meta.json",
+      "sha256": "5da024ebd7fa4cdb5bc824c9d9227ec290ea8ec3d390e0395572fadb33378634",
+      "size_bytes": 1131708
+    },
+    {
+      "path": "artifacts/m1/libraries/GSE245552__GSM7844832_Pt09_T1/qc_pass_matrix.npz",
+      "sha256": "e565eb52319c29254da4ea123bf1d5fb05a14133d45b66675eecca9950bc5edc",
+      "size_bytes": 14898527
+    },
+    {
+      "path": "artifacts/m1/libraries/GSE245552__GSM7844833_Pt10_T1/library_meta.json",
+      "sha256": "7bc597f230ebc4764a1fe6a6e5eb4fb25fe00dc357c0eca3f4c52305549ef828",
+      "size_bytes": 1220668
+    },
+    {
+      "path": "artifacts/m1/libraries/GSE245552__GSM7844833_Pt10_T1/qc_pass_matrix.npz",
+      "sha256": "a74193046872f62b8a8863d7d939965303ad5695f55e6157f9c29a338627ae41",
+      "size_bytes": 20493083
+    },
+    {
+      "path": "artifacts/m1/libraries/GSE245552__GSM7844834_Pt10_T2/library_meta.json",
+      "sha256": "42bfb1df1d9e9090a3a8f69737ce86b3084e642edad2b713525823d9ee2328d0",
+      "size_bytes": 1237223
+    },
+    {
+      "path": "artifacts/m1/libraries/GSE245552__GSM7844834_Pt10_T2/qc_pass_matrix.npz",
+      "sha256": "0d2db9d59dd166eec06da708b79a31a6bda21e1e2a52b7549434c442723a7d78",
+      "size_bytes": 27722357
+    },
+    {
+      "path": "artifacts/m1/libraries/GSE245552__GSM7844835_Pt11_T1/library_meta.json",
+      "sha256": "5aa034c450218e9db294d0d50f9d2cb53cbe529380b1ec59b2d5330e51a34880",
+      "size_bytes": 1190664
+    },
+    {
+      "path": "artifacts/m1/libraries/GSE245552__GSM7844835_Pt11_T1/qc_pass_matrix.npz",
+      "sha256": "1d8e5883529def4f891ee361e9b8bf977740e709618b1d7b238e35330ebf2956",
+      "size_bytes": 34904902
+    },
+    {
+      "path": "artifacts/m1/libraries/GSE245552__GSM7844836_Pt11_T2/library_meta.json",
+      "sha256": "01eb486eb6a02c0bc574aeff753405eefccb21aae6c44ee4e40454c82dcaee49",
+      "size_bytes": 1128716
+    },
+    {
+      "path": "artifacts/m1/libraries/GSE245552__GSM7844836_Pt11_T2/qc_pass_matrix.npz",
+      "sha256": "f4ffe2aba96467060839144d973f55731638a7d8bbecea792122da0f35ecc8d1",
+      "size_bytes": 18736829
+    },
+    {
+      "path": "artifacts/m1/libraries/GSE245552__GSM7844837_Pt13_T1/library_meta.json",
+      "sha256": "9e877c224fface0ee3306008a975a4b3397e35e7b5b6ece8e614b9df32d04642",
+      "size_bytes": 1098286
+    },
+    {
+      "path": "artifacts/m1/libraries/GSE245552__GSM7844837_Pt13_T1/qc_pass_matrix.npz",
+      "sha256": "262083e5bf03510cfe5ae35072151ab4147bbddaf94711da319258b73fc43686",
+      "size_bytes": 13503559
+    },
+    {
+      "path": "artifacts/m1/libraries/GSE245552__GSM7844838_Pt13_Z1/library_meta.json",
+      "sha256": "980805293cba42fe95bfb1fe393cb53ee3f3d810742daf6b3e431a0842be65ca",
+      "size_bytes": 1225921
+    },
+    {
+      "path": "artifacts/m1/libraries/GSE245552__GSM7844838_Pt13_Z1/qc_pass_matrix.npz",
+      "sha256": "1f4c1a732cc11160e339f7d78633af04c02451d2bf63b654422870ad36be4a0d",
+      "size_bytes": 17676894
+    },
+    {
+      "path": "artifacts/m1/libraries/GSE245552__GSM7844839_Pt15_T1/library_meta.json",
+      "sha256": "bf522044a83f5876355c811a2a97f17396b1c4881a2e102b2f13dd4e70bbcf38",
+      "size_bytes": 1323010
+    },
+    {
+      "path": "artifacts/m1/libraries/GSE245552__GSM7844839_Pt15_T1/qc_pass_matrix.npz",
+      "sha256": "d7aefa38c5b5ad62db4770827bac7c8bfe4ee063bc0b97ce13667b71b5990dc5",
+      "size_bytes": 30316769
+    },
+    {
+      "path": "artifacts/m1/libraries/GSE245552__GSM7844840_Pt15_T2/library_meta.json",
+      "sha256": "b4bd3a5dab1a6c899e59c88f29c757ca52117cdac1a74a21a4a32c5553c1bc7b",
+      "size_bytes": 1143709
+    },
+    {
+      "path": "artifacts/m1/libraries/GSE245552__GSM7844840_Pt15_T2/qc_pass_matrix.npz",
+      "sha256": "2f87ba1954201ce67d5a9f3d13d932d82d6365eea1544d32e5f80f79c2d17d0b",
+      "size_bytes": 32558151
+    },
+    {
+      "path": "artifacts/m1/libraries/GSE245552__GSM7844841_Pt15_Z1/library_meta.json",
+      "sha256": "c94d8e0a00c782d330b26f485b9cb5f5abd8e1cec9a55442ec354100528e9220",
+      "size_bytes": 1152515
+    },
+    {
+      "path": "artifacts/m1/libraries/GSE245552__GSM7844841_Pt15_Z1/qc_pass_matrix.npz",
+      "sha256": "842767e8ded5b2a5742f979525602a3296f5adf33063e083432534d6bda45e15",
+      "size_bytes": 24932309
+    },
+    {
+      "path": "artifacts/m1/libraries/GSE245552__GSM7844842_Pt16_T1/library_meta.json",
+      "sha256": "21354f1ca2cc7c06ace77f729841787767cb046a00e6bf15f85b8f21e8066a5d",
+      "size_bytes": 962010
+    },
+    {
+      "path": "artifacts/m1/libraries/GSE245552__GSM7844842_Pt16_T1/qc_pass_matrix.npz",
+      "sha256": "56d5efe8ba9c72b0bbce4668ed3bb55548639cfb9f1e4658e165c0026b4f4faf",
+      "size_bytes": 1310850
+    },
+    {
+      "path": "artifacts/m1/libraries/GSE245552__GSM7844843_Pt16_Z1/library_meta.json",
+      "sha256": "297df2d399cace760b4a2f8bfdc5251fbadde7601099ed8a9a9c57312a78c8c3",
+      "size_bytes": 968379
+    },
+    {
+      "path": "artifacts/m1/libraries/GSE245552__GSM7844843_Pt16_Z1/qc_pass_matrix.npz",
+      "sha256": "b0635e3c6dc2e8e9098bb11222167e42f2a8997103c22fc72cd40552ae2dc86a",
+      "size_bytes": 1018268
+    },
+    {
+      "path": "artifacts/m1/libraries/GSE245552__GSM7844844_Pt17_T1/library_meta.json",
+      "sha256": "5fb1080e58c3de1e465c362766c362256e696ef83587fbb0c1f521c036051317",
+      "size_bytes": 1005193
+    },
+    {
+      "path": "artifacts/m1/libraries/GSE245552__GSM7844844_Pt17_T1/qc_pass_matrix.npz",
+      "sha256": "6532388d121cf24ae361031df64c615ad3860f6d1b357c7b81e86c4e43841545",
+      "size_bytes": 5622781
+    },
+    {
+      "path": "artifacts/m1/libraries/GSE245552__GSM7844845_Pt17_T2/library_meta.json",
+      "sha256": "805707c7dfefdbdc5002f987aec1118fef06b3c8eea67dff6ccbbf1928f353c0",
+      "size_bytes": 1011871
+    },
+    {
+      "path": "artifacts/m1/libraries/GSE245552__GSM7844845_Pt17_T2/qc_pass_matrix.npz",
+      "sha256": "cce883252dce792b18c99b714f10a035f5ba4a3b7d5cd7bb496be8996e60c1ce",
+      "size_bytes": 7457202
+    },
+    {
+      "path": "artifacts/m1/libraries/GSE245552__GSM7844846_Pt17_Z1/library_meta.json",
+      "sha256": "dfb721e28d6104fedecf0f4a82b1662960cec69e387c417c8ee1293618f44657",
+      "size_bytes": 1119907
+    },
+    {
+      "path": "artifacts/m1/libraries/GSE245552__GSM7844846_Pt17_Z1/qc_pass_matrix.npz",
+      "sha256": "3c45d8f0f03810ff5236be68d4e43fdd10b0b87f93491adc40fbca76d45b524d",
+      "size_bytes": 11024439
+    },
+    {
+      "path": "artifacts/m1/libraries/GSE245552__GSM7844847_Pt18_T1/library_meta.json",
+      "sha256": "0c1745d74725b3c6d03b16372ad58bbc08c594561601f541942a3c08a41d0e76",
+      "size_bytes": 1092167
+    },
+    {
+      "path": "artifacts/m1/libraries/GSE245552__GSM7844847_Pt18_T1/qc_pass_matrix.npz",
+      "sha256": "dfcf9d9420710558383572d25628b5947333eb9d382c2fd4e3fb8bf29373ec67",
+      "size_bytes": 20156669
+    },
+    {
+      "path": "artifacts/m1/libraries/GSE245552__GSM7844848_Pt18_T2/library_meta.json",
+      "sha256": "c825177f11a6f7f59935a35e8e4c458ad1c972739d5caa9763b6e9a0796a870e",
+      "size_bytes": 1182300
+    },
+    {
+      "path": "artifacts/m1/libraries/GSE245552__GSM7844848_Pt18_T2/qc_pass_matrix.npz",
+      "sha256": "e088699b28d46cf481d5ea4ecdb425d0abdae72914f07a46ae1eaefc3ff40559",
+      "size_bytes": 29750739
+    },
+    {
+      "path": "artifacts/m1/libraries/GSE245552__GSM7844849_Pt18_Z1/library_meta.json",
+      "sha256": "753eb68af1d183c71cc1ee5e5af55b7a38d5e330b018b82adad74d04ff4e5161",
+      "size_bytes": 1061667
+    },
+    {
+      "path": "artifacts/m1/libraries/GSE245552__GSM7844849_Pt18_Z1/qc_pass_matrix.npz",
+      "sha256": "37f8e4f148d5b71784b363bad1fcc91ab1fb135127e47fe444510a62623e199c",
+      "size_bytes": 9838757
+    },
+    {
+      "path": "artifacts/m1/libraries/GSE245552__GSM7844850_Pt18_Z2/library_meta.json",
+      "sha256": "8ad16d06619d17d54aa14932f8ae727277abed3e11b3091fea3f6ad82d6234d0",
+      "size_bytes": 1173970
+    },
+    {
+      "path": "artifacts/m1/libraries/GSE245552__GSM7844850_Pt18_Z2/qc_pass_matrix.npz",
+      "sha256": "4c70b11628848e002f8c6f8dcfb59dbedd7e3b3bfa24ec80b696f4d155e276d7",
+      "size_bytes": 24396176
+    },
+    {
+      "path": "artifacts/m1/library_qc_summary.csv",
+      "sha256": "7fcabbabcca4a3c624ae31780fad33f17318003da44dccb26888dd5e4ddb8807",
+      "size_bytes": 35833
+    },
+    {
+      "path": "artifacts/m2/bags/GSE164522__patient08__metastasis_normal_gate_fates.parquet",
+      "sha256": "c971f3bb1b02bfa5438c3d2485a4f9d1fd7b47f13dd540e2eaa8d48142aa9629",
+      "size_bytes": 340268
+    },
+    {
+      "path": "artifacts/m2/bags/GSE164522__patient08__metastasis_tumor_gate_fates.parquet",
+      "sha256": "1431f0d72f1618bcdbe0afab8b8058b61f84b572da5d333a1bb0ffa9e7d6df64",
+      "size_bytes": 180914
+    },
+    {
+      "path": "artifacts/m2/bags/GSE164522__patient08__primary_normal_gate_fates.parquet",
+      "sha256": "016203c6c706540f4f5a9e387f650991650f39179ef15289fa09c410771eadf2",
+      "size_bytes": 138857
+    },
+    {
+      "path": "artifacts/m2/bags/GSE164522__patient08__primary_tumor_gate_fates.parquet",
+      "sha256": "bf3bd0e8fc6c83c9b19f34df30ee8401ee31a12684f981fdff0c329ac41a8586",
+      "size_bytes": 77770
+    },
+    {
+      "path": "artifacts/m2/bags/GSE164522__patient09__metastasis_normal1_gate_fates.parquet",
+      "sha256": "3e27cf495206b130e45ed8851da4fdc40d6fd9c06949dc322712c1fcb8cebed3",
+      "size_bytes": 440063
+    },
+    {
+      "path": "artifacts/m2/bags/GSE164522__patient09__metastasis_normal2_gate_fates.parquet",
+      "sha256": "059565da8f98fb7f206a43b96a6a0aedaebbdcb2ed8122df39a07fb3a8a95c84",
+      "size_bytes": 262662
+    },
+    {
+      "path": "artifacts/m2/bags/GSE164522__patient09__metastasis_tumor1_gate_fates.parquet",
+      "sha256": "076682768301165d84e2a89aa441cb8ef85b5d18444fc8c9c6f06c3775af0cfe",
+      "size_bytes": 66901
+    },
+    {
+      "path": "artifacts/m2/bags/GSE164522__patient09__metastasis_tumor2_gate_fates.parquet",
+      "sha256": "fed205e0dae3463f86751f3f6998fe6623d07c21c70765a4b53f215cd2ca94d0",
+      "size_bytes": 34021
+    },
+    {
+      "path": "artifacts/m2/bags/GSE164522__patient09__primary_normal_gate_fates.parquet",
+      "sha256": "b3413384c59c59a0662c4cd59b340ac92d085d6dd2f71b5b449c059a8c99145b",
+      "size_bytes": 159163
+    },
+    {
+      "path": "artifacts/m2/bags/GSE164522__patient09__primary_tumor_gate_fates.parquet",
+      "sha256": "ee48894b75019df43be939a8f6396b5034dc700e8216095bee9d412e167b16ac",
+      "size_bytes": 145106
+    },
+    {
+      "path": "artifacts/m2/bags/GSE164522__patient10__metastasis_normal_gate_fates.parquet",
+      "sha256": "684bc5833555ef97f3552280c0862430e129389ed7bdaa2409f7c76e14d0e869",
+      "size_bytes": 408542
+    },
+    {
+      "path": "artifacts/m2/bags/GSE164522__patient10__metastasis_tumor_gate_fates.parquet",
+      "sha256": "6f6a8105cfdd77970a0c499c2584e2ec2bdc731ea66d543e1ca7c61a1ba72dbb",
+      "size_bytes": 207136
+    },
+    {
+      "path": "artifacts/m2/bags/GSE164522__patient10__primary_normal_gate_fates.parquet",
+      "sha256": "cdbeb5b2e1e37b3017f6a6680dcb9b08fea9b3cea3bd29eaf51e9640f282b6f9",
+      "size_bytes": 123587
+    },
+    {
+      "path": "artifacts/m2/bags/GSE164522__patient10__primary_tumor_gate_fates.parquet",
+      "sha256": "77c048df3f51d4c119ae262deeaedd156ba74a9e475ba31a1d1663132e8d4ac1",
+      "size_bytes": 342326
+    },
+    {
+      "path": "artifacts/m2/bags/GSE164522__patient11__metastasis_normal_gate_fates.parquet",
+      "sha256": "e37b0a1b9a362674f0751f22a5f7c4c727fe853dfb3f3dbdfd4f2a5ae3544bdd",
+      "size_bytes": 641258
+    },
+    {
+      "path": "artifacts/m2/bags/GSE164522__patient11__metastasis_tumor_gate_fates.parquet",
+      "sha256": "2b0ab70050bfa35e9c5adfc654d85d73096103efd06fd253e8962200a8efb656",
+      "size_bytes": 513123
+    },
+    {
+      "path": "artifacts/m2/bags/GSE164522__patient11__primary_normal_gate_fates.parquet",
+      "sha256": "742366100299a9c57b388b1a792d78816d1df08d6e19b47ce806bcf8962196d7",
+      "size_bytes": 287168
+    },
+    {
+      "path": "artifacts/m2/bags/GSE164522__patient11__primary_tumor_gate_fates.parquet",
+      "sha256": "14335e4418b8f8a753526b0b4bfda18771361c08349f9081d4c26f19e825da1c",
+      "size_bytes": 286425
+    },
+    {
+      "path": "artifacts/m2/bags/GSE164522__patient12__metastasis_normal_gate_fates.parquet",
+      "sha256": "45326065b02cb89711cb73c8b957c5197b767a81c278a165b67b44889774aadf",
+      "size_bytes": 1039804
+    },
+    {
+      "path": "artifacts/m2/bags/GSE164522__patient12__metastasis_tumor_gate_fates.parquet",
+      "sha256": "2f6c670a0d34f4b05626c19b977ec1f8f4a7810416e3d4db73668fc4c227845a",
+      "size_bytes": 584258
+    },
+    {
+      "path": "artifacts/m2/bags/GSE164522__patient12__primary_normal_gate_fates.parquet",
+      "sha256": "a302ed4750af55f3b9dfb59a7a65ea5026189c78a1c9890ab86a7f50d48dfb69",
+      "size_bytes": 650948
+    },
+    {
+      "path": "artifacts/m2/bags/GSE164522__patient12__primary_tumor_gate_fates.parquet",
+      "sha256": "0cf14dfd55ddade3e9f02d9466f54f80ca49203de0252322676cd886635dfa2d",
+      "size_bytes": 432759
+    },
+    {
+      "path": "artifacts/m2/bags/GSE164522__patient13__metastasis_normal_gate_fates.parquet",
+      "sha256": "965b654d9655e2f36ebdd4c54956eede73e8a3db1574081b1a327cc926079810",
+      "size_bytes": 456566
+    },
+    {
+      "path": "artifacts/m2/bags/GSE164522__patient13__metastasis_tumor_gate_fates.parquet",
+      "sha256": "3cc05130d54f1b318c968af45d3dfafd0f658fc5674cdd06c0ad20fe15ccac1e",
+      "size_bytes": 629253
+    },
+    {
+      "path": "artifacts/m2/bags/GSE164522__patient13__primary_normal_gate_fates.parquet",
+      "sha256": "899d3cc573a5f1627ee949885e8124b2c6beb4d120e16c09945bbbcf1c89a3d9",
+      "size_bytes": 91599
+    },
+    {
+      "path": "artifacts/m2/bags/GSE164522__patient13__primary_tumor_gate_fates.parquet",
+      "sha256": "f38089e65d9a373826488825a1c99ec4f16d042731e3e78625e926bdc115bbc2",
+      "size_bytes": 519192
+    },
+    {
+      "path": "artifacts/m2/bags/GSE164522__patient14__metastasis_normal_gate_fates.parquet",
+      "sha256": "e9a3e05cf8b9945432c99677b361090e265861dc803a878fd07ebd3ed0c2b059",
+      "size_bytes": 317283
+    },
+    {
+      "path": "artifacts/m2/bags/GSE164522__patient14__metastasis_tumor_gate_fates.parquet",
+      "sha256": "401e93d6d8360e3eb44e519ed6769a579af525bd9b9b4d3d7102101353e425dc",
+      "size_bytes": 500027
+    },
+    {
+      "path": "artifacts/m2/bags/GSE164522__patient14__primary_normal_gate_fates.parquet",
+      "sha256": "3ba336c443ded5897b3b47bce56884fb259f46f844e5ec1f90ba4ccd033b4c08",
+      "size_bytes": 468649
+    },
+    {
+      "path": "artifacts/m2/bags/GSE164522__patient14__primary_tumor_gate_fates.parquet",
+      "sha256": "a824cb8b51f7dafd94c92ddf5de41baf66f35e5e118f6571d9145b0a7579cb40",
+      "size_bytes": 603722
+    },
+    {
+      "path": "artifacts/m2/bags/GSE164522__patient15__metastasis_normal_gate_fates.parquet",
+      "sha256": "91e61524316e8dc3876c6d91ac7c6a89a2f717a4c92f243717d0561fe9746d4c",
+      "size_bytes": 321850
+    },
+    {
+      "path": "artifacts/m2/bags/GSE164522__patient15__metastasis_tumor_gate_fates.parquet",
+      "sha256": "3f2a34c9635cfe9bb9870f769295b654f2cd4e59e16880418fb266113746d696",
+      "size_bytes": 185206
+    },
+    {
+      "path": "artifacts/m2/bags/GSE164522__patient15__primary_normal_gate_fates.parquet",
+      "sha256": "39f4c27983357b1b2a7e4e9698f2a1297d3c14486189b275ccd922972b0e4ee0",
+      "size_bytes": 178675
+    },
+    {
+      "path": "artifacts/m2/bags/GSE164522__patient15__primary_tumor_gate_fates.parquet",
+      "sha256": "15508908d0107605268a647fa1096104fb09a80f9a70a6094dc1a7a2dbbf4090",
+      "size_bytes": 432585
+    },
+    {
+      "path": "artifacts/m2/bags/GSE164522__patient16__metastasis_normal_gate_fates.parquet",
+      "sha256": "440630ca6c205d3dfb153a978ef27501eef4e628d284743fab09ae96f93449c1",
+      "size_bytes": 967610
+    },
+    {
+      "path": "artifacts/m2/bags/GSE164522__patient16__metastasis_tumor_gate_fates.parquet",
+      "sha256": "741bf318d77b8808a7973597bd4b2cee81e66b4038136f2fab75e8f15423cfb3",
+      "size_bytes": 394432
+    },
+    {
+      "path": "artifacts/m2/bags/GSE164522__patient16__primary_normal_gate_fates.parquet",
+      "sha256": "0ecfc59b05434fe324e9a00c7c3da98720370a23305458da98156847a180e94c",
+      "size_bytes": 339075
+    },
+    {
+      "path": "artifacts/m2/bags/GSE164522__patient16__primary_tumor_gate_fates.parquet",
+      "sha256": "3a51c05fda57a3396266e8a889d633d11a715b3fe0ce16ba6ea0ddfaf70ec616",
+      "size_bytes": 498815
+    },
+    {
+      "path": "artifacts/m2/bags/GSE164522__patient17__metastasis_normal_gate_fates.parquet",
+      "sha256": "f8bc50fdd979cdb0c9f5500c7ea86003650a93534043e41a229ec29d020733fa",
+      "size_bytes": 571795
+    },
+    {
+      "path": "artifacts/m2/bags/GSE164522__patient17__metastasis_tumor_gate_fates.parquet",
+      "sha256": "c85436b3db0a271ed3c4c52dc20b76f22eb76b48040e9e0e81d1f4190fc2460b",
+      "size_bytes": 350456
+    },
+    {
+      "path": "artifacts/m2/bags/GSE164522__patient17__primary_normal_gate_fates.parquet",
+      "sha256": "ca52a48ecfd260e6e1b838df1edaf85c6ed213528a432a4aebe20157b42a0ad2",
+      "size_bytes": 367333
+    },
+    {
+      "path": "artifacts/m2/bags/GSE164522__patient17__primary_tumor_gate_fates.parquet",
+      "sha256": "afc468c862b94b85419bb8840e8e65389a1643d080faa26270033e8dac6a64a7",
+      "size_bytes": 346125
+    },
+    {
+      "path": "artifacts/m2/bags/GSE245552__GSM7844812_Pt01_T1_gate_fates.parquet",
+      "sha256": "0cec6b442a83d998be5cfc184237246d08d159df3c42e1aec9ffc2a11d281bde",
+      "size_bytes": 392126
+    },
+    {
+      "path": "artifacts/m2/bags/GSE245552__GSM7844813_Pt01_T2_gate_fates.parquet",
+      "sha256": "b575b5c886df708e667141001db073ae38a872a0eec4a631af18a89822a9b1e5",
+      "size_bytes": 579539
+    },
+    {
+      "path": "artifacts/m2/bags/GSE245552__GSM7844814_Pt02_T1_gate_fates.parquet",
+      "sha256": "ede5cb226ca1a8b7c7b6e84f8fa2e9d86c809edc41b9eca63d291b153c30dc40",
+      "size_bytes": 319393
+    },
+    {
+      "path": "artifacts/m2/bags/GSE245552__GSM7844815_Pt02_T2_gate_fates.parquet",
+      "sha256": "959477f1a8329551bc390361b000033dca2746ddc1ecfe099ef2f8631b946652",
+      "size_bytes": 550257
+    },
+    {
+      "path": "artifacts/m2/bags/GSE245552__GSM7844816_Pt03_T1_gate_fates.parquet",
+      "sha256": "35b46378b9d6f7d48f3d02b6a3071666ae52c54db89c65217f609cd1deb5b59f",
+      "size_bytes": 197254
+    },
+    {
+      "path": "artifacts/m2/bags/GSE245552__GSM7844817_Pt03_T2_gate_fates.parquet",
+      "sha256": "88e63cc887ff09bad15f068bab04ed6bab7fe6eea44985000324d4d8a87db6e7",
+      "size_bytes": 265928
+    },
+    {
+      "path": "artifacts/m2/bags/GSE245552__GSM7844818_Pt04_T1_gate_fates.parquet",
+      "sha256": "67b6f1c3f763136dbba9704e37b3cf400449bfe178b1a148336458b32d1c530d",
+      "size_bytes": 240341
+    },
+    {
+      "path": "artifacts/m2/bags/GSE245552__GSM7844819_Pt04_T2_gate_fates.parquet",
+      "sha256": "136771a36f72ba075fa9bf7542609b280b630756f918b34fc4560e6ba04a99e6",
+      "size_bytes": 270987
+    },
+    {
+      "path": "artifacts/m2/bags/GSE245552__GSM7844820_Pt05_T1_gate_fates.parquet",
+      "sha256": "beea7ef7b7f3be78e3879cd6cdbc16d21f0a883202dcb331d7f0df52d259a111",
+      "size_bytes": 239895
+    },
+    {
+      "path": "artifacts/m2/bags/GSE245552__GSM7844821_Pt05_T2_gate_fates.parquet",
+      "sha256": "a2d76796b6ea9c109459fd88e37cbbeeb2db502162867998f5dd899a1af165b3",
+      "size_bytes": 383257
+    },
+    {
+      "path": "artifacts/m2/bags/GSE245552__GSM7844822_Pt05_T3_gate_fates.parquet",
+      "sha256": "7aaba1dcaef3583ce930059f60977e32938d3e682b21c9f454797c6b9a4c6962",
+      "size_bytes": 330854
+    },
+    {
+      "path": "artifacts/m2/bags/GSE245552__GSM7844823_Pt06_T1_gate_fates.parquet",
+      "sha256": "b29238b9a86ea8c01315caeed56d6350c34c72634f37cb47fc8485eec16eabb7",
+      "size_bytes": 73095
+    },
+    {
+      "path": "artifacts/m2/bags/GSE245552__GSM7844824_Pt06_T2_gate_fates.parquet",
+      "sha256": "23103c1d41eb540b83abdb8c3a90d0d7585f96a234ae783928ea775940cae276",
+      "size_bytes": 138658
+    },
+    {
+      "path": "artifacts/m2/bags/GSE245552__GSM7844825_Pt06_T3_gate_fates.parquet",
+      "sha256": "08633e1e28a6f04d3981faac1c2d432e597809a7847e3857361fafe35a872cf6",
+      "size_bytes": 635966
+    },
+    {
+      "path": "artifacts/m2/bags/GSE245552__GSM7844826_Pt07_T1_gate_fates.parquet",
+      "sha256": "0518b7458379fc7be6b5c7c1a75a325ce9ff11dfa708d90c1651770dcdbe549f",
+      "size_bytes": 366181
+    },
+    {
+      "path": "artifacts/m2/bags/GSE245552__GSM7844827_Pt07_T2_gate_fates.parquet",
+      "sha256": "7f372446c0b60f3f8a319aa31b23e689177042815eed218534bc89346c9a40b3",
+      "size_bytes": 393439
+    },
+    {
+      "path": "artifacts/m2/bags/GSE245552__GSM7844828_Pt08_T1_gate_fates.parquet",
+      "sha256": "e421304186d1804bf5645f361deeeabc583611a2720a1f7f4845bf81187260d6",
+      "size_bytes": 692806
+    },
+    {
+      "path": "artifacts/m2/bags/GSE245552__GSM7844829_Pt08_T2_gate_fates.parquet",
+      "sha256": "1bb11c936557fa1f677a4354ce180370d78bf8a212ed9d625a3867ea2571dbb7",
+      "size_bytes": 354046
+    },
+    {
+      "path": "artifacts/m2/bags/GSE245552__GSM7844830_Pt08_T3_gate_fates.parquet",
+      "sha256": "18db7595c2412ac88f27819a3b731f1b154f0bbe9998a5c365d47cb68699de97",
+      "size_bytes": 462750
+    },
+    {
+      "path": "artifacts/m2/bags/GSE245552__GSM7844831_Pt08_T4_gate_fates.parquet",
+      "sha256": "d4e6887282d2b738ba38906abbe77fb1c96d4be7e59b7b8f17a967956180bf32",
+      "size_bytes": 414088
+    },
+    {
+      "path": "artifacts/m2/bags/GSE245552__GSM7844832_Pt09_T1_gate_fates.parquet",
+      "sha256": "32bae99ee5a477989199332e314111d721ef1983092da7c37f6297e61efdf50d",
+      "size_bytes": 477563
+    },
+    {
+      "path": "artifacts/m2/bags/GSE245552__GSM7844833_Pt10_T1_gate_fates.parquet",
+      "sha256": "3e14f0d44822fafe3e44b98c7df5a288510c701b118442f3b3678ae45af8ccca",
+      "size_bytes": 655563
+    },
+    {
+      "path": "artifacts/m2/bags/GSE245552__GSM7844834_Pt10_T2_gate_fates.parquet",
+      "sha256": "b39f50bf88f0f88c823f9c2e20ee25ebffae9c5c2c6c9d3b7691202739d95f8d",
+      "size_bytes": 796466
+    },
+    {
+      "path": "artifacts/m2/bags/GSE245552__GSM7844835_Pt11_T1_gate_fates.parquet",
+      "sha256": "5df572ea2ee0ad1820dd2ca19522c7aa99b9aa8a284595f4cf3f21167e77e6c8",
+      "size_bytes": 587692
+    },
+    {
+      "path": "artifacts/m2/bags/GSE245552__GSM7844836_Pt11_T2_gate_fates.parquet",
+      "sha256": "9c1c732cc731002503b48e49fd6a57e714dee66b1e2e14c21078879deeb0cec3",
+      "size_bytes": 505909
+    },
+    {
+      "path": "artifacts/m2/bags/GSE245552__GSM7844837_Pt13_T1_gate_fates.parquet",
+      "sha256": "89cd6c006eb64b471eb07e0d4428d33eef1b74b826d964a60ff28d560fbccce3",
+      "size_bytes": 369568
+    },
+    {
+      "path": "artifacts/m2/bags/GSE245552__GSM7844838_Pt13_Z1_gate_fates.parquet",
+      "sha256": "4dc2ce1a52cd08dbdab2d83d73653e80178633958405431404ba3da247dd2691",
+      "size_bytes": 513766
+    },
+    {
+      "path": "artifacts/m2/bags/GSE245552__GSM7844839_Pt15_T1_gate_fates.parquet",
+      "sha256": "ec2ebe64940c6e00a41bda5ff133ff319a9a7bf5d01b48476d7cb07becbfa09b",
+      "size_bytes": 937435
+    },
+    {
+      "path": "artifacts/m2/bags/GSE245552__GSM7844840_Pt15_T2_gate_fates.parquet",
+      "sha256": "966f5d0557fe58557001990c7a3d018b5cab2354c5d33c87e851ce3293ad8de2",
+      "size_bytes": 474473
+    },
+    {
+      "path": "artifacts/m2/bags/GSE245552__GSM7844841_Pt15_Z1_gate_fates.parquet",
+      "sha256": "bd99839eaaa15c3ffac25aad5c4350c1fca437743d3eb50c6f07f1a08b7964e3",
+      "size_bytes": 390552
+    },
+    {
+      "path": "artifacts/m2/bags/GSE245552__GSM7844842_Pt16_T1_gate_fates.parquet",
+      "sha256": "4073a6ae2203eae5debc4d0511d434016a89e29f07a25a8e69334f49eb2062e4",
+      "size_bytes": 46785
+    },
+    {
+      "path": "artifacts/m2/bags/GSE245552__GSM7844843_Pt16_Z1_gate_fates.parquet",
+      "sha256": "8a7f09cecf60140839bc1e94f8e042b15db34ec227a30164ff1a0782df3b4946",
+      "size_bytes": 36374
+    },
+    {
+      "path": "artifacts/m2/bags/GSE245552__GSM7844844_Pt17_T1_gate_fates.parquet",
+      "sha256": "dd51d92f2d08375d2b8cb166d4bc5addab8e611034a261c352b63b84e2ec7aa2",
+      "size_bytes": 155462
+    },
+    {
+      "path": "artifacts/m2/bags/GSE245552__GSM7844845_Pt17_T2_gate_fates.parquet",
+      "sha256": "c4521eb93d4392e97d853692e1c5b2bc590c6ded2b5de704c6dcbd1750a797c9",
+      "size_bytes": 181873
+    },
+    {
+      "path": "artifacts/m2/bags/GSE245552__GSM7844846_Pt17_Z1_gate_fates.parquet",
+      "sha256": "62ca4957c229556260f1f7a5d0697f964ba18a4bbd9dd991203ce799e48f9d4e",
+      "size_bytes": 395349
+    },
+    {
+      "path": "artifacts/m2/bags/GSE245552__GSM7844847_Pt18_T1_gate_fates.parquet",
+      "sha256": "69331d584f243a562382cb4ff9c3cb902222a67d50bf757ea59140125d5508c2",
+      "size_bytes": 327497
+    },
+    {
+      "path": "artifacts/m2/bags/GSE245552__GSM7844848_Pt18_T2_gate_fates.parquet",
+      "sha256": "3c98bed02a703996c32f4cbd3eed879fdbeaf9b373697ebc8e8ab1cc4fc3276e",
+      "size_bytes": 460278
+    },
+    {
+      "path": "artifacts/m2/bags/GSE245552__GSM7844849_Pt18_Z1_gate_fates.parquet",
+      "sha256": "0b3ca05b7b66cb42ccf7b39a473825fa5a422103038812ef37297a1fc2ece06c",
+      "size_bytes": 248569
+    },
+    {
+      "path": "artifacts/m2/bags/GSE245552__GSM7844850_Pt18_Z2_gate_fates.parquet",
+      "sha256": "f6de6a2dfeab24b113e44c9c0f6dee4c2f4ee09bba58187a168931ff70801de0",
+      "size_bytes": 624876
+    },
+    {
+      "path": "artifacts/m2/lineage_bags_index.parquet",
+      "sha256": "719937274b87496a7c7075284d2d6612f82024703b93fb8f0a7aa05026ff4a11",
+      "size_bytes": 25640
+    },
+    {
+      "path": "artifacts/m4/scgpt_weights_manifest.json",
+      "sha256": "fad655bd09cd52252bd8f44d09eeaf4e60140dafe61b01427669aafe906ed436",
+      "size_bytes": 2705
+    },
+    {
+      "path": "artifacts/m4/tier0_resource_pilot.json",
+      "sha256": "3cb8ec892af0c6e02b9cf6143a6d8a6bf22d12345ae0ccd81714848d90e969b5",
+      "size_bytes": 9203
+    },
+    {
+      "path": "artifacts/v2_cache/mmap_embeddings/axis_0ebe48215f231e63__spec_fe674cabffa4b27b/bag_slices.parquet",
+      "sha256": "f80a89c519ff86f247b92c91ca2b370b264ed77b105b2ea02e62afc73fe950cc",
+      "size_bytes": 52426
+    },
+    {
+      "path": "artifacts/v2_cache/mmap_embeddings/axis_0ebe48215f231e63__spec_fe674cabffa4b27b/embeddings.npy",
+      "sha256": "76fe1ccd53d00d2dba86ea49e32debcd2a3b3b85333dbdce691417186e886e07",
+      "size_bytes": 509419648
+    },
+    {
+      "path": "artifacts/v2_cache/mmap_embeddings/axis_0ebe48215f231e63__spec_fe674cabffa4b27b/manifest.json",
+      "sha256": "6c2dd4ec77856c77158fc9c459a0a7d67687e8cd0f3a9574a82294e84fef5bcc",
+      "size_bytes": 353
+    },
+    {
+      "path": "artifacts/v2_cache/mmap_embeddings/axis_bfecabea8bcd7d99__spec_fe674cabffa4b27b/bag_slices.parquet",
+      "sha256": "5536273140e12e92cc55075a2901b7e0c7acd77f9fde8fa1193e14eb89e32242",
+      "size_bytes": 52868
+    },
+    {
+      "path": "artifacts/v2_cache/mmap_embeddings/axis_bfecabea8bcd7d99__spec_fe674cabffa4b27b/embeddings.npy",
+      "sha256": "3549f43674129e2728ff1c6f67040e035878198f9bc396705bf8d3a96c401b9f",
+      "size_bytes": 509419648
+    },
+    {
+      "path": "artifacts/v2_cache/mmap_embeddings/axis_bfecabea8bcd7d99__spec_fe674cabffa4b27b/manifest.json",
+      "sha256": "43452f9f2018587275598b215f64c64997531b3e8fa0a99a4a95fcc9539a6a08",
+      "size_bytes": 353
+    },
+    {
+      "path": "artifacts/v2_cache/mmap_embeddings/axis_d9aafba2d6a4aebd__spec_fe674cabffa4b27b/bag_slices.parquet",
+      "sha256": "0854ab7f3e1b0bb88bb2e5f9eb8c8bc6b5f075af391ca37cf2aa297957fb520f",
+      "size_bytes": 51555
+    },
+    {
+      "path": "artifacts/v2_cache/mmap_embeddings/axis_d9aafba2d6a4aebd__spec_fe674cabffa4b27b/embeddings.npy",
+      "sha256": "732ae6268b424eaf480b41849e5b6a987201bb7b517871b404077d719438b50a",
+      "size_bytes": 509419648
+    },
+    {
+      "path": "artifacts/v2_cache/mmap_embeddings/axis_d9aafba2d6a4aebd__spec_fe674cabffa4b27b/manifest.json",
+      "sha256": "15f7130125fa4d60f70c0253e73a57fb9bc1047c6f8391b2790830a8c3cd3f44",
+      "size_bytes": 353
+    },
+    {
+      "path": "artifacts/v2_cache/pretrained/scgpt_human/args.json",
+      "sha256": "c18e075e018140cb8b2d9029387b9de26607a5ce6a8ccabd6ead70cd76b95d60",
+      "size_bytes": 1300
+    },
+    {
+      "path": "artifacts/v2_cache/pretrained/scgpt_human/best_model.pt",
+      "sha256": "6cb5d451ab5c4b33eb673adbe4fddc61d2389df1b89b7651a9fe2e557572b922",
+      "size_bytes": 205385258
+    },
+    {
+      "path": "artifacts/v2_cache/pretrained/scgpt_human/vocab.json",
+      "sha256": "acca93d114ca62c3f0f50debbd23e8c87f0714f4737764454f6b2b13f2e8580f",
+      "size_bytes": 1317639
+    },
+    {
+      "path": "configs/allowed_ontologies.json",
+      "sha256": "6a0e38d3bae59e37fbebb410fd7999e25a7c73aa12fb262663589abca88fa694",
+      "size_bytes": 7430
+    },
+    {
+      "path": "configs/datasets_v2.yaml",
+      "sha256": "edd7c4cc0969345f8f0f9f71607af54eace972b03e9bfb70f9ca8c959798b95a",
+      "size_bytes": 8299
+    },
+    {
+      "path": "configs/frozen_lineage_gate.yaml",
+      "sha256": "6eb15d745c1eba47052c601a9e4706f75e2a3dffc27d679ec50c8452438b101c",
+      "size_bytes": 3325
+    },
+    {
+      "path": "configs/frozen_subpop_gates.yaml",
+      "sha256": "f061ee20e04b88595ebcdf56c769951ce9b3371a3a497ab438dcd6ec071e8e1e",
+      "size_bytes": 6506
+    },
+    {
+      "path": "configs/gate_axis_g_gate.txt",
+      "sha256": "0440dee3850e8cb44e6bab2ebae1a8f2035456d5ecd944d65260e1d6c25e9f0c",
+      "size_bytes": 121224
+    },
+    {
+      "path": "configs/hgnc_canonical_v2026.parquet",
+      "sha256": "dd1cc7c02507c73ffa3db4969e16f557ec528d25492d21f0473de9687cb2c2c6",
+      "size_bytes": 2159355
+    },
+    {
+      "path": "configs/ontologies/c2.cp.reactome.v2024.1.Hs.symbols.gmt",
+      "sha256": "9ea1b5e656597daf423e41c5ebcaa9892bfedf3292fff768605d7b0d5e5e9703",
+      "size_bytes": 852693
+    },
+    {
+      "path": "configs/ontologies/c5.go.bp.v2024.1.Hs.symbols.gmt",
+      "sha256": "71df041c352cc810c11847db328bb94925c5448a009f310d224f2e8baa60b792",
+      "size_bytes": 4940222
+    },
+    {
+      "path": "configs/ontologies/h.all.v2024.1.Hs.symbols.gmt",
+      "sha256": "ee2463540042078bfa3f67828e1e223bb354446d9fbb4d22845866835ba5c772",
+      "size_bytes": 48690
+    },
+    {
+      "path": "configs/ontologies/omnipath_ligrecextra_human.tsv",
+      "sha256": "4d5e7bbd8bd9c8708545f7ba4d30bf8edb839dd0696b4ca6a6bf0b597395e9aa",
+      "size_bytes": 1661300
+    },
+    {
+      "path": "configs/rng_adapters.yaml",
+      "sha256": "0ba0da04dbb279035f46f319ab02e4dbef8e19db4a8c04319a8e4f1f1189c74a",
+      "size_bytes": 3178
+    },
+    {
+      "path": "configs/stage_test_dag.yaml",
+      "sha256": "85b3d5bb34495f2bb8fa5580d9035ff4341f4db2822e55985f2bfecd6558bf92",
+      "size_bytes": 7077
+    },
+    {
+      "path": "configs/static_exposure_ledger.json",
+      "sha256": "d5256a8ac5d18e98e9b423437d34ce58f38ac688e275b18e072168ff87ae1ef2",
+      "size_bytes": 8462
+    },
+    {
+      "path": "pyproject.toml",
+      "sha256": "b090c820db349b6608757a0d92cd30b55700f541b3c743a29262109286e5a545",
+      "size_bytes": 1329
+    },
+    {
+      "path": "scripts/m4_tier1_core_models.py",
+      "sha256": "49c98aa5fee4a6e1fac1ac9c8543e6b76f9fd2321b6f8db0815736e0cb1cb803",
+      "size_bytes": 118099
+    },
+    {
+      "path": "scripts/m4_tier2_colab_worker.py",
+      "sha256": "4bf911b776d5ed742264df8b4a1439cf6b97d9b1c880e4d5921ac039acecfa81",
+      "size_bytes": 81717
+    },
+    {
+      "path": "scripts/m4_tier2_full_baselines.py",
+      "sha256": "4c266c1f395584e75d4c71436a1721db5c2461fb7f3d830ee37e1f933a2a9479",
+      "size_bytes": 82798
+    },
+    {
+      "path": "src/crlm_v2/__init__.py",
+      "sha256": "995531258d038e21491805ad33ef31519028f7fddef16120eaf9ff8cd18588c2",
+      "size_bytes": 142
+    },
+    {
+      "path": "src/crlm_v2/audit/__init__.py",
+      "sha256": "8f3ffdc9dd2c93e723e0dda18521bef6b9f1cb5e3dc33a889903370ce04c88a4",
+      "size_bytes": 749
+    },
+    {
+      "path": "src/crlm_v2/audit/m0_external_identity_audit.py",
+      "sha256": "a27673db2b71621b16018c16e7c6c3016954e4a056d420a3bc0168a5fe0e5bf5",
+      "size_bytes": 108352
+    },
+    {
+      "path": "src/crlm_v2/audit/m0_pascient_check.py",
+      "sha256": "06fd5065702d620bc91fb9c31c2de0962cfdf2aebdc20a9cc91a579c52945881",
+      "size_bytes": 17281
+    },
+    {
+      "path": "src/crlm_v2/biology/__init__.py",
+      "sha256": "7d72d00d823f8cc4cb9e26268c72af123a9c13358f065e58f1d2fc950c035ed0",
+      "size_bytes": 6056
+    },
+    {
+      "path": "src/crlm_v2/biology/dev_attrition_rehearsal.py",
+      "sha256": "38ef8dcb8c714c9f5f5067948c298026bccb3d7878127d184f34745c6682af85",
+      "size_bytes": 56833
+    },
+    {
+      "path": "src/crlm_v2/biology/program_discovery_nmf.py",
+      "sha256": "3fe2015761f0d86c2cfcb7e4e7eb74dd54efa9933fa7dc4836611ddfeee0c59f",
+      "size_bytes": 57201
+    },
+    {
+      "path": "src/crlm_v2/biology/reference_panel_hk.py",
+      "sha256": "3e3b9900105df353f6de65de7b9eaf845e1f21a095a1e2b594390ae62bd6a841",
+      "size_bytes": 54011
+    },
+    {
+      "path": "src/crlm_v2/biology/subpop_spec.py",
+      "sha256": "9c6508d199407a654abcfd1b9647d7218ac15ae0a12e7d1f2a9545f386df491e",
+      "size_bytes": 20131
+    },
+    {
+      "path": "src/crlm_v2/cli/__init__.py",
+      "sha256": "780bc613715d5414c57e1d53df9ecbd9ebd9b54e98020377961bf3b2e8c22818",
+      "size_bytes": 316
+    },
+    {
+      "path": "src/crlm_v2/cli/predict_cli.py",
+      "sha256": "7669706cce9e6def25e8f90f7c10e9fabb0da8daec03a0b65c407a921fb23d14",
+      "size_bytes": 56970
+    },
+    {
+      "path": "src/crlm_v2/encoders/__init__.py",
+      "sha256": "c2fc1e80e1df559d03a91aa55c43125b6da7755742b2c11229b3a9cc0d1a1f78",
+      "size_bytes": 1805
+    },
+    {
+      "path": "src/crlm_v2/encoders/fold_pca.py",
+      "sha256": "94f2800782a1cf2a50453acdbe197da02dd1ecf11ce0697ef4fcddaa12378a3e",
+      "size_bytes": 33910
+    },
+    {
+      "path": "src/crlm_v2/encoders/lazy_mmap_cache.py",
+      "sha256": "e8c592a41b94234fcc748101ed99570f12736dae9d8a840bddf129b9456f6854",
+      "size_bytes": 17978
+    },
+    {
+      "path": "src/crlm_v2/encoders/scgpt_deterministic.py",
+      "sha256": "2a6408f7c03c43424e5dc15424483bfb0a1d48d5da6125364408e1c0c0ec443e",
+      "size_bytes": 37085
+    },
+    {
+      "path": "src/crlm_v2/evaluation/__init__.py",
+      "sha256": "8657ef340505f483861b70faeab0d76b44c873a64031e6ff7ca6d4688d7aa797",
+      "size_bytes": 4080
+    },
+    {
+      "path": "src/crlm_v2/evaluation/branched_waterfall.py",
+      "sha256": "5e0242f962027ab7905e8ca395a5a90632abc7fb145737877a8305743f95ca0a",
+      "size_bytes": 17762
+    },
+    {
+      "path": "src/crlm_v2/evaluation/confirmatory_scorer.py",
+      "sha256": "1f319259b1bb91b707f8eceb4e020bbf4390c6a66806fa02f36a52ae435452fb",
+      "size_bytes": 34514
+    },
+    {
+      "path": "src/crlm_v2/evaluation/evidence_tree.py",
+      "sha256": "dbc3cd32ab200fbb5023d5f4a80b931c6fe3608da0d08d049b36b3ceea3e1b6f",
+      "size_bytes": 18235
+    },
+    {
+      "path": "src/crlm_v2/evaluation/method_comparisons.py",
+      "sha256": "bf0c44c0ed3d083158830b5091983b53086c64318061fc3d539b95cd756f9082",
+      "size_bytes": 46115
+    },
+    {
+      "path": "src/crlm_v2/evaluation/metrics_eight_dims.py",
+      "sha256": "08ed90a345788296cd6a40db138a0dd0a2823a9c2696121d698e1a1fe0f03e57",
+      "size_bytes": 52647
+    },
+    {
+      "path": "src/crlm_v2/evaluation/stats_f1_f2.py",
+      "sha256": "3aac416c839eb6b275bcc12d157b6f541739d24b923c370fbf860ba588c16299",
+      "size_bytes": 15099
+    },
+    {
+      "path": "src/crlm_v2/freeze/__init__.py",
+      "sha256": "770cf3adfe86f0c44d66efd57b395295fe04c7ec2e51d2bd884737e18249d4d4",
+      "size_bytes": 2691
+    },
+    {
+      "path": "src/crlm_v2/freeze/candidate_nominator.py",
+      "sha256": "241f9a627f0b3e75b72f331dc963d2ed4afb9dbe5b41ddca4d85ed6db8fd8e23",
+      "size_bytes": 28208
+    },
+    {
+      "path": "src/crlm_v2/freeze/freeze_lock_builder.py",
+      "sha256": "31a24656bba461e3933b836c943ced0874d1e06e98a93e0ec2380f6390823975",
+      "size_bytes": 22742
+    },
+    {
+      "path": "src/crlm_v2/freeze/lr_family_nominator.py",
+      "sha256": "bfb4661421f8299d2e1de6a0d9aca9022987bee3bc0a95560eae4a1edec57c97",
+      "size_bytes": 40348
+    },
+    {
+      "path": "src/crlm_v2/freeze/power_simulator_2d.py",
+      "sha256": "836201b31b5730f0e278c8ece84750fb449b7ee5431dd5f697f8b2ade87a2ee3",
+      "size_bytes": 27063
+    },
+    {
+      "path": "src/crlm_v2/infra/__init__.py",
+      "sha256": "5f974c4ebfdfcb4b0382609ffd78a5f0afd733525dde2bbc8de4ef91fca31441",
+      "size_bytes": 2184
+    },
+    {
+      "path": "src/crlm_v2/infra/backend_probe.py",
+      "sha256": "cba8024eabdf9cb1561efebcb515cf7f258bb8384e4c6fa8592c452f6554f172",
+      "size_bytes": 9393
+    },
+    {
+      "path": "src/crlm_v2/infra/cli.py",
+      "sha256": "9fc1cc4d67d93d7948147dec5df85382b5511ad78350119bf9d3e3061649d01c",
+      "size_bytes": 6461
+    },
+    {
+      "path": "src/crlm_v2/infra/determinism.py",
+      "sha256": "bf6e44b64ca6ad0354b87c14753a0bcde4396895b35838eefac7c9ce6cafe93b",
+      "size_bytes": 23033
+    },
+    {
+      "path": "src/crlm_v2/infra/firewall.py",
+      "sha256": "883beffd23efd29ba5f8e812cecb996134669f8f6cc35ede5976927bceb1c619",
+      "size_bytes": 27769
+    },
+    {
+      "path": "src/crlm_v2/infra/provenance.py",
+      "sha256": "ca0a17b85db5b9462b24835915102ab39005a055fef8ddeefafea6d48fbc2e7d",
+      "size_bytes": 26834
+    },
+    {
+      "path": "src/crlm_v2/infra/sandbox_runner.py",
+      "sha256": "c5c470eeb2b52281f068aaf1793c9fee7598bd0a20ff33ed863132fdd3d06f9c",
+      "size_bytes": 17350
+    },
+    {
+      "path": "src/crlm_v2/infra/stage_verifier.py",
+      "sha256": "db7ee46ac95b1ff9ff32e214e783128b67fbb071657df8ba689f89c1267c89e5",
+      "size_bytes": 22098
+    },
+    {
+      "path": "src/crlm_v2/io/__init__.py",
+      "sha256": "59cf1e21e53e10a7822d2f1163c0b4b5d84f5a6306ec1f957520c292081ded15",
+      "size_bytes": 890
+    },
+    {
+      "path": "src/crlm_v2/io/hgnc_aligner.py",
+      "sha256": "19fb06570fc5bd5fcb7124e940b26394df1346c51d049a5f0716e7398c7e426a",
+      "size_bytes": 15450
+    },
+    {
+      "path": "src/crlm_v2/io/library_mask.py",
+      "sha256": "1b8262e63fba11e743338c926c77b7d7ffe710513754c6c8d715bef30a8c0a31",
+      "size_bytes": 7736
+    },
+    {
+      "path": "src/crlm_v2/io/readers.py",
+      "sha256": "49b722ba239f291415843d1ae1a873ca1438700ac63ce39213e11923c56a9bb7",
+      "size_bytes": 34514
+    },
+    {
+      "path": "src/crlm_v2/mechanism/__init__.py",
+      "sha256": "2e5e857220b0982a75ddf9a10046eb5e9c1044853e55f777c1c6f1cd7519278a",
+      "size_bytes": 2906
+    },
+    {
+      "path": "src/crlm_v2/mechanism/liana_frozen_family.py",
+      "sha256": "31df1b2caceae82136449a47fc710aaa50ceac2929564f567c62624b210e17ea",
+      "size_bytes": 36051
+    },
+    {
+      "path": "src/crlm_v2/mechanism/pathway_enrichment.py",
+      "sha256": "0455265d1f30dc0a7c74cb1d06111e01c1a35a273cba50069e2c7e585418d8c3",
+      "size_bytes": 38302
+    },
+    {
+      "path": "src/crlm_v2/mechanism/wetlab_hypothesis_spec.py",
+      "sha256": "0409e330c419896c3bfc10d6c3ead3a435f2ec17566cf5f1c9b7a66ca7308136",
+      "size_bytes": 26863
+    },
+    {
+      "path": "src/crlm_v2/mechanism/xenium_h5_spatial.py",
+      "sha256": "297f40d4841b3c59def9de68d34295c13d33d4aa426adc36f4b50b1e76ea6210",
+      "size_bytes": 68181
+    },
+    {
+      "path": "src/crlm_v2/models/__init__.py",
+      "sha256": "cab550038aab212ad620a97b97ded2f60bbd30ca27a9062726e2c356d01c1ffc",
+      "size_bytes": 1981
+    },
+    {
+      "path": "src/crlm_v2/models/classical_ml.py",
+      "sha256": "6be07604a93c62158e9b06188c95b796e5c1dbdbdf59d162e72a43677d238ab1",
+      "size_bytes": 32273
+    },
+    {
+      "path": "src/crlm_v2/models/fit_operator.py",
+      "sha256": "f67bf9f0bdee76a5aecd6eba119e78b6917a2648ddf4eacb44ad43ca7c70d08f",
+      "size_bytes": 91220
+    },
+    {
+      "path": "src/crlm_v2/models/hacta_wrapper.py",
+      "sha256": "bdf4e78ddfb73733dd8e95af8b0a81c9ebf1817d22443a440a8abee5700551d2",
+      "size_bytes": 35993
+    },
+    {
+      "path": "src/crlm_v2/models/mixmil_wrapper.py",
+      "sha256": "a02a1d7bea738699f1621d778cb114f654973b267c5db15d047139970cc83713",
+      "size_bytes": 54788
+    },
+    {
+      "path": "src/crlm_v2/models/paired_bg_mil.py",
+      "sha256": "511e4cd4cf33771d698f3c6957ad964c20b9ad587799475da295082b7f16c247",
+      "size_bytes": 20613
+    },
+    {
+      "path": "src/crlm_v2/models/scmild_wrapper.py",
+      "sha256": "d99a3ca4abbbe19cb167873e81f880729965828cd0b9df2797aa0aebfc5efd6c",
+      "size_bytes": 46902
+    },
+    {
+      "path": "src/crlm_v2/models/scpanel_wrapper.py",
+      "sha256": "814f0952ce54547aa30d9086a634b8c433c01eb7a1fa719b6103704728ab51b5",
+      "size_bytes": 32543
+    },
+    {
+      "path": "src/crlm_v2/models/shortcut_controls.py",
+      "sha256": "db6049df607c92834188e610f3b52e00e5b96c8b363699cbe11247b99b333897",
+      "size_bytes": 33189
+    },
+    {
+      "path": "src/crlm_v2/qc/__init__.py",
+      "sha256": "a20957349c080f562e2dc80cf0a4f55577d17a4000814aff1fed796388ff2931",
+      "size_bytes": 2167
+    },
+    {
+      "path": "src/crlm_v2/qc/attrition_auditor.py",
+      "sha256": "390690c066ca5a464a0585d6847b22f04830765d4aaf11d236d9e7541593fec5",
+      "size_bytes": 14791
+    },
+    {
+      "path": "src/crlm_v2/qc/gse245552_shared_nuclear_genes.txt",
+      "sha256": "9b81e0d87018049281750fde69e13cdb9159ca7f0d5ec3f667f9cdeba18d71a4",
+      "size_bytes": 237312
+    },
+    {
+      "path": "src/crlm_v2/qc/kleene_predicates.py",
+      "sha256": "176837bf1f62a7ea4586b627f946aa17fa9c2068ea2d85f40c9dd50d49d7908c",
+      "size_bytes": 15485
+    },
+    {
+      "path": "src/crlm_v2/qc/library_qc.py",
+      "sha256": "15049a4a1fc34e180a6be91dee2a2e7cb1371a5be77aa9b5edfcd4838bdbbd36",
+      "size_bytes": 20611
+    },
+    {
+      "path": "src/crlm_v2/qc/lineage_gate_m2.py",
+      "sha256": "0248df497c9a4b9d26b032c153c4441a79754527f8ed8e380ba6ad31c404820e",
+      "size_bytes": 24977
+    },
+    {
+      "path": "src/crlm_v2/reporting/__init__.py",
+      "sha256": "bcf7e8abefc85edd358cb63eee611aed71d4633719b5cb7a8cbc110b9d5be59c",
+      "size_bytes": 893
+    },
+    {
+      "path": "src/crlm_v2/reporting/build_tables_and_figures.py",
+      "sha256": "2bbfaac013c80373f00e5dccdb3adfe34d2e852dd1a26e0ce749d2f975717825",
+      "size_bytes": 63839
+    },
+    {
+      "path": "src/crlm_v2/reporting/verify_v2_integrity.py",
+      "sha256": "7c0953adee58ab911a4dbd11f04cb9ae86323fb29c43a497346ea872f0ba0f3d",
+      "size_bytes": 32819
+    },
+    {
+      "path": "src/crlm_v2/splits/__init__.py",
+      "sha256": "3aa2f639dab25facf5f92f2f77f7d1a298b36ff25d23e009bbf17b57e77e5c79",
+      "size_bytes": 856
+    },
+    {
+      "path": "src/crlm_v2/splits/donor_splitter.py",
+      "sha256": "26eb4d6cd463675e657e4f414d4bf90bfb7f99d9c560442bcc83f978f9703105",
+      "size_bytes": 24460
+    },
+    {
+      "path": "src/crlm_v2/splits/gse245552_clinical_samples.json",
+      "sha256": "01f682188dcc37741a3e701094c9d5114e41edb52b35085626a408075b315595",
+      "size_bytes": 6256
+    }
+  ],
+  "git_included": false,
+  "legacy_cache_included": false,
+  "n_files": 343,
+  "payload_manifest_rel_path": "artifacts/v2_cache/colab_bundles/colab_bundle_payload_manifest.json",
+  "payload_manifest_sha256": "cc7f96a0e8c9e4edaa877b9a464f7ef5ed62ea52a809af1f04b568f632b11527",
+  "raw_payload_bytes": 3216996465,
+  "scgpt_weights_manifest_sha256": "fad655bd09cd52252bd8f44d09eeaf4e60140dafe61b01427669aafe906ed436",
+  "schema_version": "2.7.0",
+  "timestamp_utc": "2026-11-30T06:59:04.042468+00:00",
+  "vault_external_included": false,
+  "verified_mmap_files": [
+    "artifacts/v2_cache/mmap_embeddings/axis_0ebe48215f231e63__spec_fe674cabffa4b27b/bag_slices.parquet",
+    "artifacts/v2_cache/mmap_embeddings/axis_0ebe48215f231e63__spec_fe674cabffa4b27b/embeddings.npy",
+    "artifacts/v2_cache/mmap_embeddings/axis_0ebe48215f231e63__spec_fe674cabffa4b27b/manifest.json",
+    "artifacts/v2_cache/mmap_embeddings/axis_bfecabea8bcd7d99__spec_fe674cabffa4b27b/bag_slices.parquet",
+    "artifacts/v2_cache/mmap_embeddings/axis_bfecabea8bcd7d99__spec_fe674cabffa4b27b/embeddings.npy",
+    "artifacts/v2_cache/mmap_embeddings/axis_bfecabea8bcd7d99__spec_fe674cabffa4b27b/manifest.json",
+    "artifacts/v2_cache/mmap_embeddings/axis_d9aafba2d6a4aebd__spec_fe674cabffa4b27b/bag_slices.parquet",
+    "artifacts/v2_cache/mmap_embeddings/axis_d9aafba2d6a4aebd__spec_fe674cabffa4b27b/embeddings.npy",
+    "artifacts/v2_cache/mmap_embeddings/axis_d9aafba2d6a4aebd__spec_fe674cabffa4b27b/manifest.json"
+  ],
+  "verified_pretrained_files": [
+    "artifacts/v2_cache/pretrained/scgpt_human/args.json",
+    "artifacts/v2_cache/pretrained/scgpt_human/best_model.pt",
+    "artifacts/v2_cache/pretrained/scgpt_human/vocab.json"
+  ]
+}

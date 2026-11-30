@@ -1,0 +1,72 @@
+{
+  "architecture": {
+    "d_hid": 512,
+    "dropout": 0.2,
+    "embsize": 512,
+    "max_seq_len": 1200,
+    "n_bins": 51,
+    "nheads": 8,
+    "nlayers": 12,
+    "pad_token": "<pad>",
+    "pad_value": -2.0
+  },
+  "external_crlm_cohort_access": false,
+  "files": {
+    "args.json": {
+      "official_url": "https://huggingface.co/wanglab/scGPT-human/resolve/a24c237737a40f3720f75abb555489e9fe753be6/args.json",
+      "rel_path": "artifacts/v2_cache/pretrained/scgpt_human/args.json",
+      "sha256": "c18e075e018140cb8b2d9029387b9de26607a5ce6a8ccabd6ead70cd76b95d60",
+      "size_bytes": 1300
+    },
+    "best_model.pt": {
+      "official_url": "https://huggingface.co/wanglab/scGPT-human/resolve/a24c237737a40f3720f75abb555489e9fe753be6/best_model.pt",
+      "rel_path": "artifacts/v2_cache/pretrained/scgpt_human/best_model.pt",
+      "sha256": "6cb5d451ab5c4b33eb673adbe4fddc61d2389df1b89b7651a9fe2e557572b922",
+      "size_bytes": 205385258
+    },
+    "vocab.json": {
+      "official_url": "https://huggingface.co/wanglab/scGPT-human/resolve/a24c237737a40f3720f75abb555489e9fe753be6/vocab.json",
+      "rel_path": "artifacts/v2_cache/pretrained/scgpt_human/vocab.json",
+      "sha256": "acca93d114ca62c3f0f50debbd23e8c87f0714f4737764454f6b2b13f2e8580f",
+      "size_bytes": 1317639
+    }
+  },
+  "hardware_parity": {
+    "accel_16cell_sec": 0.0249,
+    "accel_perm_max_abs_diff": 0.0,
+    "accel_repeat_max_abs_diff": 0.0,
+    "cpu_16cell_sec": 0.3636,
+    "cpu_bs16_vs_bs4_max_abs_diff": 0.0,
+    "cpu_cell_perm_max_abs_diff": 0.0,
+    "cpu_repeat_max_abs_diff": 0.0,
+    "cpu_vs_accel_fp32_max_abs_diff": 2.980232238769531e-07,
+    "cross_backend_tolerance": 1e-05,
+    "cuda_available": true,
+    "parity_pass": true,
+    "primary_device": "cuda:0",
+    "same_backend_tolerance": 0.0,
+    "xpu_available": false
+  },
+  "inference_contract": {
+    "backend_precision_id": "fp32_allow_tf32_false",
+    "digitize_rng": "make_numpy_rng('digitize_v1', cohort_id, library_uid, barcode, train_axis_k_sha)",
+    "model_eval": true,
+    "requires_grad_false": true,
+    "torch_inference_mode": true,
+    "truncate_rng": "make_numpy_rng('trunc_v1', cohort_id, library_uid, barcode, train_axis_k_sha)",
+    "vocab_coverage_gate": {
+      "min_vocab_fraction": 0.8,
+      "min_vocab_genes": 8000
+    }
+  },
+  "model_name": "scGPT_human (whole-human)",
+  "n_state_dict_tensors": 163,
+  "n_vocab_tokens": 60697,
+  "official_mirror_commit_sha": "a24c237737a40f3720f75abb555489e9fe753be6",
+  "official_mirror_repo": "wanglab/scGPT-human",
+  "schema_version": "2.7.0",
+  "strict_state_dict_load": true,
+  "timestamp_utc": "2026-11-30T03:20:49.974076+00:00",
+  "upstream_model_zoo_url": "https://github.com/bowang-lab/scGPT#pretrained-scgpt-model-zoo",
+  "upstream_release": "bowang-lab/scGPT whole-human (33M normal human cells; CellXGene Census May 2023)"
+}

@@ -1,0 +1,89 @@
+{
+  "bundle_sha256": "5994b6340bec292b0516e0e7e028ec7b1e051790618ca840ecd2bc63300d2e1f",
+  "cuda_version": "13.0",
+  "device": "cuda:0",
+  "eval_dropout_disabled_exact": true,
+  "expected_parity_keys": [
+    "hacta_cta_eval",
+    "hacta_ha_eval",
+    "mixmil_eval",
+    "paired_bg_mil_10step_train",
+    "paired_bg_mil_eval",
+    "scmild_aenb_student_eval",
+    "scmild_aenb_teacher_eval",
+    "scmild_continuous_student_eval",
+    "scmild_continuous_teacher_eval"
+  ],
+  "gpu_name": "NVIDIA RTX PRO 6000 Blackwell Server Edition",
+  "gpu_total_vram_mib": 97250.1,
+  "inference_contract": {
+    "fp32_config": {
+      "allow_tf32": false,
+      "cuda_matmul_allow_tf32": false,
+      "cudnn_allow_tf32": false,
+      "dtype": "float32",
+      "float32_matmul_precision": "highest",
+      "mkldnn_allow_tf32": false
+    },
+    "max_abs_diff_tolerance": 1e-05,
+    "model_eval": true,
+    "requires_grad_false_for_eval": true,
+    "torch_inference_mode": true
+  },
+  "max_cpu_vs_gpu_abs_diff": 9.5367431640625e-07,
+  "max_gpu_repeat_abs_diff": 1.1920928955078125e-07,
+  "overall_pass": true,
+  "payload_manifest_sha256": "cc7f96a0e8c9e4edaa877b9a464f7ef5ed62ea52a809af1f04b568f632b11527",
+  "per_model_parity": {
+    "hacta_cta_eval": {
+      "cpu_vs_gpu_max_abs_diff": 8.940696716308594e-08,
+      "gpu_repeat_max_abs_diff": 5.960464477539063e-08,
+      "pass": true
+    },
+    "hacta_ha_eval": {
+      "cpu_vs_gpu_max_abs_diff": 1.1920928955078125e-07,
+      "gpu_repeat_max_abs_diff": 1.1920928955078125e-07,
+      "pass": true
+    },
+    "mixmil_eval": {
+      "cpu_vs_gpu_max_abs_diff": 4.470348358154297e-08,
+      "gpu_repeat_max_abs_diff": 0.0,
+      "pass": true
+    },
+    "paired_bg_mil_10step_train": {
+      "cpu_vs_gpu_max_abs_diff": 9.5367431640625e-07,
+      "gpu_repeat_max_abs_diff": 0.0,
+      "pass": true
+    },
+    "paired_bg_mil_eval": {
+      "cpu_vs_gpu_max_abs_diff": 5.960464477539063e-08,
+      "gpu_repeat_max_abs_diff": 0.0,
+      "pass": true
+    },
+    "scmild_aenb_student_eval": {
+      "cpu_vs_gpu_max_abs_diff": 4.76837158203125e-07,
+      "gpu_repeat_max_abs_diff": 0.0,
+      "pass": true
+    },
+    "scmild_aenb_teacher_eval": {
+      "cpu_vs_gpu_max_abs_diff": 5.960464477539063e-08,
+      "gpu_repeat_max_abs_diff": 0.0,
+      "pass": true
+    },
+    "scmild_continuous_student_eval": {
+      "cpu_vs_gpu_max_abs_diff": 4.023313522338867e-07,
+      "gpu_repeat_max_abs_diff": 0.0,
+      "pass": true
+    },
+    "scmild_continuous_teacher_eval": {
+      "cpu_vs_gpu_max_abs_diff": 2.60770320892334e-08,
+      "gpu_repeat_max_abs_diff": 0.0,
+      "pass": true
+    }
+  },
+  "reference_cpu_npz_sha256": "023e4e7f43a39b25cc5f458d3ae55910a015135a23822d9ff1426bafac6a1540",
+  "schema_version": "2.7.0",
+  "session_name": "crlm-g4-2",
+  "timestamp_utc": "2026-11-30T05:00:01.452029+00:00",
+  "torch_version": "2.14.1+cu130"
+}

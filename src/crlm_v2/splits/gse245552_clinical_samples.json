@@ -1,0 +1,280 @@
+{
+  "schema_version": "2.7.0",
+  "cohort_id": "GSE245552",
+  "source": "NCBI GEO GSE245552_series_matrix.txt.gz (verified 39 GSMs, 16 donors: 16 PT, 17 LM, 4 NC, 2 NL)",
+  "samples": [
+    {
+      "gsm": "GSM7844812",
+      "donor": "Pt01",
+      "sample_code": "T1",
+      "tissue_type": "PT",
+      "geo_source": "primary tumor"
+    },
+    {
+      "gsm": "GSM7844813",
+      "donor": "Pt01",
+      "sample_code": "T2",
+      "tissue_type": "LM",
+      "geo_source": "liver metastasis"
+    },
+    {
+      "gsm": "GSM7844814",
+      "donor": "Pt02",
+      "sample_code": "T1",
+      "tissue_type": "PT",
+      "geo_source": "primary tumor"
+    },
+    {
+      "gsm": "GSM7844815",
+      "donor": "Pt02",
+      "sample_code": "T2",
+      "tissue_type": "LM",
+      "geo_source": "liver metastasis"
+    },
+    {
+      "gsm": "GSM7844816",
+      "donor": "Pt03",
+      "sample_code": "T1",
+      "tissue_type": "PT",
+      "geo_source": "primary tumor"
+    },
+    {
+      "gsm": "GSM7844817",
+      "donor": "Pt03",
+      "sample_code": "T2",
+      "tissue_type": "LM",
+      "geo_source": "liver metastasis"
+    },
+    {
+      "gsm": "GSM7844818",
+      "donor": "Pt04",
+      "sample_code": "T1",
+      "tissue_type": "PT",
+      "geo_source": "primary tumor"
+    },
+    {
+      "gsm": "GSM7844819",
+      "donor": "Pt04",
+      "sample_code": "T2",
+      "tissue_type": "LM",
+      "geo_source": "liver metastasis"
+    },
+    {
+      "gsm": "GSM7844820",
+      "donor": "Pt05",
+      "sample_code": "T1",
+      "tissue_type": "PT",
+      "geo_source": "primary tumor"
+    },
+    {
+      "gsm": "GSM7844821",
+      "donor": "Pt05",
+      "sample_code": "T2",
+      "tissue_type": "LM",
+      "geo_source": "liver metastasis"
+    },
+    {
+      "gsm": "GSM7844822",
+      "donor": "Pt05",
+      "sample_code": "T3",
+      "tissue_type": "LM",
+      "geo_source": "liver metastasis"
+    },
+    {
+      "gsm": "GSM7844823",
+      "donor": "Pt06",
+      "sample_code": "T1",
+      "tissue_type": "PT",
+      "geo_source": "primary tumor"
+    },
+    {
+      "gsm": "GSM7844824",
+      "donor": "Pt06",
+      "sample_code": "T2",
+      "tissue_type": "LM",
+      "geo_source": "liver metastasis"
+    },
+    {
+      "gsm": "GSM7844825",
+      "donor": "Pt06",
+      "sample_code": "T3",
+      "tissue_type": "LM",
+      "geo_source": "liver metastasis"
+    },
+    {
+      "gsm": "GSM7844826",
+      "donor": "Pt07",
+      "sample_code": "T1",
+      "tissue_type": "PT",
+      "geo_source": "primary tumor"
+    },
+    {
+      "gsm": "GSM7844827",
+      "donor": "Pt07",
+      "sample_code": "T2",
+      "tissue_type": "LM",
+      "geo_source": "liver metastasis"
+    },
+    {
+      "gsm": "GSM7844828",
+      "donor": "Pt08",
+      "sample_code": "T1",
+      "tissue_type": "PT",
+      "geo_source": "primary tumor"
+    },
+    {
+      "gsm": "GSM7844829",
+      "donor": "Pt08",
+      "sample_code": "T2",
+      "tissue_type": "PT",
+      "geo_source": "primary tumor"
+    },
+    {
+      "gsm": "GSM7844830",
+      "donor": "Pt08",
+      "sample_code": "T3",
+      "tissue_type": "LM",
+      "geo_source": "liver metastasis"
+    },
+    {
+      "gsm": "GSM7844831",
+      "donor": "Pt08",
+      "sample_code": "T4",
+      "tissue_type": "LM",
+      "geo_source": "liver metastasis"
+    },
+    {
+      "gsm": "GSM7844832",
+      "donor": "Pt09",
+      "sample_code": "T1",
+      "tissue_type": "PT",
+      "geo_source": "primary tumor"
+    },
+    {
+      "gsm": "GSM7844833",
+      "donor": "Pt10",
+      "sample_code": "T1",
+      "tissue_type": "PT",
+      "geo_source": "primary tumor"
+    },
+    {
+      "gsm": "GSM7844834",
+      "donor": "Pt10",
+      "sample_code": "T2",
+      "tissue_type": "LM",
+      "geo_source": "liver metastasis"
+    },
+    {
+      "gsm": "GSM7844835",
+      "donor": "Pt11",
+      "sample_code": "T1",
+      "tissue_type": "PT",
+      "geo_source": "primary tumor"
+    },
+    {
+      "gsm": "GSM7844836",
+      "donor": "Pt11",
+      "sample_code": "T2",
+      "tissue_type": "LM",
+      "geo_source": "liver metastasis"
+    },
+    {
+      "gsm": "GSM7844837",
+      "donor": "Pt13",
+      "sample_code": "T1",
+      "tissue_type": "PT",
+      "geo_source": "primary tumor"
+    },
+    {
+      "gsm": "GSM7844838",
+      "donor": "Pt13",
+      "sample_code": "Z1",
+      "tissue_type": "NC",
+      "geo_source": "colon adjacent tissue"
+    },
+    {
+      "gsm": "GSM7844839",
+      "donor": "Pt15",
+      "sample_code": "T1",
+      "tissue_type": "PT",
+      "geo_source": "primary tumor"
+    },
+    {
+      "gsm": "GSM7844840",
+      "donor": "Pt15",
+      "sample_code": "T2",
+      "tissue_type": "LM",
+      "geo_source": "liver metastasis"
+    },
+    {
+      "gsm": "GSM7844841",
+      "donor": "Pt15",
+      "sample_code": "Z1",
+      "tissue_type": "NC",
+      "geo_source": "colon adjacent tissue"
+    },
+    {
+      "gsm": "GSM7844842",
+      "donor": "Pt16",
+      "sample_code": "T1",
+      "tissue_type": "LM",
+      "geo_source": "liver metastasis"
+    },
+    {
+      "gsm": "GSM7844843",
+      "donor": "Pt16",
+      "sample_code": "Z1",
+      "tissue_type": "NL",
+      "geo_source": "liver adjacent tissue"
+    },
+    {
+      "gsm": "GSM7844844",
+      "donor": "Pt17",
+      "sample_code": "T1",
+      "tissue_type": "PT",
+      "geo_source": "primary tumor"
+    },
+    {
+      "gsm": "GSM7844845",
+      "donor": "Pt17",
+      "sample_code": "T2",
+      "tissue_type": "LM",
+      "geo_source": "liver metastasis"
+    },
+    {
+      "gsm": "GSM7844846",
+      "donor": "Pt17",
+      "sample_code": "Z1",
+      "tissue_type": "NC",
+      "geo_source": "colon adjacent tissue"
+    },
+    {
+      "gsm": "GSM7844847",
+      "donor": "Pt18",
+      "sample_code": "T1",
+      "tissue_type": "PT",
+      "geo_source": "primary tumor"
+    },
+    {
+      "gsm": "GSM7844848",
+      "donor": "Pt18",
+      "sample_code": "T2",
+      "tissue_type": "LM",
+      "geo_source": "liver metastasis"
+    },
+    {
+      "gsm": "GSM7844849",
+      "donor": "Pt18",
+      "sample_code": "Z1",
+      "tissue_type": "NC",
+      "geo_source": "colon adjacent tissue"
+    },
+    {
+      "gsm": "GSM7844850",
+      "donor": "Pt18",
+      "sample_code": "Z2",
+      "tissue_type": "NL",
+      "geo_source": "liver adjacent tissue"
+    }
+  ]
+}

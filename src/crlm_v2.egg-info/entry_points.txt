@@ -1,0 +1,2 @@
+[console_scripts]
+crlm-v2 = crlm_v2.infra.cli:main

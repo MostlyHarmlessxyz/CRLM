@@ -1,0 +1,2380 @@
+{
+  "schema_version": "crlm_v2.7_m0_external_feasibility_gate_v1",
+  "audit_timestamp_utc": "2026-11-29T15:01:25Z",
+  "expression_blind_boundary": {
+    "status": "STRICTLY_ENFORCED_ZERO_EXPRESSION_AND_ZERO_ASSAY_NUMERIC_DECODE",
+    "expression_matrices_downloaded_or_read": [],
+    "assay_or_qc_numeric_columns_decoded": [],
+    "tsv_parsing_mode": "BINARY_TAB_SCAN_DECODE_IDENTITY_COLUMNS_ONLY",
+    "pdf_extraction_scope": "HEADER_STRIP_LOCATE_THEN_CLINICAL_TABLES_S2_S3_S4_FULL_TEXT_ONLY",
+    "pdf_full_text_pages_extracted": [
+      13,
+      14,
+      15
+    ],
+    "pdf_non_clinical_body_text_extracted": false,
+    "local_vault_external_accessed": false,
+    "local_cache_accessed": false,
+    "git_main_accessed": false,
+    "head_only_urls": [
+      "https://ftp.ncbi.nlm.nih.gov/geo/series/GSE225nnn/GSE225857/suppl/GSE225857_RAW.tar",
+      "https://ftp.ncbi.nlm.nih.gov/geo/samples/GSM7058nnn/GSM7058754/suppl/GSM7058754_immune_counts.txt.gz",
+      "https://ftp.ncbi.nlm.nih.gov/geo/samples/GSM7058nnn/GSM7058755/suppl/GSM7058755_non_immune_counts.txt.gz",
+      "https://ftp.ncbi.nlm.nih.gov/geo/series/GSE315nnn/GSE315534/suppl/GSE315534_RAW.tar",
+      "https://cellgeni.cog.sanger.ac.uk/pan-immune/global.h5ad",
+      "https://cellgeni.cog.sanger.ac.uk/pan-immune/CountAdded_PIP_global_object_for_cellxgene.h5ad",
+      "https://cellgeni.cog.sanger.ac.uk/pan-immune/myeloid.h5ad",
+      "https://cellgeni.cog.sanger.ac.uk/pan-immune/CountAdded_PIP_myeloid_object_for_cellxgene.h5ad",
+      "https://cellgeni.cog.sanger.ac.uk/pan-immune/t-cells.h5ad",
+      "https://cellgeni.cog.sanger.ac.uk/pan-immune/CountAdded_PIP_T_object_for_cellxgene.h5ad",
+      "https://cellgeni.cog.sanger.ac.uk/pan-immune/b-cells.h5ad",
+      "https://cellgeni.cog.sanger.ac.uk/pan-immune/CountAdded_PIP_B_object_for_cellxgene.h5ad"
+    ]
+  },
+  "gate_decision": {
+    "recommended_route": "DUAL_SOURCE_FEASIBLE",
+    "level1_structurally_reachable": true,
+    "failed_feasibility_clauses": [],
+    "ceilings_conditional_on_author_geo_organs_column": true,
+    "verified_ceilings": {
+      "gse315534_n_pair_max": 3,
+      "gse315534_n_quartet_max": 0,
+      "gse315534_min_one_sided_signflip_p_alone": 0.125,
+      "gse225857_n_pair_max": 6,
+      "gse225857_n_quartet_max": 5,
+      "ext_e1_combined_n_pair_max": 9,
+      "ext_e1_combined_n_quartet_max": 5,
+      "ext_e1_min_one_sided_signflip_p": 0.001953125,
+      "ext_e1_min_holm_p_m3": 0.005859375
+    },
+    "rationale": "Primary metadata from BioStudies S-EPMC10275599 Tables S2-S4, official CNSA CNP0002540 public metadata TSVs, GitHub jalon9358/LianLab_CRCLM, and GEO GSM7058754/755 identity-only metadata close the patient <-> CNSA donor/sampling-date <-> date-code <-> physical BD Rhapsody cartridge chain for 6 clinical patients (s0107, s0115, s0813, s0920, s1125, s1231). Because reconciled sampleinfo.csv rows are unavailable (sampleinfo_csv_present_in_repository=False, all_traceable_sampleinfo_reconciled=False), within-cartridge SampleTagXX -> organ disambiguation (CCL vs LCL sharing *_3_4, and CNL/LNL/PBL sharing the normal/blood cartridge) is conditional on the authors' deposited organs column in GSM7058754/755 meta.txt.gz (6/6 clinical patients match Table S4 CD45+ organ sets and 6/6 match CD45- organ sets; 0 row inconsistencies and 0 sampletag conflicts across GEO metadata, though a hypothetical within-cartridge tag swap cannot be independently refuted without reconciled sampleinfo.csv or controlled FASTQs). Untraceable code(s) (s0816) are excluded. GSE225857 contributes N_pair_max=6 and N_Q_max=5, and GSE315534 contributes N_pair_max=3 and N_Q_max=0, yielding combined Ext-E1 N_pair_max=9 (exact one-sided sign-flip p_min = 2^-9 = 0.001953125, 3-candidate Holm p = 0.005859375 < 0.05) and N_Q_max=5, making Level-1 structurally reachable subject to quartet attrition risk and mandatory unknown-zero masking.",
+    "operational_risk_flags": [
+      "F2_ATTRITION_RISK_HIGH_AT_MODERATE_ETA",
+      "RAW_PER_LIBRARY_FEATURES_ABSENT_OR_INCOMPLETE_MANDATORY_UNKNOWN_ZERO_MASK",
+      "RAW_SAMPLEINFO_CSV_UNRECONCILED_WITHIN_CARTRIDGE_ORGANS_CONDITIONAL",
+      "UNREPORTED_CODE_S0816_MUST_BE_EXCLUDED_IN_M6"
+    ]
+  },
+  "gse225857_identity_audit": {
+    "summary": {
+      "total_date_codes_in_geo_immune_meta": 7,
+      "total_donors_in_cnsa_cnp0002540": 7,
+      "total_clinical_patients_in_table_s2_s4": 6,
+      "traceable_unique_count": 6,
+      "traceable_unique_codes": [
+        "s0107",
+        "s0115",
+        "s0813",
+        "s0920",
+        "s1125",
+        "s1231"
+      ],
+      "untraceable_code_only_count": 1,
+      "untraceable_code_only_codes": [
+        "s0816"
+      ],
+      "table_s4_cd45pos_patient_set_matches": 6,
+      "table_s4_cd45neg_patient_set_matches": 6,
+      "independently_verified_chain_scope": "Clinical patient (P0107..P1231) <-> CNSA donor & sampling date (CNS0502040/042..046, 20190813..20200115) <-> date code (s0107..s1231) <-> physical BD Rhapsody immune cartridge (*_3_4, *_5_7, *_1_2, *_5_6) & Table S4 organ-set counts.",
+      "within_cartridge_organ_scope": "CONDITIONAL_ON_AUTHOR_DEPOSITED_GEO_META_ORGANS: CCL (PT) and LCL (LM) share cartridge *_3_4 (and CNL/LNL/PBL share the normal/blood cartridge). Without parsed and reconciled sampleinfo.csv rows, within-cartridge SampleTagXX -> organ assignments rely on the authors' deposited organs column in GSM7058754/755 meta.txt.gz (a hypothetical within-cartridge tag swap cannot be independently refuted without reconciled sampleinfo.csv or controlled-access CNSA SMK FASTQs).",
+      "sampleinfo_csv_present_in_repository": false,
+      "sampleinfo_csv_rows_reconciled_all_traceable": false,
+      "sampleinfo_csv_publicly_available": false,
+      "sampleinfo_csv_by_repository": {
+        "GEO_GSE225857": false,
+        "BioStudies_S-EPMC10275599": false,
+        "GitHub_jalon9358_LianLab_CRCLM": false,
+        "CNSA_CNP0002540_public_info": false
+      },
+      "myeloid_script_s0816_factor_check": {
+        "r_script_drop_line": "L58: myeloid.combined=subset(myeloid.combined,subset=patients_organ%in%levels(myeloid.combined$patients_organ)[-c(15,22,29)])",
+        "r_script_alphabetical_sort_line": "L61: levels = sort(names(table(myeloid.combined$patients_organ))))",
+        "alphabetical_1based_positions_of_s0816_in_geo_meta": [
+          15,
+          22,
+          29
+        ],
+        "alphabetical_labels_at_those_positions": [
+          "LCL_s0816",
+          "LNL_s0816",
+          "PBL_s0816"
+        ],
+        "note": "Indices [15, 22, 29] match s0816 under alphabetical factor ordering of the 30 GSM7058754 patients_organ values; explicit sort(names(table(...))) appears on L60-61 after L58."
+      },
+      "traceable_n_pair_max": 6,
+      "traceable_n_quartet_max": 5
+    },
+    "code_classifications": {
+      "s0107": {
+        "date_code": "s0107",
+        "classification": "TRACEABLE_UNIQUE",
+        "clinical_patient_id": "P0107",
+        "clinical_demographics": {
+          "age": 75,
+          "sex": "male",
+          "primary_site": "Left colon",
+          "neoadjuvant_regimen": "FOLFOX",
+          "cycles": 3
+        },
+        "cnsa_sample_accession": "CNS0502045",
+        "sampling_date_yyyymmdd": "20200107",
+        "cnsa_age": 75,
+        "cnsa_sex": "male",
+        "cnsa_hospital": "The sixth affiliated hospital of Sun Yat-sen University",
+        "cnsa_tissue_summary": "colon+liver+PBMC",
+        "cnsa_library_patient_prefixes": [
+          "P0107"
+        ],
+        "cnsa_immune_cartridges": [
+          "s0107_3_4",
+          "s0107_5_7"
+        ],
+        "cnsa_nonimmune_cartridges": [
+          "s0107_1_2"
+        ],
+        "github_immune_cartridges": [
+          "s0107_3_4",
+          "s0107_5_7"
+        ],
+        "github_nonimmune_cartridges": [
+          "s0107_1_2"
+        ],
+        "cnsa_has_nonimmune_runs": true,
+        "geo_immune_total_cells": 34980,
+        "geo_immune_batches": [
+          "s0107_3_4",
+          "s0107_5_7"
+        ],
+        "geo_immune_organs": {
+          "CCL": 6307,
+          "CNL": 6320,
+          "LCL": 7791,
+          "LNL": 7970,
+          "PBL": 6592
+        },
+        "geo_non_immune_total_cells": 2516,
+        "geo_non_immune_organs": {
+          "CCT": 1604,
+          "LCT": 912
+        },
+        "sampleinfo_csv_rows_reconciled": false,
+        "within_cartridge_sampletag_independently_verified": false,
+        "within_cartridge_organ_assignment_basis": "CONDITIONAL_ON_AUTHOR_DEPOSITED_GEO_META_ORGANS",
+        "verification_checks": {
+          "clinical_table_s2_s4_present": true,
+          "cnsa_age_sex_exact_match": true,
+          "cnsa_library_prefix_exact_match": true,
+          "cnsa_immune_cartridges_exact_match_geo": true,
+          "github_immune_cartridges_exact_match_geo": true,
+          "github_nonimmune_cartridges_exact_match_cnsa": true,
+          "cnsa_nonimmune_presence_exact_match_table_s4": true,
+          "table_s4_cd45pos_organ_set_matches_geo_meta": true,
+          "table_s4_cd45neg_organ_set_matches_geo_meta": true,
+          "code_zero_row_and_sampletag_conflicts": true
+        },
+        "has_pt_lm_immune_organs": true,
+        "has_four_tissue_immune_organs": true,
+        "eligible_pt_lm_pair": true,
+        "eligible_four_tissue_quartet": true,
+        "m6_disposition": "INCLUDE_PRIMARY_EXT_E1B_CONDITIONAL_ON_AUTHOR_ORGANS"
+      },
+      "s0115": {
+        "date_code": "s0115",
+        "classification": "TRACEABLE_UNIQUE",
+        "clinical_patient_id": "P0115",
+        "clinical_demographics": {
+          "age": 80,
+          "sex": "male",
+          "primary_site": "Left colon",
+          "neoadjuvant_regimen": "FOLFOX",
+          "cycles": 4
+        },
+        "cnsa_sample_accession": "CNS0502046",
+        "sampling_date_yyyymmdd": "20200115",
+        "cnsa_age": 80,
+        "cnsa_sex": "male",
+        "cnsa_hospital": "The sixth affiliated hospital of Sun Yat-sen University",
+        "cnsa_tissue_summary": "colon+liver+PBMC",
+        "cnsa_library_patient_prefixes": [
+          "P0115"
+        ],
+        "cnsa_immune_cartridges": [
+          "s0115_3_4",
+          "s0115_5_7"
+        ],
+        "cnsa_nonimmune_cartridges": [
+          "s0115_1_2"
+        ],
+        "github_immune_cartridges": [
+          "s0115_3_4",
+          "s0115_5_7"
+        ],
+        "github_nonimmune_cartridges": [
+          "s0115_1_2"
+        ],
+        "cnsa_has_nonimmune_runs": true,
+        "geo_immune_total_cells": 35248,
+        "geo_immune_batches": [
+          "s0115_3_4",
+          "s0115_5_7"
+        ],
+        "geo_immune_organs": {
+          "CCL": 7126,
+          "CNL": 4827,
+          "LCL": 10068,
+          "LNL": 5790,
+          "PBL": 7437
+        },
+        "geo_non_immune_total_cells": 2479,
+        "geo_non_immune_organs": {
+          "CCT": 147,
+          "LCT": 2332
+        },
+        "sampleinfo_csv_rows_reconciled": false,
+        "within_cartridge_sampletag_independently_verified": false,
+        "within_cartridge_organ_assignment_basis": "CONDITIONAL_ON_AUTHOR_DEPOSITED_GEO_META_ORGANS",
+        "verification_checks": {
+          "clinical_table_s2_s4_present": true,
+          "cnsa_age_sex_exact_match": true,
+          "cnsa_library_prefix_exact_match": true,
+          "cnsa_immune_cartridges_exact_match_geo": true,
+          "github_immune_cartridges_exact_match_geo": true,
+          "github_nonimmune_cartridges_exact_match_cnsa": true,
+          "cnsa_nonimmune_presence_exact_match_table_s4": true,
+          "table_s4_cd45pos_organ_set_matches_geo_meta": true,
+          "table_s4_cd45neg_organ_set_matches_geo_meta": true,
+          "code_zero_row_and_sampletag_conflicts": true
+        },
+        "has_pt_lm_immune_organs": true,
+        "has_four_tissue_immune_organs": true,
+        "eligible_pt_lm_pair": true,
+        "eligible_four_tissue_quartet": true,
+        "m6_disposition": "INCLUDE_PRIMARY_EXT_E1B_CONDITIONAL_ON_AUTHOR_ORGANS"
+      },
+      "s0813": {
+        "date_code": "s0813",
+        "classification": "TRACEABLE_UNIQUE",
+        "clinical_patient_id": "P0813",
+        "clinical_demographics": {
+          "age": 58,
+          "sex": "female",
+          "primary_site": "Right colon",
+          "neoadjuvant_regimen": "FOLFOXIRI",
+          "cycles": 5
+        },
+        "cnsa_sample_accession": "CNS0502040",
+        "sampling_date_yyyymmdd": "20190813",
+        "cnsa_age": 58,
+        "cnsa_sex": "female",
+        "cnsa_hospital": "The sixth affiliated hospital of Sun Yat-sen University",
+        "cnsa_tissue_summary": "colon+liver+PBMC",
+        "cnsa_library_patient_prefixes": [
+          "P0813"
+        ],
+        "cnsa_immune_cartridges": [
+          "s0813_3_4",
+          "s0813_5_7"
+        ],
+        "cnsa_nonimmune_cartridges": [
+          "s0813_1_2"
+        ],
+        "github_immune_cartridges": [
+          "s0813_3_4",
+          "s0813_5_7"
+        ],
+        "github_nonimmune_cartridges": [
+          "s0813_1_2"
+        ],
+        "cnsa_has_nonimmune_runs": true,
+        "geo_immune_total_cells": 27597,
+        "geo_immune_batches": [
+          "s0813_3_4",
+          "s0813_5_7"
+        ],
+        "geo_immune_organs": {
+          "CCL": 6317,
+          "CNL": 5248,
+          "LCL": 8540,
+          "LNL": 4423,
+          "PBL": 3069
+        },
+        "geo_non_immune_total_cells": 7132,
+        "geo_non_immune_organs": {
+          "CCT": 3091,
+          "LCT": 4041
+        },
+        "sampleinfo_csv_rows_reconciled": false,
+        "within_cartridge_sampletag_independently_verified": false,
+        "within_cartridge_organ_assignment_basis": "CONDITIONAL_ON_AUTHOR_DEPOSITED_GEO_META_ORGANS",
+        "verification_checks": {
+          "clinical_table_s2_s4_present": true,
+          "cnsa_age_sex_exact_match": true,
+          "cnsa_library_prefix_exact_match": true,
+          "cnsa_immune_cartridges_exact_match_geo": true,
+          "github_immune_cartridges_exact_match_geo": true,
+          "github_nonimmune_cartridges_exact_match_cnsa": true,
+          "cnsa_nonimmune_presence_exact_match_table_s4": true,
+          "table_s4_cd45pos_organ_set_matches_geo_meta": true,
+          "table_s4_cd45neg_organ_set_matches_geo_meta": true,
+          "code_zero_row_and_sampletag_conflicts": true
+        },
+        "has_pt_lm_immune_organs": true,
+        "has_four_tissue_immune_organs": true,
+        "eligible_pt_lm_pair": true,
+        "eligible_four_tissue_quartet": true,
+        "m6_disposition": "INCLUDE_PRIMARY_EXT_E1B_CONDITIONAL_ON_AUTHOR_ORGANS"
+      },
+      "s0816": {
+        "date_code": "s0816",
+        "classification": "UNTRACEABLE_CODE_ONLY",
+        "clinical_patient_id": null,
+        "clinical_demographics": null,
+        "cnsa_sample_accession": "CNS0502041",
+        "sampling_date_yyyymmdd": "20190816",
+        "cnsa_age": 47,
+        "cnsa_sex": "male",
+        "cnsa_hospital": "Guangzhou first people's hospital",
+        "cnsa_tissue_summary": "liver+PBMC",
+        "cnsa_library_patient_prefixes": [
+          "P0816"
+        ],
+        "cnsa_immune_cartridges": [
+          "s0816_2_4"
+        ],
+        "cnsa_nonimmune_cartridges": [
+          "s0816_1"
+        ],
+        "github_immune_cartridges": [
+          "s0816_2_4"
+        ],
+        "github_nonimmune_cartridges": [
+          "s0816_1"
+        ],
+        "cnsa_has_nonimmune_runs": true,
+        "geo_immune_total_cells": 8416,
+        "geo_immune_batches": [
+          "s0816_2_4"
+        ],
+        "geo_immune_organs": {
+          "LCL": 5334,
+          "LNL": 615,
+          "PBL": 2467
+        },
+        "geo_non_immune_total_cells": 0,
+        "geo_non_immune_organs": {},
+        "sampleinfo_csv_rows_reconciled": false,
+        "within_cartridge_sampletag_independently_verified": false,
+        "within_cartridge_organ_assignment_basis": "CONDITIONAL_ON_AUTHOR_DEPOSITED_GEO_META_ORGANS",
+        "verification_checks": {
+          "clinical_table_s2_s4_present": false,
+          "cnsa_distinct_individual_confirmed": true,
+          "cnsa_immune_cartridges_exact_match_geo": true,
+          "github_immune_cartridges_exact_match_geo": true,
+          "github_nonimmune_cartridges_exact_match_cnsa": true,
+          "absent_from_non_immune_meta": true
+        },
+        "has_pt_lm_immune_organs": false,
+        "has_four_tissue_immune_organs": false,
+        "eligible_pt_lm_pair": false,
+        "eligible_four_tissue_quartet": false,
+        "m6_disposition": "EXCLUDE_FROM_PRIMARY_CLINICAL_COHORT_UNREPORTED_NONCOLON_DONOR"
+      },
+      "s0920": {
+        "date_code": "s0920",
+        "classification": "TRACEABLE_UNIQUE",
+        "clinical_patient_id": "P0920",
+        "clinical_demographics": {
+          "age": 64,
+          "sex": "male",
+          "primary_site": "Left colon",
+          "neoadjuvant_regimen": "FOLFOX",
+          "cycles": 5
+        },
+        "cnsa_sample_accession": "CNS0502042",
+        "sampling_date_yyyymmdd": "20190920",
+        "cnsa_age": 64,
+        "cnsa_sex": "male",
+        "cnsa_hospital": "The sixth affiliated hospital of Sun Yat-sen University",
+        "cnsa_tissue_summary": "colon+liver+PBMC",
+        "cnsa_library_patient_prefixes": [
+          "P0920"
+        ],
+        "cnsa_immune_cartridges": [
+          "s0920_3_4",
+          "s0920_5_7"
+        ],
+        "cnsa_nonimmune_cartridges": [
+          "s0920_1_2"
+        ],
+        "github_immune_cartridges": [
+          "s0920_3_4",
+          "s0920_5_7"
+        ],
+        "github_nonimmune_cartridges": [
+          "s0920_1_2"
+        ],
+        "cnsa_has_nonimmune_runs": true,
+        "geo_immune_total_cells": 26229,
+        "geo_immune_batches": [
+          "s0920_3_4",
+          "s0920_5_7"
+        ],
+        "geo_immune_organs": {
+          "CCL": 5825,
+          "LCL": 8213,
+          "LNL": 6905,
+          "PBL": 5286
+        },
+        "geo_non_immune_total_cells": 18903,
+        "geo_non_immune_organs": {
+          "CCT": 8437,
+          "LCT": 10466
+        },
+        "sampleinfo_csv_rows_reconciled": false,
+        "within_cartridge_sampletag_independently_verified": false,
+        "within_cartridge_organ_assignment_basis": "CONDITIONAL_ON_AUTHOR_DEPOSITED_GEO_META_ORGANS",
+        "verification_checks": {
+          "clinical_table_s2_s4_present": true,
+          "cnsa_age_sex_exact_match": true,
+          "cnsa_library_prefix_exact_match": true,
+          "cnsa_immune_cartridges_exact_match_geo": true,
+          "github_immune_cartridges_exact_match_geo": true,
+          "github_nonimmune_cartridges_exact_match_cnsa": true,
+          "cnsa_nonimmune_presence_exact_match_table_s4": true,
+          "table_s4_cd45pos_organ_set_matches_geo_meta": true,
+          "table_s4_cd45neg_organ_set_matches_geo_meta": true,
+          "code_zero_row_and_sampletag_conflicts": true
+        },
+        "has_pt_lm_immune_organs": true,
+        "has_four_tissue_immune_organs": false,
+        "eligible_pt_lm_pair": true,
+        "eligible_four_tissue_quartet": false,
+        "m6_disposition": "INCLUDE_PRIMARY_EXT_E1B_CONDITIONAL_ON_AUTHOR_ORGANS"
+      },
+      "s1125": {
+        "date_code": "s1125",
+        "classification": "TRACEABLE_UNIQUE",
+        "clinical_patient_id": "P1125",
+        "clinical_demographics": {
+          "age": 41,
+          "sex": "female",
+          "primary_site": "Left colon",
+          "neoadjuvant_regimen": "FOLFOXIRI+Bevacizumab",
+          "cycles": 8
+        },
+        "cnsa_sample_accession": "CNS0502043",
+        "sampling_date_yyyymmdd": "20191125",
+        "cnsa_age": 41,
+        "cnsa_sex": "female",
+        "cnsa_hospital": "The sixth affiliated hospital of Sun Yat-sen University",
+        "cnsa_tissue_summary": "colon+liver",
+        "cnsa_library_patient_prefixes": [
+          "P1125"
+        ],
+        "cnsa_immune_cartridges": [
+          "s1125_1_2",
+          "s1125_3_4"
+        ],
+        "cnsa_nonimmune_cartridges": [],
+        "github_immune_cartridges": [
+          "s1125_1_2",
+          "s1125_3_4"
+        ],
+        "github_nonimmune_cartridges": [],
+        "cnsa_has_nonimmune_runs": false,
+        "geo_immune_total_cells": 35134,
+        "geo_immune_batches": [
+          "s1125_1_2",
+          "s1125_3_4"
+        ],
+        "geo_immune_organs": {
+          "CCL": 7545,
+          "CNL": 8172,
+          "LCL": 7295,
+          "LNL": 12122
+        },
+        "geo_non_immune_total_cells": 0,
+        "geo_non_immune_organs": {},
+        "sampleinfo_csv_rows_reconciled": false,
+        "within_cartridge_sampletag_independently_verified": false,
+        "within_cartridge_organ_assignment_basis": "CONDITIONAL_ON_AUTHOR_DEPOSITED_GEO_META_ORGANS",
+        "verification_checks": {
+          "clinical_table_s2_s4_present": true,
+          "cnsa_age_sex_exact_match": true,
+          "cnsa_library_prefix_exact_match": true,
+          "cnsa_immune_cartridges_exact_match_geo": true,
+          "github_immune_cartridges_exact_match_geo": true,
+          "github_nonimmune_cartridges_exact_match_cnsa": true,
+          "cnsa_nonimmune_presence_exact_match_table_s4": true,
+          "table_s4_cd45pos_organ_set_matches_geo_meta": true,
+          "table_s4_cd45neg_organ_set_matches_geo_meta": true,
+          "code_zero_row_and_sampletag_conflicts": true
+        },
+        "has_pt_lm_immune_organs": true,
+        "has_four_tissue_immune_organs": true,
+        "eligible_pt_lm_pair": true,
+        "eligible_four_tissue_quartet": true,
+        "m6_disposition": "INCLUDE_PRIMARY_EXT_E1B_CONDITIONAL_ON_AUTHOR_ORGANS"
+      },
+      "s1231": {
+        "date_code": "s1231",
+        "classification": "TRACEABLE_UNIQUE",
+        "clinical_patient_id": "P1231",
+        "clinical_demographics": {
+          "age": 58,
+          "sex": "male",
+          "primary_site": "Left colon",
+          "neoadjuvant_regimen": "FOLFOX",
+          "cycles": 3
+        },
+        "cnsa_sample_accession": "CNS0502044",
+        "sampling_date_yyyymmdd": "20191231",
+        "cnsa_age": 58,
+        "cnsa_sex": "male",
+        "cnsa_hospital": "The sixth affiliated hospital of Sun Yat-sen University",
+        "cnsa_tissue_summary": "colon+liver",
+        "cnsa_library_patient_prefixes": [
+          "P1231"
+        ],
+        "cnsa_immune_cartridges": [
+          "s1231_3_4",
+          "s1231_5_6"
+        ],
+        "cnsa_nonimmune_cartridges": [
+          "s1231_1_2"
+        ],
+        "github_immune_cartridges": [
+          "s1231_3_4",
+          "s1231_5_6"
+        ],
+        "github_nonimmune_cartridges": [
+          "s1231_1_2"
+        ],
+        "cnsa_has_nonimmune_runs": true,
+        "geo_immune_total_cells": 28869,
+        "geo_immune_batches": [
+          "s1231_3_4",
+          "s1231_5_6"
+        ],
+        "geo_immune_organs": {
+          "CCL": 6854,
+          "CNL": 6385,
+          "LCL": 8230,
+          "LNL": 7400
+        },
+        "geo_non_immune_total_cells": 10862,
+        "geo_non_immune_organs": {
+          "CCT": 2177,
+          "LCT": 8685
+        },
+        "sampleinfo_csv_rows_reconciled": false,
+        "within_cartridge_sampletag_independently_verified": false,
+        "within_cartridge_organ_assignment_basis": "CONDITIONAL_ON_AUTHOR_DEPOSITED_GEO_META_ORGANS",
+        "verification_checks": {
+          "clinical_table_s2_s4_present": true,
+          "cnsa_age_sex_exact_match": true,
+          "cnsa_library_prefix_exact_match": true,
+          "cnsa_immune_cartridges_exact_match_geo": true,
+          "github_immune_cartridges_exact_match_geo": true,
+          "github_nonimmune_cartridges_exact_match_cnsa": true,
+          "cnsa_nonimmune_presence_exact_match_table_s4": true,
+          "table_s4_cd45pos_organ_set_matches_geo_meta": true,
+          "table_s4_cd45neg_organ_set_matches_geo_meta": true,
+          "code_zero_row_and_sampletag_conflicts": true
+        },
+        "has_pt_lm_immune_organs": true,
+        "has_four_tissue_immune_organs": true,
+        "eligible_pt_lm_pair": true,
+        "eligible_four_tissue_quartet": true,
+        "m6_disposition": "INCLUDE_PRIMARY_EXT_E1B_CONDITIONAL_ON_AUTHOR_ORGANS"
+      }
+    },
+    "primary_evidence": {
+      "biostudies_s_epmc10275599": {
+        "info_is_public": true,
+        "files": [
+          {
+            "path": "sciadv.adf5464_sm.pdf",
+            "file_position": "1",
+            "Size": 9069863,
+            "file_type": "file",
+            "file_owner": "S-EPMC10275599",
+            "type": "file",
+            "isDirectory": "false",
+            "Name": "sciadv.adf5464_sm.pdf"
+          },
+          {
+            "path": "sciadv.adf5464_supplementary_code.zip",
+            "file_position": "2",
+            "Size": 42435,
+            "file_type": "file",
+            "file_owner": "S-EPMC10275599",
+            "type": "file",
+            "isDirectory": "false",
+            "Name": "sciadv.adf5464_supplementary_code.zip"
+          }
+        ],
+        "supplementary_code_zip_entry_count": 28,
+        "sampleinfo_csv_in_supplementary_code_zip": false,
+        "clinical_tables_s2_s4": {
+          "source_pdf_sha256": "1250d41b389407f38e24f3ef1be7528d1375c1f61419a84b1abaf16607b9fd58",
+          "source_pdf_bytes": 9069863,
+          "total_pdf_pages": 18,
+          "header_strip_bbox_pts": {
+            "x": 0,
+            "y": 0,
+            "W": 612,
+            "H": 85
+          },
+          "full_text_pages_extracted": [
+            13,
+            14,
+            15
+          ],
+          "non_clinical_body_text_extracted": false,
+          "pages_parsed": {
+            "table_s2_page": 13,
+            "table_s3_page": 14,
+            "table_s4_page": 15
+          },
+          "scrna_clinical_patient_count": 6,
+          "scrna_clinical_patients": {
+            "P0107": {
+              "patient_id": "P0107",
+              "age": 75,
+              "sex": "male",
+              "primary_site": "Left colon",
+              "table_s2_check_count": 5,
+              "neoadjuvant_regimen": "FOLFOX",
+              "cycles": 3,
+              "table_s4_fractions": {
+                "CN_CD45pos": true,
+                "CC_CD45pos": true,
+                "CC_CD45neg": true,
+                "LN_CD45pos": true,
+                "LM_CD45pos": true,
+                "LM_CD45neg": true,
+                "PB_CD45pos": true
+              },
+              "table_s4_cd45pos_organs": [
+                "CN",
+                "CC",
+                "LN",
+                "LM",
+                "PB"
+              ],
+              "table_s4_cd45neg_organs": [
+                "CC",
+                "LM"
+              ]
+            },
+            "P0115": {
+              "patient_id": "P0115",
+              "age": 80,
+              "sex": "male",
+              "primary_site": "Left colon",
+              "table_s2_check_count": 5,
+              "neoadjuvant_regimen": "FOLFOX",
+              "cycles": 4,
+              "table_s4_fractions": {
+                "CN_CD45pos": true,
+                "CC_CD45pos": true,
+                "CC_CD45neg": true,
+                "LN_CD45pos": true,
+                "LM_CD45pos": true,
+                "LM_CD45neg": true,
+                "PB_CD45pos": true
+              },
+              "table_s4_cd45pos_organs": [
+                "CN",
+                "CC",
+                "LN",
+                "LM",
+                "PB"
+              ],
+              "table_s4_cd45neg_organs": [
+                "CC",
+                "LM"
+              ]
+            },
+            "P0813": {
+              "patient_id": "P0813",
+              "age": 58,
+              "sex": "female",
+              "primary_site": "Right colon",
+              "table_s2_check_count": 5,
+              "neoadjuvant_regimen": "FOLFOXIRI",
+              "cycles": 5,
+              "table_s4_fractions": {
+                "CN_CD45pos": true,
+                "CC_CD45pos": true,
+                "CC_CD45neg": true,
+                "LN_CD45pos": true,
+                "LM_CD45pos": true,
+                "LM_CD45neg": true,
+                "PB_CD45pos": true
+              },
+              "table_s4_cd45pos_organs": [
+                "CN",
+                "CC",
+                "LN",
+                "LM",
+                "PB"
+              ],
+              "table_s4_cd45neg_organs": [
+                "CC",
+                "LM"
+              ]
+            },
+            "P0920": {
+              "patient_id": "P0920",
+              "age": 64,
+              "sex": "male",
+              "primary_site": "Left colon",
+              "table_s2_check_count": 4,
+              "neoadjuvant_regimen": "FOLFOX",
+              "cycles": 5,
+              "table_s4_fractions": {
+                "CN_CD45pos": false,
+                "CC_CD45pos": true,
+                "CC_CD45neg": true,
+                "LN_CD45pos": true,
+                "LM_CD45pos": true,
+                "LM_CD45neg": true,
+                "PB_CD45pos": true
+              },
+              "table_s4_cd45pos_organs": [
+                "CC",
+                "LN",
+                "LM",
+                "PB"
+              ],
+              "table_s4_cd45neg_organs": [
+                "CC",
+                "LM"
+              ]
+            },
+            "P1125": {
+              "patient_id": "P1125",
+              "age": 41,
+              "sex": "female",
+              "primary_site": "Left colon",
+              "table_s2_check_count": 4,
+              "neoadjuvant_regimen": "FOLFOXIRI+Bevacizumab",
+              "cycles": 8,
+              "table_s4_fractions": {
+                "CN_CD45pos": true,
+                "CC_CD45pos": true,
+                "CC_CD45neg": false,
+                "LN_CD45pos": true,
+                "LM_CD45pos": true,
+                "LM_CD45neg": false,
+                "PB_CD45pos": false
+              },
+              "table_s4_cd45pos_organs": [
+                "CN",
+                "CC",
+                "LN",
+                "LM"
+              ],
+              "table_s4_cd45neg_organs": []
+            },
+            "P1231": {
+              "patient_id": "P1231",
+              "age": 58,
+              "sex": "male",
+              "primary_site": "Left colon",
+              "table_s2_check_count": 4,
+              "neoadjuvant_regimen": "FOLFOX",
+              "cycles": 3,
+              "table_s4_fractions": {
+                "CN_CD45pos": true,
+                "CC_CD45pos": true,
+                "CC_CD45neg": true,
+                "LN_CD45pos": true,
+                "LM_CD45pos": true,
+                "LM_CD45neg": true,
+                "PB_CD45pos": false
+              },
+              "table_s4_cd45pos_organs": [
+                "CN",
+                "CC",
+                "LN",
+                "LM"
+              ],
+              "table_s4_cd45neg_organs": [
+                "CC",
+                "LM"
+              ]
+            }
+          },
+          "table_s4_total_cd45pos_samples": 27,
+          "table_s4_total_cd45neg_samples": 10,
+          "st_ffpe_unpaired_patients": {
+            "C1": {
+              "sample_id": "C1",
+              "age": 69,
+              "sex": "female",
+              "primary_site": "Left colon"
+            },
+            "C2": {
+              "sample_id": "C2",
+              "age": 73,
+              "sex": "male",
+              "primary_site": "Right colon"
+            },
+            "C3": {
+              "sample_id": "C3",
+              "age": 62,
+              "sex": "female",
+              "primary_site": "Right colon"
+            },
+            "C4": {
+              "sample_id": "C4",
+              "age": 53,
+              "sex": "male",
+              "primary_site": "Left colon"
+            },
+            "L1": {
+              "sample_id": "L1",
+              "age": 60,
+              "sex": "male",
+              "primary_site": "——"
+            },
+            "L2": {
+              "sample_id": "L2",
+              "age": 69,
+              "sex": "male",
+              "primary_site": "——"
+            }
+          }
+        }
+      },
+      "github_lianlab_crclm": {
+        "repo_url": "https://github.com/jalon9358/LianLab_CRCLM",
+        "default_branch": "main",
+        "pushed_at": "2023-10-10T03:17:54Z",
+        "total_files": 31,
+        "sampleinfo_csv_present_in_repo": false,
+        "sampleinfo_csv_hardcoded_reference": "L115: sampleinfo=read.csv(\"/Users/jalon/Desktop/analysis/wangfei_CRC_sc/sampleinfo.csv\")",
+        "raw_per_library_feature_files_in_repo": [],
+        "raw_per_library_feature_tables_in_repo": false,
+        "read_bd_expects_mols_per_cell_and_sample_tag_calls": true,
+        "immune_merge_cartridges_in_script": [
+          "s0920_3_4",
+          "s0920_5_7",
+          "s1125_3_4",
+          "s1125_1_2",
+          "s1231_3_4",
+          "s1231_5_6",
+          "s0107_3_4",
+          "s0107_5_7",
+          "s0115_3_4",
+          "s0115_5_7",
+          "s0813_3_4",
+          "s0813_5_7",
+          "s0816_2_4"
+        ],
+        "tumor_merge_cartridges_in_script": [
+          "s1231_1_2",
+          "s0920_1_2",
+          "s0813_1_2",
+          "s0115_1_2",
+          "s0107_1_2",
+          "s0816_1"
+        ],
+        "union_zero_padding_confirmed_in_script": true,
+        "union_zero_padding_line": "L79: gene_insert=setdiff(gene_union,rownames(immune_merge[[i]]))",
+        "post_merge_min_cells_line": "L108: immune_object=CreateSeuratObject(RNA_matrix,min.cells = 50)",
+        "post_merge_min_cells_filter": 50,
+        "myeloid_numeric_level_drop_line": "L58: myeloid.combined=subset(myeloid.combined,subset=patients_organ%in%levels(myeloid.combined$patients_organ)[-c(15,22,29)])",
+        "myeloid_alphabetical_factor_sort_line": "L61: levels = sort(names(table(myeloid.combined$patients_organ))))"
+      },
+      "cnsa_public_metadata": {
+        "cnp0002540": {
+          "doi": "10.26036/CNP0002540",
+          "access_control": "Controlled",
+          "release_date": "2022-07-27",
+          "data_size": "2.38 TB",
+          "download_gate_url": "http://db.cngb.org/data_access/",
+          "public_ftp_file_link": "",
+          "public_metadata_dir_url": "https://ftp.cngb.org/pub/CNSA/data7/public_info/CNP0002540",
+          "public_info_files": [
+            "metadata_CNP0002540_experiment.tsv",
+            "metadata_CNP0002540_sample_Human_sample.tsv",
+            "metadata_CNP0002540_singlecell.tsv"
+          ],
+          "public_raw_feature_files": [],
+          "sample_count": 7,
+          "experiment_count": 93,
+          "run_count": 93,
+          "singlecell_num": 1,
+          "singlecell_total_cells": 238365,
+          "singlecell_processed_files": [
+            {
+              "singlecell_accession": "CSE0000084",
+              "file_name": "non_immune_counts.txt",
+              "file_md5": "7E7EC1424862E6103CFD0AFF8033E992",
+              "genes_file_name": "",
+              "barcodes_file_name": ""
+            },
+            {
+              "singlecell_accession": "CSE0000084",
+              "file_name": "immune_counts.txt",
+              "file_md5": "B871E9309B4C753B403354032F18EE1D",
+              "genes_file_name": "",
+              "barcodes_file_name": ""
+            }
+          ],
+          "experiment_file_types": [
+            "fastq"
+          ],
+          "raw_per_library_feature_tables_public": false,
+          "sampleinfo_csv_present_in_public_info": false,
+          "donors_by_date_code": {
+            "s0813": {
+              "cnsa_sample_accession": "CNS0502040",
+              "sampling_date_yyyymmdd": "20190813",
+              "isolate": "s20190813",
+              "age": 58,
+              "sex": "female",
+              "biomaterial_provider": "The sixth affiliated hospital of Sun Yat-sen University",
+              "tissue_summary": "colon+liver+PBMC",
+              "experiment_runs": 20,
+              "library_patient_prefixes": [
+                "P0813"
+              ],
+              "immune_cartridges": [
+                "s0813_3_4",
+                "s0813_5_7"
+              ],
+              "nonimmune_cartridges": [
+                "s0813_1_2"
+              ],
+              "has_nonimmune_runs": true
+            },
+            "s0816": {
+              "cnsa_sample_accession": "CNS0502041",
+              "sampling_date_yyyymmdd": "20190816",
+              "isolate": "s20190816",
+              "age": 47,
+              "sex": "male",
+              "biomaterial_provider": "Guangzhou first people's hospital",
+              "tissue_summary": "liver+PBMC",
+              "experiment_runs": 11,
+              "library_patient_prefixes": [
+                "P0816"
+              ],
+              "immune_cartridges": [
+                "s0816_2_4"
+              ],
+              "nonimmune_cartridges": [
+                "s0816_1"
+              ],
+              "has_nonimmune_runs": true
+            },
+            "s0920": {
+              "cnsa_sample_accession": "CNS0502042",
+              "sampling_date_yyyymmdd": "20190920",
+              "isolate": "s20190920",
+              "age": 64,
+              "sex": "male",
+              "biomaterial_provider": "The sixth affiliated hospital of Sun Yat-sen University",
+              "tissue_summary": "colon+liver+PBMC",
+              "experiment_runs": 13,
+              "library_patient_prefixes": [
+                "P0920"
+              ],
+              "immune_cartridges": [
+                "s0920_3_4",
+                "s0920_5_7"
+              ],
+              "nonimmune_cartridges": [
+                "s0920_1_2"
+              ],
+              "has_nonimmune_runs": true
+            },
+            "s1125": {
+              "cnsa_sample_accession": "CNS0502043",
+              "sampling_date_yyyymmdd": "20191125",
+              "isolate": "s20191125",
+              "age": 41,
+              "sex": "female",
+              "biomaterial_provider": "The sixth affiliated hospital of Sun Yat-sen University",
+              "tissue_summary": "colon+liver",
+              "experiment_runs": 10,
+              "library_patient_prefixes": [
+                "P1125"
+              ],
+              "immune_cartridges": [
+                "s1125_1_2",
+                "s1125_3_4"
+              ],
+              "nonimmune_cartridges": [],
+              "has_nonimmune_runs": false
+            },
+            "s1231": {
+              "cnsa_sample_accession": "CNS0502044",
+              "sampling_date_yyyymmdd": "20191231",
+              "isolate": "s20191231",
+              "age": 58,
+              "sex": "male",
+              "biomaterial_provider": "The sixth affiliated hospital of Sun Yat-sen University",
+              "tissue_summary": "colon+liver",
+              "experiment_runs": 13,
+              "library_patient_prefixes": [
+                "P1231"
+              ],
+              "immune_cartridges": [
+                "s1231_3_4",
+                "s1231_5_6"
+              ],
+              "nonimmune_cartridges": [
+                "s1231_1_2"
+              ],
+              "has_nonimmune_runs": true
+            },
+            "s0107": {
+              "cnsa_sample_accession": "CNS0502045",
+              "sampling_date_yyyymmdd": "20200107",
+              "isolate": "s20200107",
+              "age": 75,
+              "sex": "male",
+              "biomaterial_provider": "The sixth affiliated hospital of Sun Yat-sen University",
+              "tissue_summary": "colon+liver+PBMC",
+              "experiment_runs": 14,
+              "library_patient_prefixes": [
+                "P0107"
+              ],
+              "immune_cartridges": [
+                "s0107_3_4",
+                "s0107_5_7"
+              ],
+              "nonimmune_cartridges": [
+                "s0107_1_2"
+              ],
+              "has_nonimmune_runs": true
+            },
+            "s0115": {
+              "cnsa_sample_accession": "CNS0502046",
+              "sampling_date_yyyymmdd": "20200115",
+              "isolate": "s20200115",
+              "age": 80,
+              "sex": "male",
+              "biomaterial_provider": "The sixth affiliated hospital of Sun Yat-sen University",
+              "tissue_summary": "colon+liver+PBMC",
+              "experiment_runs": 12,
+              "library_patient_prefixes": [
+                "P0115"
+              ],
+              "immune_cartridges": [
+                "s0115_3_4",
+                "s0115_5_7"
+              ],
+              "nonimmune_cartridges": [
+                "s0115_1_2"
+              ],
+              "has_nonimmune_runs": true
+            }
+          }
+        },
+        "cnp0003321": {
+          "doi": "10.26036/CNP0003321",
+          "access_control": "Controlled",
+          "data_size": "396.46 GB",
+          "sample_count": 10,
+          "run_count": 10,
+          "metadata_sample_rows": 12,
+          "public_metadata_dir_url": "https://ftp.cngb.org/pub/CNSA/data7/public_info/CNP0003321",
+          "notes": "Controlled-access FFPE spatial transcriptomics (independent Guangzhou First People's Hospital cohort; never merged into scRNA-seq)."
+        }
+      },
+      "geo_cell_metadata_audit": {
+        "GSM7058754_immune_meta": {
+          "compressed_bytes": 10089020,
+          "compressed_sha256": "836747bdf8fa3872b77a9ea56b9416fcf398473dc640c79ec2e84dcaa5489374",
+          "tsv_parsing_mode": "BINARY_TAB_SCAN_DECODE_IDENTITY_COLUMNS_ONLY",
+          "verified_header_columns": [
+            "",
+            "orig.ident",
+            "nCount_RNA",
+            "nFeature_RNA",
+            "nCount_antibody",
+            "nFeature_antibody",
+            "patients",
+            "sampletag",
+            "organs",
+            "percent.mt",
+            "percent.ribo",
+            "log10GenesPerUMI",
+            "batch",
+            "integrated_snn_res.0.5",
+            "seurat_clusters",
+            "samples",
+            "doublet.score",
+            "predicted.doublet",
+            "cluster",
+            "doublet",
+            "patients_organ"
+          ],
+          "identity_columns_read_only": [
+            "",
+            "batch",
+            "organs",
+            "orig.ident",
+            "patients",
+            "patients_organ",
+            "samples",
+            "sampletag"
+          ],
+          "assay_or_expression_columns_decoded": [],
+          "contains_gene_expression_columns": false,
+          "total_cells": 196473,
+          "row_level_inconsistencies": 0,
+          "unique_patient_codes": [
+            "s0107",
+            "s0115",
+            "s0813",
+            "s0816",
+            "s0920",
+            "s1125",
+            "s1231"
+          ],
+          "unique_batches": [
+            "s0107_3_4",
+            "s0107_5_7",
+            "s0115_3_4",
+            "s0115_5_7",
+            "s0813_3_4",
+            "s0813_5_7",
+            "s0816_2_4",
+            "s0920_3_4",
+            "s0920_5_7",
+            "s1125_1_2",
+            "s1125_3_4",
+            "s1231_3_4",
+            "s1231_5_6"
+          ],
+          "unique_patients_organ_sorted": [
+            "CCL_s0107",
+            "CCL_s0115",
+            "CCL_s0813",
+            "CCL_s0920",
+            "CCL_s1125",
+            "CCL_s1231",
+            "CNL_s0107",
+            "CNL_s0115",
+            "CNL_s0813",
+            "CNL_s1125",
+            "CNL_s1231",
+            "LCL_s0107",
+            "LCL_s0115",
+            "LCL_s0813",
+            "LCL_s0816",
+            "LCL_s0920",
+            "LCL_s1125",
+            "LCL_s1231",
+            "LNL_s0107",
+            "LNL_s0115",
+            "LNL_s0813",
+            "LNL_s0816",
+            "LNL_s0920",
+            "LNL_s1125",
+            "LNL_s1231",
+            "PBL_s0107",
+            "PBL_s0115",
+            "PBL_s0813",
+            "PBL_s0816",
+            "PBL_s0920"
+          ],
+          "unique_sampletags": 30,
+          "sampletag_mapping_conflicts": 0,
+          "batch_to_organs": {
+            "s0107_3_4": [
+              "CCL",
+              "LCL"
+            ],
+            "s0107_5_7": [
+              "CNL",
+              "LNL",
+              "PBL"
+            ],
+            "s0115_3_4": [
+              "CCL",
+              "LCL"
+            ],
+            "s0115_5_7": [
+              "CNL",
+              "LNL",
+              "PBL"
+            ],
+            "s0813_3_4": [
+              "CCL",
+              "LCL"
+            ],
+            "s0813_5_7": [
+              "CNL",
+              "LNL",
+              "PBL"
+            ],
+            "s0816_2_4": [
+              "LCL",
+              "LNL",
+              "PBL"
+            ],
+            "s0920_3_4": [
+              "CCL",
+              "LCL"
+            ],
+            "s0920_5_7": [
+              "LNL",
+              "PBL"
+            ],
+            "s1125_1_2": [
+              "CNL",
+              "LNL"
+            ],
+            "s1125_3_4": [
+              "CCL",
+              "LCL"
+            ],
+            "s1231_3_4": [
+              "CCL",
+              "LCL"
+            ],
+            "s1231_5_6": [
+              "CNL",
+              "LNL"
+            ]
+          },
+          "per_code": {
+            "s0107": {
+              "total_cells": 34980,
+              "batches": [
+                "s0107_3_4",
+                "s0107_5_7"
+              ],
+              "organs": {
+                "CCL": 6307,
+                "CNL": 6320,
+                "LCL": 7791,
+                "LNL": 7970,
+                "PBL": 6592
+              },
+              "row_inconsistencies": 0,
+              "sampletag_conflicts": 0
+            },
+            "s0115": {
+              "total_cells": 35248,
+              "batches": [
+                "s0115_3_4",
+                "s0115_5_7"
+              ],
+              "organs": {
+                "CCL": 7126,
+                "CNL": 4827,
+                "LCL": 10068,
+                "LNL": 5790,
+                "PBL": 7437
+              },
+              "row_inconsistencies": 0,
+              "sampletag_conflicts": 0
+            },
+            "s0813": {
+              "total_cells": 27597,
+              "batches": [
+                "s0813_3_4",
+                "s0813_5_7"
+              ],
+              "organs": {
+                "CCL": 6317,
+                "CNL": 5248,
+                "LCL": 8540,
+                "LNL": 4423,
+                "PBL": 3069
+              },
+              "row_inconsistencies": 0,
+              "sampletag_conflicts": 0
+            },
+            "s0816": {
+              "total_cells": 8416,
+              "batches": [
+                "s0816_2_4"
+              ],
+              "organs": {
+                "LCL": 5334,
+                "LNL": 615,
+                "PBL": 2467
+              },
+              "row_inconsistencies": 0,
+              "sampletag_conflicts": 0
+            },
+            "s0920": {
+              "total_cells": 26229,
+              "batches": [
+                "s0920_3_4",
+                "s0920_5_7"
+              ],
+              "organs": {
+                "CCL": 5825,
+                "LCL": 8213,
+                "LNL": 6905,
+                "PBL": 5286
+              },
+              "row_inconsistencies": 0,
+              "sampletag_conflicts": 0
+            },
+            "s1125": {
+              "total_cells": 35134,
+              "batches": [
+                "s1125_1_2",
+                "s1125_3_4"
+              ],
+              "organs": {
+                "CCL": 7545,
+                "CNL": 8172,
+                "LCL": 7295,
+                "LNL": 12122
+              },
+              "row_inconsistencies": 0,
+              "sampletag_conflicts": 0
+            },
+            "s1231": {
+              "total_cells": 28869,
+              "batches": [
+                "s1231_3_4",
+                "s1231_5_6"
+              ],
+              "organs": {
+                "CCL": 6854,
+                "CNL": 6385,
+                "LCL": 8230,
+                "LNL": 7400
+              },
+              "row_inconsistencies": 0,
+              "sampletag_conflicts": 0
+            }
+          }
+        },
+        "GSM7058754_sampletag_to_organ_map": {
+          "s0107_SampleTag08-3_4": {
+            "patient_code": "s0107",
+            "organ": "CCL",
+            "batch": "s0107_3_4"
+          },
+          "s0107_SampleTag08-5_7": {
+            "patient_code": "s0107",
+            "organ": "CNL",
+            "batch": "s0107_5_7"
+          },
+          "s0107_SampleTag11-3_4": {
+            "patient_code": "s0107",
+            "organ": "LCL",
+            "batch": "s0107_3_4"
+          },
+          "s0107_SampleTag11-5_7": {
+            "patient_code": "s0107",
+            "organ": "LNL",
+            "batch": "s0107_5_7"
+          },
+          "s0107_SampleTag12-5_7": {
+            "patient_code": "s0107",
+            "organ": "PBL",
+            "batch": "s0107_5_7"
+          },
+          "s0115_SampleTag01-5_7": {
+            "patient_code": "s0115",
+            "organ": "CNL",
+            "batch": "s0115_5_7"
+          },
+          "s0115_SampleTag02-5_7": {
+            "patient_code": "s0115",
+            "organ": "LNL",
+            "batch": "s0115_5_7"
+          },
+          "s0115_SampleTag03-3_4": {
+            "patient_code": "s0115",
+            "organ": "CCL",
+            "batch": "s0115_3_4"
+          },
+          "s0115_SampleTag03-5_7": {
+            "patient_code": "s0115",
+            "organ": "PBL",
+            "batch": "s0115_5_7"
+          },
+          "s0115_SampleTag04-3_4": {
+            "patient_code": "s0115",
+            "organ": "LCL",
+            "batch": "s0115_3_4"
+          },
+          "s0813_SampleTag09-5_7": {
+            "patient_code": "s0813",
+            "organ": "CNL",
+            "batch": "s0813_5_7"
+          },
+          "s0813_SampleTag10-5_7": {
+            "patient_code": "s0813",
+            "organ": "LNL",
+            "batch": "s0813_5_7"
+          },
+          "s0813_SampleTag11-3_4": {
+            "patient_code": "s0813",
+            "organ": "CCL",
+            "batch": "s0813_3_4"
+          },
+          "s0813_SampleTag11-5_7": {
+            "patient_code": "s0813",
+            "organ": "PBL",
+            "batch": "s0813_5_7"
+          },
+          "s0813_SampleTag12-3_4": {
+            "patient_code": "s0813",
+            "organ": "LCL",
+            "batch": "s0813_3_4"
+          },
+          "s0816_SampleTag01-2_4": {
+            "patient_code": "s0816",
+            "organ": "LCL",
+            "batch": "s0816_2_4"
+          },
+          "s0816_SampleTag02-2_4": {
+            "patient_code": "s0816",
+            "organ": "LNL",
+            "batch": "s0816_2_4"
+          },
+          "s0816_SampleTag03-2_4": {
+            "patient_code": "s0816",
+            "organ": "PBL",
+            "batch": "s0816_2_4"
+          },
+          "s0920_SampleTag06-3_4": {
+            "patient_code": "s0920",
+            "organ": "CCL",
+            "batch": "s0920_3_4"
+          },
+          "s0920_SampleTag08-3_4": {
+            "patient_code": "s0920",
+            "organ": "LCL",
+            "batch": "s0920_3_4"
+          },
+          "s0920_SampleTag09-5_7": {
+            "patient_code": "s0920",
+            "organ": "LNL",
+            "batch": "s0920_5_7"
+          },
+          "s0920_SampleTag10-5_7": {
+            "patient_code": "s0920",
+            "organ": "PBL",
+            "batch": "s0920_5_7"
+          },
+          "s1125_SampleTag01-1_2": {
+            "patient_code": "s1125",
+            "organ": "LNL",
+            "batch": "s1125_1_2"
+          },
+          "s1125_SampleTag02-1_2": {
+            "patient_code": "s1125",
+            "organ": "CNL",
+            "batch": "s1125_1_2"
+          },
+          "s1125_SampleTag05-3_4": {
+            "patient_code": "s1125",
+            "organ": "LCL",
+            "batch": "s1125_3_4"
+          },
+          "s1125_SampleTag06-3_4": {
+            "patient_code": "s1125",
+            "organ": "CCL",
+            "batch": "s1125_3_4"
+          },
+          "s1231_SampleTag09-3_4": {
+            "patient_code": "s1231",
+            "organ": "CCL",
+            "batch": "s1231_3_4"
+          },
+          "s1231_SampleTag09-5_6": {
+            "patient_code": "s1231",
+            "organ": "CNL",
+            "batch": "s1231_5_6"
+          },
+          "s1231_SampleTag10-3_4": {
+            "patient_code": "s1231",
+            "organ": "LCL",
+            "batch": "s1231_3_4"
+          },
+          "s1231_SampleTag10-5_6": {
+            "patient_code": "s1231",
+            "organ": "LNL",
+            "batch": "s1231_5_6"
+          }
+        },
+        "GSM7058755_non_immune_meta": {
+          "compressed_bytes": 1979260,
+          "compressed_sha256": "6dcce14bd40be3068019933539d04b362cec8d2dcabf8bdf14b62f485e2b6c98",
+          "tsv_parsing_mode": "BINARY_TAB_SCAN_DECODE_IDENTITY_COLUMNS_ONLY",
+          "verified_header_columns": [
+            "",
+            "orig.ident",
+            "nCount_RNA",
+            "nFeature_RNA",
+            "patients",
+            "sampletag",
+            "organs",
+            "percent.mt",
+            "percent.ribo",
+            "log10GenesPerUMI",
+            "integrated_snn_res.0.5",
+            "seurat_clusters",
+            "batch",
+            "doublet.score",
+            "predicted.doublet",
+            "doublet",
+            "cluster",
+            "integrated_snn_res.0.1",
+            "patients_organ"
+          ],
+          "identity_columns_read_only": [
+            "",
+            "batch",
+            "organs",
+            "orig.ident",
+            "patients",
+            "patients_organ",
+            "sampletag"
+          ],
+          "assay_or_expression_columns_decoded": [],
+          "contains_gene_expression_columns": false,
+          "total_cells": 41892,
+          "row_level_inconsistencies": 0,
+          "unique_patient_codes": [
+            "s0107",
+            "s0115",
+            "s0813",
+            "s0920",
+            "s1231"
+          ],
+          "unique_batches": [
+            "s0107",
+            "s0115",
+            "s0813",
+            "s0920",
+            "s1231"
+          ],
+          "unique_patients_organ_sorted": [
+            "CCT_s0107",
+            "CCT_s0115",
+            "CCT_s0813",
+            "CCT_s0920",
+            "CCT_s1231",
+            "LCT_s0107",
+            "LCT_s0115",
+            "LCT_s0813",
+            "LCT_s0920",
+            "LCT_s1231"
+          ],
+          "unique_sampletags": 10,
+          "sampletag_mapping_conflicts": 0,
+          "batch_to_organs": {
+            "s0107": [
+              "CCT",
+              "LCT"
+            ],
+            "s0115": [
+              "CCT",
+              "LCT"
+            ],
+            "s0813": [
+              "CCT",
+              "LCT"
+            ],
+            "s0920": [
+              "CCT",
+              "LCT"
+            ],
+            "s1231": [
+              "CCT",
+              "LCT"
+            ]
+          },
+          "per_code": {
+            "s0107": {
+              "total_cells": 2516,
+              "batches": [
+                "s0107"
+              ],
+              "organs": {
+                "CCT": 1604,
+                "LCT": 912
+              },
+              "row_inconsistencies": 0,
+              "sampletag_conflicts": 0
+            },
+            "s0115": {
+              "total_cells": 2479,
+              "batches": [
+                "s0115"
+              ],
+              "organs": {
+                "CCT": 147,
+                "LCT": 2332
+              },
+              "row_inconsistencies": 0,
+              "sampletag_conflicts": 0
+            },
+            "s0813": {
+              "total_cells": 7132,
+              "batches": [
+                "s0813"
+              ],
+              "organs": {
+                "CCT": 3091,
+                "LCT": 4041
+              },
+              "row_inconsistencies": 0,
+              "sampletag_conflicts": 0
+            },
+            "s0920": {
+              "total_cells": 18903,
+              "batches": [
+                "s0920"
+              ],
+              "organs": {
+                "CCT": 8437,
+                "LCT": 10466
+              },
+              "row_inconsistencies": 0,
+              "sampletag_conflicts": 0
+            },
+            "s1231": {
+              "total_cells": 10862,
+              "batches": [
+                "s1231"
+              ],
+              "organs": {
+                "CCT": 2177,
+                "LCT": 8685
+              },
+              "row_inconsistencies": 0,
+              "sampletag_conflicts": 0
+            }
+          }
+        },
+        "GSM7058755_sampletag_to_organ_map": {
+          "s0107_SampleTag05": {
+            "patient_code": "s0107",
+            "organ": "CCT",
+            "batch": "s0107"
+          },
+          "s0107_SampleTag12": {
+            "patient_code": "s0107",
+            "organ": "LCT",
+            "batch": "s0107"
+          },
+          "s0115_SampleTag01": {
+            "patient_code": "s0115",
+            "organ": "CCT",
+            "batch": "s0115"
+          },
+          "s0115_SampleTag02": {
+            "patient_code": "s0115",
+            "organ": "LCT",
+            "batch": "s0115"
+          },
+          "s0813_SampleTag09": {
+            "patient_code": "s0813",
+            "organ": "CCT",
+            "batch": "s0813"
+          },
+          "s0813_SampleTag10": {
+            "patient_code": "s0813",
+            "organ": "LCT",
+            "batch": "s0813"
+          },
+          "s0920_SampleTag04": {
+            "patient_code": "s0920",
+            "organ": "LCT",
+            "batch": "s0920"
+          },
+          "s0920_SampleTag05": {
+            "patient_code": "s0920",
+            "organ": "CCT",
+            "batch": "s0920"
+          },
+          "s1231_SampleTag05": {
+            "patient_code": "s1231",
+            "organ": "CCT",
+            "batch": "s1231"
+          },
+          "s1231_SampleTag06": {
+            "patient_code": "s1231",
+            "organ": "LCT",
+            "batch": "s1231"
+          }
+        }
+      }
+    }
+  },
+  "gse225857_raw_per_library_features": {
+    "raw_per_library_feature_tables_public": false,
+    "any_raw_per_library_feature_table_public": false,
+    "all_traceable_cartridges_have_raw_features": false,
+    "traceable_immune_cartridges_total": 12,
+    "traceable_immune_cartridges_with_raw_features": [],
+    "traceable_immune_cartridges_missing_raw_features": [
+      "s0107_3_4",
+      "s0107_5_7",
+      "s0115_3_4",
+      "s0115_5_7",
+      "s0813_3_4",
+      "s0813_5_7",
+      "s0920_3_4",
+      "s0920_5_7",
+      "s1125_1_2",
+      "s1125_3_4",
+      "s1231_3_4",
+      "s1231_5_6"
+    ],
+    "found_raw_feature_files_all_repos": [],
+    "author_union_zero_padding_merge_confirmed": true,
+    "post_merge_min_cells_filter": 50,
+    "checked_repositories": {
+      "GEO_GSE225857": {
+        "contains_raw_per_library_scrna_features": false,
+        "raw_feature_files_found": [],
+        "non_visium_files_checked": [
+          "GSM7058754_immune_counts.txt.gz",
+          "GSM7058754_immune_meta.txt.gz",
+          "GSM7058755_non_immune_counts.txt.gz",
+          "GSM7058755_non_immune_meta.txt.gz"
+        ],
+        "visium_unpaired_file_count": 54
+      },
+      "BioStudies_S-EPMC10275599": {
+        "contains_raw_per_library_scrna_features": false,
+        "raw_feature_files_found": [],
+        "files": [
+          "sciadv.adf5464_sm.pdf",
+          "sciadv.adf5464_supplementary_code.zip"
+        ]
+      },
+      "GitHub_jalon9358_LianLab_CRCLM": {
+        "contains_raw_per_library_scrna_features": false,
+        "raw_feature_files_found": [],
+        "immune_merge_cartridge_count": 13,
+        "tumor_merge_cartridge_count": 6,
+        "union_zero_padding_line": "L79: gene_insert=setdiff(gene_union,rownames(immune_merge[[i]]))",
+        "post_merge_min_cells_line": "L108: immune_object=CreateSeuratObject(RNA_matrix,min.cells = 50)",
+        "evidence": "data_import_and_filter.R merges 13 immune BD Rhapsody cartridges via gene_union + matrix(0) zero-padding and filters genes with CreateSeuratObject(RNA_matrix, min.cells = 50) prior to GEO export."
+      },
+      "CNSA_CNP0002540": {
+        "contains_raw_per_library_scrna_features": false,
+        "raw_feature_files_found": [],
+        "access_control": "Controlled",
+        "public_info_files": [
+          "metadata_CNP0002540_experiment.tsv",
+          "metadata_CNP0002540_sample_Human_sample.tsv",
+          "metadata_CNP0002540_singlecell.tsv"
+        ],
+        "raw_run_file_types": [
+          "fastq"
+        ],
+        "singlecell_processed_files": [
+          {
+            "singlecell_accession": "CSE0000084",
+            "file_name": "non_immune_counts.txt",
+            "file_md5": "7E7EC1424862E6103CFD0AFF8033E992",
+            "genes_file_name": "",
+            "barcodes_file_name": ""
+          },
+          {
+            "singlecell_accession": "CSE0000084",
+            "file_name": "immune_counts.txt",
+            "file_md5": "B871E9309B4C753B403354032F18EE1D",
+            "genes_file_name": "",
+            "barcodes_file_name": ""
+          }
+        ],
+        "evidence": "Access control=Controlled (2.38 TB raw paired-end FASTQ, DAC required); public_info/ lists 3 metadata TSV(s) and processed CSE0000084 lists post-merge immune_counts.txt & non_immune_counts.txt."
+      }
+    },
+    "mandatory_m6_masking_policy": "CONSERVATIVE_SINGLE_LIBRARY_UNKNOWN_ZERO_MASK_REQUIRED (m_g(b)=0 whenever library-level sum x_cg == 0; per CRLM V2.7 §1.1)"
+  },
+  "public_download_availability": {
+    "GSE315534": {
+      "accession": "GSE315534",
+      "role": "Ext-E1a",
+      "geo_status": "Public on Apr 02 2026",
+      "geo_last_update_date": "May 08 2026",
+      "pubmed_id": "42082451",
+      "pmcid": "PMC13139463",
+      "doi": "10.1038/s41392-026-02732-2",
+      "journal": "Signal transduction and targeted therapy",
+      "pub_year": "2026",
+      "public_download_available": true,
+      "download_urls": {
+        "geo_series_page": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE315534",
+        "raw_tar_https": "https://ftp.ncbi.nlm.nih.gov/geo/series/GSE315nnn/GSE315534/suppl/GSE315534_RAW.tar",
+        "raw_tar_ftp": "ftp://ftp.ncbi.nlm.nih.gov/geo/series/GSE315nnn/GSE315534/suppl/GSE315534_RAW.tar",
+        "filelist_txt": "https://ftp.ncbi.nlm.nih.gov/geo/series/GSE315nnn/GSE315534/suppl/filelist.txt"
+      },
+      "raw_tar_head": {
+        "url": "https://ftp.ncbi.nlm.nih.gov/geo/series/GSE315nnn/GSE315534/suppl/GSE315534_RAW.tar",
+        "final_url": "https://ftp.ncbi.nlm.nih.gov/geo/series/GSE315nnn/GSE315534/suppl/GSE315534_RAW.tar",
+        "method": "HEAD",
+        "redirect_chain": [],
+        "head_preserved_across_redirects": true,
+        "body_bytes_downloaded": 0,
+        "http_status": 200,
+        "content_length_bytes": 879063040,
+        "last_modified": "Fri, 03 Apr 2026 04:26:21 GMT",
+        "etag": null
+      },
+      "filelist_archive_bytes": 879063040,
+      "filelist_file_count": 45,
+      "per_library_raw_10x_features_available": true,
+      "gsm_count": 15,
+      "total_patients": 6,
+      "crlm_patients": [
+        "P1",
+        "P2",
+        "P3"
+      ],
+      "non_metastatic_crc_patients": [
+        "P4",
+        "P5",
+        "P6"
+      ],
+      "n_pair_max_pt_lm": 3,
+      "n_nl_libraries": 0,
+      "n_quartet_max": 0,
+      "min_one_sided_signflip_p_alone": 0.125,
+      "treatment_status_from_publication": "All 6 enrolled patients were treatment-naive without neoadjuvant chemoradiotherapy (PMC13139463 / DOI 10.1038/s41392-026-02732-2).",
+      "patients": {
+        "P1": {
+          "tissues": {
+            "NC": {
+              "gsm": "GSM9430352",
+              "library_name": "CRC_N1"
+            },
+            "PT": {
+              "gsm": "GSM9430353",
+              "library_name": "CRC_T1"
+            },
+            "LM": {
+              "gsm": "GSM9430354",
+              "library_name": "CRC_LM1"
+            }
+          },
+          "gsms": [
+            "GSM9430352",
+            "GSM9430353",
+            "GSM9430354"
+          ]
+        },
+        "P2": {
+          "tissues": {
+            "NC": {
+              "gsm": "GSM9430355",
+              "library_name": "CRC_N2"
+            },
+            "PT": {
+              "gsm": "GSM9430356",
+              "library_name": "CRC_T2"
+            },
+            "LM": {
+              "gsm": "GSM9430357",
+              "library_name": "CRC_LM2"
+            }
+          },
+          "gsms": [
+            "GSM9430355",
+            "GSM9430356",
+            "GSM9430357"
+          ]
+        },
+        "P3": {
+          "tissues": {
+            "NC": {
+              "gsm": "GSM9430358",
+              "library_name": "CRC_N3"
+            },
+            "PT": {
+              "gsm": "GSM9430359",
+              "library_name": "CRC_T3"
+            },
+            "LM": {
+              "gsm": "GSM9430360",
+              "library_name": "CRC_LM3"
+            }
+          },
+          "gsms": [
+            "GSM9430358",
+            "GSM9430359",
+            "GSM9430360"
+          ]
+        },
+        "P4": {
+          "tissues": {
+            "NC": {
+              "gsm": "GSM9430361",
+              "library_name": "CRC_N4"
+            },
+            "PT": {
+              "gsm": "GSM9430362",
+              "library_name": "CRC_T4"
+            }
+          },
+          "gsms": [
+            "GSM9430361",
+            "GSM9430362"
+          ]
+        },
+        "P5": {
+          "tissues": {
+            "NC": {
+              "gsm": "GSM9430363",
+              "library_name": "CRC_N5"
+            },
+            "PT": {
+              "gsm": "GSM9430364",
+              "library_name": "CRC_T5"
+            }
+          },
+          "gsms": [
+            "GSM9430363",
+            "GSM9430364"
+          ]
+        },
+        "P6": {
+          "tissues": {
+            "NC": {
+              "gsm": "GSM9430365",
+              "library_name": "CRC_N6"
+            },
+            "PT": {
+              "gsm": "GSM9430366",
+              "library_name": "CRC_T6"
+            }
+          },
+          "gsms": [
+            "GSM9430365",
+            "GSM9430366"
+          ]
+        }
+      }
+    },
+    "GSE225857": {
+      "accession": "GSE225857",
+      "role": "Ext-E1b",
+      "geo_status": "Public on Feb 22 2023",
+      "geo_last_update_date": "Feb 06 2026",
+      "pubmed_id": "37327339",
+      "doi": "10.1126/sciadv.adf5464",
+      "pmcid": "PMC10275599",
+      "public_download_available": true,
+      "download_urls": {
+        "geo_series_page": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE225857",
+        "raw_tar_https": "https://ftp.ncbi.nlm.nih.gov/geo/series/GSE225nnn/GSE225857/suppl/GSE225857_RAW.tar",
+        "raw_tar_ftp": "ftp://ftp.ncbi.nlm.nih.gov/geo/series/GSE225nnn/GSE225857/suppl/GSE225857_RAW.tar",
+        "filelist_txt": "https://ftp.ncbi.nlm.nih.gov/geo/series/GSE225nnn/GSE225857/suppl/filelist.txt",
+        "immune_counts_https": "https://ftp.ncbi.nlm.nih.gov/geo/samples/GSM7058nnn/GSM7058754/suppl/GSM7058754_immune_counts.txt.gz",
+        "immune_meta_https": "https://ftp.ncbi.nlm.nih.gov/geo/samples/GSM7058nnn/GSM7058754/suppl/GSM7058754_immune_meta.txt.gz",
+        "non_immune_counts_https": "https://ftp.ncbi.nlm.nih.gov/geo/samples/GSM7058nnn/GSM7058755/suppl/GSM7058755_non_immune_counts.txt.gz",
+        "non_immune_meta_https": "https://ftp.ncbi.nlm.nih.gov/geo/samples/GSM7058nnn/GSM7058755/suppl/GSM7058755_non_immune_meta.txt.gz"
+      },
+      "raw_tar_head": {
+        "url": "https://ftp.ncbi.nlm.nih.gov/geo/series/GSE225nnn/GSE225857/suppl/GSE225857_RAW.tar",
+        "final_url": "https://ftp.ncbi.nlm.nih.gov/geo/series/GSE225nnn/GSE225857/suppl/GSE225857_RAW.tar",
+        "method": "HEAD",
+        "redirect_chain": [],
+        "head_preserved_across_redirects": true,
+        "body_bytes_downloaded": 0,
+        "http_status": 200,
+        "content_length_bytes": 636508160,
+        "last_modified": "Fri, 22 Sep 2023 17:47:09 GMT",
+        "etag": null
+      },
+      "scrna_files_head": {
+        "immune_counts": {
+          "url": "https://ftp.ncbi.nlm.nih.gov/geo/samples/GSM7058nnn/GSM7058754/suppl/GSM7058754_immune_counts.txt.gz",
+          "final_url": "https://ftp.ncbi.nlm.nih.gov/geo/samples/GSM7058nnn/GSM7058754/suppl/GSM7058754_immune_counts.txt.gz",
+          "method": "HEAD",
+          "redirect_chain": [],
+          "head_preserved_across_redirects": true,
+          "body_bytes_downloaded": 0,
+          "http_status": 200,
+          "content_length_bytes": 224338701,
+          "last_modified": "Fri, 17 Feb 2023 03:01:10 GMT",
+          "etag": null
+        },
+        "immune_meta": {
+          "url": "https://ftp.ncbi.nlm.nih.gov/geo/samples/GSM7058nnn/GSM7058754/suppl/GSM7058754_immune_meta.txt.gz",
+          "final_url": "https://ftp.ncbi.nlm.nih.gov/geo/samples/GSM7058nnn/GSM7058754/suppl/GSM7058754_immune_meta.txt.gz",
+          "method": "HEAD",
+          "redirect_chain": [],
+          "head_preserved_across_redirects": true,
+          "body_bytes_downloaded": 0,
+          "http_status": 200,
+          "content_length_bytes": 10089020,
+          "last_modified": "Fri, 17 Feb 2023 02:56:19 GMT",
+          "etag": null
+        },
+        "non_immune_counts": {
+          "url": "https://ftp.ncbi.nlm.nih.gov/geo/samples/GSM7058nnn/GSM7058755/suppl/GSM7058755_non_immune_counts.txt.gz",
+          "final_url": "https://ftp.ncbi.nlm.nih.gov/geo/samples/GSM7058nnn/GSM7058755/suppl/GSM7058755_non_immune_counts.txt.gz",
+          "method": "HEAD",
+          "redirect_chain": [],
+          "head_preserved_across_redirects": true,
+          "body_bytes_downloaded": 0,
+          "http_status": 200,
+          "content_length_bytes": 90363024,
+          "last_modified": "Fri, 17 Feb 2023 02:57:45 GMT",
+          "etag": null
+        },
+        "non_immune_meta": {
+          "url": "https://ftp.ncbi.nlm.nih.gov/geo/samples/GSM7058nnn/GSM7058755/suppl/GSM7058755_non_immune_meta.txt.gz",
+          "final_url": "https://ftp.ncbi.nlm.nih.gov/geo/samples/GSM7058nnn/GSM7058755/suppl/GSM7058755_non_immune_meta.txt.gz",
+          "method": "HEAD",
+          "redirect_chain": [],
+          "head_preserved_across_redirects": true,
+          "body_bytes_downloaded": 0,
+          "http_status": 200,
+          "content_length_bytes": 1979260,
+          "last_modified": "Fri, 17 Feb 2023 02:57:45 GMT",
+          "etag": null
+        }
+      },
+      "scrna_total_bytes": 326770005,
+      "visium_unpaired_total_bytes": 309686272,
+      "gsm_count": 8,
+      "scrna_gsms": [
+        "GSM7058754",
+        "GSM7058755"
+      ],
+      "visium_unpaired_gsms": [
+        "GSM7058756",
+        "GSM7058757",
+        "GSM7058758",
+        "GSM7058759",
+        "GSM7058760",
+        "GSM7058761"
+      ]
+    },
+    "E-MTAB-11536": {
+      "accession": "E-MTAB-11536",
+      "role": "Ext-E1c",
+      "biostudies_is_public": true,
+      "biostudies_http_link": "https://ftp.ebi.ac.uk/biostudies/fire/E-MTAB-/536/E-MTAB-11536",
+      "biostudies_files": [
+        {
+          "path": "E-MTAB-11536.idf.txt",
+          "file_position": "1",
+          "Type": "IDF File",
+          "Format": "tab-delimited text",
+          "Description": "Investigation Design Format (IDF)",
+          "Size": 3745,
+          "file_type": "file",
+          "file_owner": "E-MTAB-11536",
+          "type": "file",
+          "Section": "mt-E-MTAB-11536",
+          "isDirectory": "false",
+          "Name": "E-MTAB-11536.idf.txt"
+        },
+        {
+          "path": "E-MTAB-11536.sdrf.txt",
+          "file_position": "2",
+          "Type": "SDRF File",
+          "Format": "tab-delimited text",
+          "Description": "Sample and Data Relationship Format (SDRF)",
+          "Size": 665243,
+          "file_type": "file",
+          "file_owner": "E-MTAB-11536",
+          "type": "file",
+          "Section": "mt-E-MTAB-11536",
+          "isDirectory": "false",
+          "Name": "E-MTAB-11536.sdrf.txt"
+        }
+      ],
+      "portal_url": "https://www.tissueimmunecellatlas.org/",
+      "portal_discovered_h5ad_urls": [
+        "https://cellgeni.cog.sanger.ac.uk/pan-immune/CountAdded_PIP_B_object_for_cellxgene.h5ad",
+        "https://cellgeni.cog.sanger.ac.uk/pan-immune/CountAdded_PIP_T_object_for_cellxgene.h5ad",
+        "https://cellgeni.cog.sanger.ac.uk/pan-immune/CountAdded_PIP_global_object_for_cellxgene.h5ad",
+        "https://cellgeni.cog.sanger.ac.uk/pan-immune/CountAdded_PIP_myeloid_object_for_cellxgene.h5ad",
+        "https://cellgeni.cog.sanger.ac.uk/pan-immune/TICA_B_BCR.h5ad",
+        "https://cellgeni.cog.sanger.ac.uk/pan-immune/adata_TILC_TCR_onlyseq.h5ad",
+        "https://cellgeni.cog.sanger.ac.uk/pan-immune/adata_TILC_TCRgd_onlyseq.h5ad",
+        "https://cellgeni.cog.sanger.ac.uk/pan-immune/b-cells.h5ad",
+        "https://cellgeni.cog.sanger.ac.uk/pan-immune/global.h5ad",
+        "https://cellgeni.cog.sanger.ac.uk/pan-immune/myeloid.h5ad",
+        "https://cellgeni.cog.sanger.ac.uk/pan-immune/t-cells.h5ad"
+      ],
+      "portal_only_receptor_h5ad_urls_not_probed": [
+        "https://cellgeni.cog.sanger.ac.uk/pan-immune/TICA_B_BCR.h5ad",
+        "https://cellgeni.cog.sanger.ac.uk/pan-immune/adata_TILC_TCR_onlyseq.h5ad",
+        "https://cellgeni.cog.sanger.ac.uk/pan-immune/adata_TILC_TCRgd_onlyseq.h5ad"
+      ],
+      "public_download_available": true,
+      "head_verified_files": {
+        "global_h5ad": {
+          "url": "https://cellgeni.cog.sanger.ac.uk/pan-immune/global.h5ad",
+          "final_url": "https://cellgeni.cog.sanger.ac.uk/pan-immune/global.h5ad",
+          "method": "HEAD",
+          "redirect_chain": [],
+          "head_preserved_across_redirects": true,
+          "body_bytes_downloaded": 0,
+          "http_status": 200,
+          "content_length_bytes": 5131003648,
+          "last_modified": "Tue, 15 Feb 2022 12:25:10 GMT",
+          "etag": "\"9b0ef9029cbaadbfa7708c8ffc10a650-327\""
+        },
+        "countadded_global_h5ad": {
+          "url": "https://cellgeni.cog.sanger.ac.uk/pan-immune/CountAdded_PIP_global_object_for_cellxgene.h5ad",
+          "final_url": "https://cellgeni.cog.sanger.ac.uk/pan-immune/CountAdded_PIP_global_object_for_cellxgene.h5ad",
+          "method": "HEAD",
+          "redirect_chain": [],
+          "head_preserved_across_redirects": true,
+          "body_bytes_downloaded": 0,
+          "http_status": 200,
+          "content_length_bytes": 10233316828,
+          "last_modified": "Wed, 27 Apr 2022 21:16:48 GMT",
+          "etag": "\"467393b2e3f960c2c00f28dc3600a78a-651\""
+        },
+        "myeloid_h5ad": {
+          "url": "https://cellgeni.cog.sanger.ac.uk/pan-immune/myeloid.h5ad",
+          "final_url": "https://cellgeni.cog.sanger.ac.uk/pan-immune/myeloid.h5ad",
+          "method": "HEAD",
+          "redirect_chain": [],
+          "head_preserved_across_redirects": true,
+          "body_bytes_downloaded": 0,
+          "http_status": 200,
+          "content_length_bytes": 1164697760,
+          "last_modified": "Tue, 15 Feb 2022 12:25:21 GMT",
+          "etag": "\"a8ff5e74ee60218d3699867b6cf10a38-75\""
+        },
+        "countadded_myeloid_h5ad": {
+          "url": "https://cellgeni.cog.sanger.ac.uk/pan-immune/CountAdded_PIP_myeloid_object_for_cellxgene.h5ad",
+          "final_url": "https://cellgeni.cog.sanger.ac.uk/pan-immune/CountAdded_PIP_myeloid_object_for_cellxgene.h5ad",
+          "method": "HEAD",
+          "redirect_chain": [],
+          "head_preserved_across_redirects": true,
+          "body_bytes_downloaded": 0,
+          "http_status": 200,
+          "content_length_bytes": 2323809816,
+          "last_modified": "Wed, 27 Apr 2022 21:17:54 GMT",
+          "etag": "\"4b1024942187a53f1ce24141a5b56cea-148\""
+        },
+        "t_cells_h5ad": {
+          "url": "https://cellgeni.cog.sanger.ac.uk/pan-immune/t-cells.h5ad",
+          "final_url": "https://cellgeni.cog.sanger.ac.uk/pan-immune/t-cells.h5ad",
+          "method": "HEAD",
+          "redirect_chain": [],
+          "head_preserved_across_redirects": true,
+          "body_bytes_downloaded": 0,
+          "http_status": 200,
+          "content_length_bytes": 3009830730,
+          "last_modified": "Tue, 15 Feb 2022 12:24:42 GMT",
+          "etag": "\"a26824d9f6d961a60e01ddfe3b88f4ec-192\""
+        },
+        "countadded_t_h5ad": {
+          "url": "https://cellgeni.cog.sanger.ac.uk/pan-immune/CountAdded_PIP_T_object_for_cellxgene.h5ad",
+          "final_url": "https://cellgeni.cog.sanger.ac.uk/pan-immune/CountAdded_PIP_T_object_for_cellxgene.h5ad",
+          "method": "HEAD",
+          "redirect_chain": [],
+          "head_preserved_across_redirects": true,
+          "body_bytes_downloaded": 0,
+          "http_status": 200,
+          "content_length_bytes": 6000594152,
+          "last_modified": "Wed, 27 Apr 2022 21:11:53 GMT",
+          "etag": "\"fedcc223922b14a447c7a6044b9ac59a-382\""
+        },
+        "b_cells_h5ad": {
+          "url": "https://cellgeni.cog.sanger.ac.uk/pan-immune/b-cells.h5ad",
+          "final_url": "https://cellgeni.cog.sanger.ac.uk/pan-immune/b-cells.h5ad",
+          "method": "HEAD",
+          "redirect_chain": [],
+          "head_preserved_across_redirects": true,
+          "body_bytes_downloaded": 0,
+          "http_status": 200,
+          "content_length_bytes": 834478468,
+          "last_modified": "Tue, 15 Feb 2022 12:24:24 GMT",
+          "etag": "\"a244ec66d56bc750cc1cc7ea9254ea0d-54\""
+        },
+        "countadded_b_h5ad": {
+          "url": "https://cellgeni.cog.sanger.ac.uk/pan-immune/CountAdded_PIP_B_object_for_cellxgene.h5ad",
+          "final_url": "https://cellgeni.cog.sanger.ac.uk/pan-immune/CountAdded_PIP_B_object_for_cellxgene.h5ad",
+          "method": "HEAD",
+          "redirect_chain": [],
+          "head_preserved_across_redirects": true,
+          "body_bytes_downloaded": 0,
+          "http_status": 200,
+          "content_length_bytes": 1662883368,
+          "last_modified": "Wed, 27 Apr 2022 21:08:59 GMT",
+          "etag": "\"88932efccaf7a1d5978627713094bb4d-106\""
+        },
+        "biostudies_idf": {
+          "url": "https://ftp.ebi.ac.uk/biostudies/fire/E-MTAB-/536/E-MTAB-11536/Files/E-MTAB-11536.idf.txt",
+          "final_url": "https://ftp.ebi.ac.uk/biostudies/fire/E-MTAB-/536/E-MTAB-11536/Files/E-MTAB-11536.idf.txt",
+          "method": "HEAD",
+          "redirect_chain": [],
+          "head_preserved_across_redirects": true,
+          "body_bytes_downloaded": 0,
+          "http_status": 200,
+          "content_length_bytes": 3745,
+          "last_modified": "Mon, 20 Nov 2023 11:12:59 GMT",
+          "etag": "\"ea1-60a93919204c0\""
+        },
+        "biostudies_sdrf": {
+          "url": "https://ftp.ebi.ac.uk/biostudies/fire/E-MTAB-/536/E-MTAB-11536/Files/E-MTAB-11536.sdrf.txt",
+          "final_url": "https://ftp.ebi.ac.uk/biostudies/fire/E-MTAB-/536/E-MTAB-11536/Files/E-MTAB-11536.sdrf.txt",
+          "method": "HEAD",
+          "redirect_chain": [],
+          "head_preserved_across_redirects": true,
+          "body_bytes_downloaded": 0,
+          "http_status": 200,
+          "content_length_bytes": 665243,
+          "last_modified": "Mon, 20 Nov 2023 11:12:59 GMT",
+          "etag": "\"a269b-60a93919204c0\""
+        }
+      },
+      "notes": "Zero expression bytes downloaded; HEAD-only verification confirms both global.h5ad (~5.13 GB) and CountAdded_PIP_global_object_for_cellxgene.h5ad (~10.23 GB, containing raw integer counts) are publicly downloadable. Three additional TCR/BCR receptor-only h5ad URLs appear in the portal inventory and are outside gene-expression scope."
+    }
+  },
+  "binomial_quartet_survival_table": [
+    {
+      "eta_per_tissue_attrition": 0.05,
+      "q_quartet_survival_prob": 0.81450625,
+      "p_nQ_ge_3": 0.95261638,
+      "p_nQ_ge_3_pct": 95.26,
+      "expected_surviving_quartets": 4.0725,
+      "quartet_count_pmf": {
+        "0": 0.00021961,
+        "1": 0.00482149,
+        "2": 0.04234252,
+        "3": 0.18592673,
+        "4": 0.40820373,
+        "5": 0.35848592
+      },
+      "p_pair_survival_prob": 0.9025,
+      "expected_surviving_pairs_gse225857": 5.415,
+      "expected_surviving_pairs_ext_e1_combined": 8.1225
+    },
+    {
+      "eta_per_tissue_attrition": 0.1,
+      "q_quartet_survival_prob": 0.6561,
+      "p_nQ_ge_3": 0.77422501,
+      "p_nQ_ge_3_pct": 77.42,
+      "expected_surviving_quartets": 3.2805,
+      "quartet_count_pmf": {
+        "0": 0.00481018,
+        "1": 0.04588479,
+        "2": 0.17508003,
+        "3": 0.33402153,
+        "4": 0.31862682,
+        "5": 0.12157665
+      },
+      "p_pair_survival_prob": 0.81,
+      "expected_surviving_pairs_gse225857": 4.86,
+      "expected_surviving_pairs_ext_e1_combined": 7.29
+    },
+    {
+      "eta_per_tissue_attrition": 0.15,
+      "q_quartet_survival_prob": 0.52200625,
+      "p_nQ_ge_3": 0.54120846,
+      "p_nQ_ge_3_pct": 54.12,
+      "expected_surviving_quartets": 2.61,
+      "quartet_count_pmf": {
+        "0": 0.02495233,
+        "1": 0.13624939,
+        "2": 0.29758981,
+        "3": 0.32499116,
+        "4": 0.17745778,
+        "5": 0.03875953
+      },
+      "p_pair_survival_prob": 0.7225,
+      "expected_surviving_pairs_gse225857": 4.335,
+      "expected_surviving_pairs_ext_e1_combined": 6.5025
+    },
+    {
+      "eta_per_tissue_attrition": 0.2,
+      "q_quartet_survival_prob": 0.4096,
+      "p_nQ_ge_3": 0.33415759,
+      "p_nQ_ge_3_pct": 33.42,
+      "expected_surviving_quartets": 2.048,
+      "quartet_count_pmf": {
+        "0": 0.07173511,
+        "1": 0.24883722,
+        "2": 0.34527008,
+        "3": 0.23953696,
+        "4": 0.08309141,
+        "5": 0.01152922
+      },
+      "p_pair_survival_prob": 0.64,
+      "expected_surviving_pairs_gse225857": 3.84,
+      "expected_surviving_pairs_ext_e1_combined": 5.76
+    },
+    {
+      "eta_per_tissue_attrition": 0.25,
+      "q_quartet_survival_prob": 0.31640625,
+      "p_nQ_ge_3": 0.18545186,
+      "p_nQ_ge_3_pct": 18.55,
+      "expected_surviving_quartets": 1.582,
+      "quartet_count_pmf": {
+        "0": 0.14927615,
+        "1": 0.34546765,
+        "2": 0.31980434,
+        "3": 0.14802372,
+        "4": 0.03425692,
+        "5": 0.00317121
+      },
+      "p_pair_survival_prob": 0.5625,
+      "expected_surviving_pairs_gse225857": 3.375,
+      "expected_surviving_pairs_ext_e1_combined": 5.0625
+    }
+  ],
+  "primary_source_urls_checked": {
+    "gse225857_series_soft": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE225857&targ=self&form=text&view=full",
+    "gse225857_gsm_soft": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE225857&targ=gsm&form=text&view=full",
+    "gse225857_filelist": "https://ftp.ncbi.nlm.nih.gov/geo/series/GSE225nnn/GSE225857/suppl/filelist.txt",
+    "gse225857_raw_tar": "https://ftp.ncbi.nlm.nih.gov/geo/series/GSE225nnn/GSE225857/suppl/GSE225857_RAW.tar",
+    "gse225857_immune_counts": "https://ftp.ncbi.nlm.nih.gov/geo/samples/GSM7058nnn/GSM7058754/suppl/GSM7058754_immune_counts.txt.gz",
+    "gse225857_immune_meta": "https://ftp.ncbi.nlm.nih.gov/geo/samples/GSM7058nnn/GSM7058754/suppl/GSM7058754_immune_meta.txt.gz",
+    "gse225857_non_immune_counts": "https://ftp.ncbi.nlm.nih.gov/geo/samples/GSM7058nnn/GSM7058755/suppl/GSM7058755_non_immune_counts.txt.gz",
+    "gse225857_non_immune_meta": "https://ftp.ncbi.nlm.nih.gov/geo/samples/GSM7058nnn/GSM7058755/suppl/GSM7058755_non_immune_meta.txt.gz",
+    "biostudies_epmc10275599_info": "https://www.ebi.ac.uk/biostudies/api/v1/studies/S-EPMC10275599/info",
+    "biostudies_epmc10275599_files": "https://www.ebi.ac.uk/biostudies/api/v1/studies/S-EPMC10275599/files?pageSize=50",
+    "biostudies_epmc10275599_sm_pdf": "https://ftp.ebi.ac.uk/pub/databases/biostudies/S-EPMC/599/S-EPMC10275599/Files/sciadv.adf5464_sm.pdf",
+    "biostudies_epmc10275599_code_zip": "https://ftp.ebi.ac.uk/pub/databases/biostudies/S-EPMC/599/S-EPMC10275599/Files/sciadv.adf5464_supplementary_code.zip",
+    "github_lianlab_repo": "https://api.github.com/repos/jalon9358/LianLab_CRCLM",
+    "github_lianlab_tree": "https://api.github.com/repos/jalon9358/LianLab_CRCLM/git/trees/main?recursive=1",
+    "github_lianlab_data_import": "https://raw.githubusercontent.com/jalon9358/LianLab_CRCLM/main/data_import_and_filter.R",
+    "github_lianlab_read_bd": "https://raw.githubusercontent.com/jalon9358/LianLab_CRCLM/main/functions/read_BDdata.R",
+    "github_lianlab_myeloid": "https://raw.githubusercontent.com/jalon9358/LianLab_CRCLM/main/myeloid_cells_analysis.R",
+    "cnsa_cnp0002540_project": "https://db.cngb.org/cnsa/ajax/project/public_view/?q=CNP0002540",
+    "cnsa_cnp0002540_singlecell_view": "https://db.cngb.org/cnsa/ajax/singlecell_tableview/?q=CNP0002540&draw=1&start=0&length=25",
+    "cnsa_cnp0002540_public_info_dir": "https://ftp.cngb.org/pub/CNSA/data7/public_info/CNP0002540/",
+    "cnsa_cnp0002540_sample_tsv": "https://ftp.cngb.org/pub/CNSA/data7/public_info/CNP0002540/metadata_CNP0002540_sample_Human_sample.tsv",
+    "cnsa_cnp0002540_experiment_tsv": "https://ftp.cngb.org/pub/CNSA/data7/public_info/CNP0002540/metadata_CNP0002540_experiment.tsv",
+    "cnsa_cnp0002540_singlecell_tsv": "https://ftp.cngb.org/pub/CNSA/data7/public_info/CNP0002540/metadata_CNP0002540_singlecell.tsv",
+    "cnsa_cnp0003321_project": "https://db.cngb.org/cnsa/ajax/project/public_view/?q=CNP0003321",
+    "cnsa_cnp0003321_sample_tsv": "https://ftp.cngb.org/pub/CNSA/data7/public_info/CNP0003321/metadata_CNP0003321_sample_Human_sample.tsv",
+    "gse315534_series_soft": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE315534&targ=self&form=text&view=full",
+    "gse315534_gsm_soft": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE315534&targ=gsm&form=text&view=full",
+    "gse315534_filelist": "https://ftp.ncbi.nlm.nih.gov/geo/series/GSE315nnn/GSE315534/suppl/filelist.txt",
+    "gse315534_raw_tar": "https://ftp.ncbi.nlm.nih.gov/geo/series/GSE315nnn/GSE315534/suppl/GSE315534_RAW.tar",
+    "gse315534_europepmc": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:42082451&resultType=core&format=json",
+    "emtab11536_biostudies_info": "https://www.ebi.ac.uk/biostudies/api/v1/studies/E-MTAB-11536/info",
+    "emtab11536_biostudies_files": "https://www.ebi.ac.uk/biostudies/api/v1/studies/E-MTAB-11536/files?pageSize=25",
+    "emtab11536_portal": "https://www.tissueimmunecellatlas.org/",
+    "emtab11536_global_h5ad": "https://cellgeni.cog.sanger.ac.uk/pan-immune/global.h5ad",
+    "emtab11536_countadded_global_h5ad": "https://cellgeni.cog.sanger.ac.uk/pan-immune/CountAdded_PIP_global_object_for_cellxgene.h5ad",
+    "emtab11536_myeloid_h5ad": "https://cellgeni.cog.sanger.ac.uk/pan-immune/myeloid.h5ad",
+    "emtab11536_countadded_myeloid_h5ad": "https://cellgeni.cog.sanger.ac.uk/pan-immune/CountAdded_PIP_myeloid_object_for_cellxgene.h5ad",
+    "emtab11536_t_h5ad": "https://cellgeni.cog.sanger.ac.uk/pan-immune/t-cells.h5ad",
+    "emtab11536_countadded_t_h5ad": "https://cellgeni.cog.sanger.ac.uk/pan-immune/CountAdded_PIP_T_object_for_cellxgene.h5ad",
+    "emtab11536_b_h5ad": "https://cellgeni.cog.sanger.ac.uk/pan-immune/b-cells.h5ad",
+    "emtab11536_countadded_b_h5ad": "https://cellgeni.cog.sanger.ac.uk/pan-immune/CountAdded_PIP_B_object_for_cellxgene.h5ad",
+    "emtab11536_idf": "https://ftp.ebi.ac.uk/biostudies/fire/E-MTAB-/536/E-MTAB-11536/Files/E-MTAB-11536.idf.txt",
+    "emtab11536_sdrf": "https://ftp.ebi.ac.uk/biostudies/fire/E-MTAB-/536/E-MTAB-11536/Files/E-MTAB-11536.sdrf.txt"
+  }
+}

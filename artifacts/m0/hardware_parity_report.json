@@ -1,0 +1,56 @@
+{
+  "cpu": {
+    "device": "cpu",
+    "eval_dropout_disabled_exact": true,
+    "mean_forward_ms": 0.6177,
+    "output_checksum_l2": 0.4432465732097626,
+    "repeat_max_abs_diff": 0.0
+  },
+  "host": {
+    "cpu_threads": 10,
+    "platform": "Linux-7.3.6-arch1-1-x86_64-with-glibc2.44",
+    "python_version": "3.12.13",
+    "torch_version": "2.15.0+xpu"
+  },
+  "inference_contract": {
+    "cross_backend_tolerance": 1e-05,
+    "dropout_in_probe_module": true,
+    "fp32_config": {
+      "allow_tf32": false,
+      "cuda_matmul_allow_tf32": false,
+      "cudnn_allow_tf32": false,
+      "dtype": "float32",
+      "float32_matmul_precision": "highest",
+      "mkldnn_allow_tf32": false
+    },
+    "global_torch_rng_isolated_via_fork_rng": true,
+    "model_eval": true,
+    "requires_grad_false": true,
+    "torch_inference_mode": true
+  },
+  "overall_pass": true,
+  "probe_shape": {
+    "batch_bags": 16,
+    "cells_per_bag": 256,
+    "in_dim": 128
+  },
+  "recommended_primary_backend": "xpu:0",
+  "schema_version": "2.7.0",
+  "timestamp_utc": "2026-11-29T15:03:34.948888+00:00",
+  "xpu": {
+    "available": true,
+    "cpu_vs_xpu_attn_max_abs_diff": 2.7939677238464355e-09,
+    "cpu_vs_xpu_logits_max_abs_diff": 9.685754776000977e-08,
+    "cpu_vs_xpu_max_abs_diff": 9.685754776000977e-08,
+    "device_count": 1,
+    "device_name": "Intel(R) Arc(TM) A750 Graphics",
+    "error": null,
+    "eval_dropout_disabled_exact": true,
+    "mean_forward_ms": 0.4614,
+    "parity_pass": true,
+    "repeat_max_abs_diff": 0.0,
+    "speedup_vs_cpu": 1.339,
+    "torch_has_xpu": true,
+    "total_memory_mib": 8128.0
+  }
+}

@@ -1,0 +1,83 @@
+"""M0 infrastructure, OS-level isolation, determinism, DAG stage verification, provenance, and hardware probing."""
+
+from crlm_v2.infra.determinism import (
+    MASTER_SEED,
+    SEED32_MAX,
+    SEED64_MAX,
+    configure_deterministic_fp32,
+    derive_seed32,
+    derive_seed64,
+    enforce_eval_inference_mode,
+    make_numpy_rng,
+    make_torch_rng,
+    scan_source_tree_for_determinism_violations,
+)
+from crlm_v2.infra.firewall import (
+    FirewallViolationError,
+    M0_METADATA_ALLOWED_COHORTS,
+    M5_REQUIRED_FROZEN_ARTIFACTS,
+    M5_REQUIRED_TEST_IDS,
+    guarded_open,
+    guarded_subprocess_run,
+    scan_codebase_for_leakage_violations,
+    validate_freeze_lock,
+    validate_path_access,
+)
+from crlm_v2.infra.provenance import (
+    IntegrityReport,
+    ProvenanceDAG,
+    sha256_file,
+    validate_m0_extaudit_artifacts,
+    verify_v2_integrity,
+)
+from crlm_v2.infra.sandbox_runner import (
+    SandboxIsolationError,
+    assert_stage_sandbox_active,
+    build_bwrap_command,
+    is_bwrap_functional,
+    run_sandboxed,
+    verify_vault_permission_fallback,
+)
+from crlm_v2.infra.stage_verifier import (
+    StageVerificationResult,
+    detect_placeholder_tests,
+    load_stage_dag,
+    verify_stage,
+)
+
+__all__ = [
+    "MASTER_SEED",
+    "SEED32_MAX",
+    "SEED64_MAX",
+    "configure_deterministic_fp32",
+    "derive_seed32",
+    "derive_seed64",
+    "enforce_eval_inference_mode",
+    "make_numpy_rng",
+    "make_torch_rng",
+    "scan_source_tree_for_determinism_violations",
+    "FirewallViolationError",
+    "M0_METADATA_ALLOWED_COHORTS",
+    "M5_REQUIRED_FROZEN_ARTIFACTS",
+    "M5_REQUIRED_TEST_IDS",
+    "guarded_open",
+    "guarded_subprocess_run",
+    "scan_codebase_for_leakage_violations",
+    "validate_freeze_lock",
+    "validate_path_access",
+    "IntegrityReport",
+    "ProvenanceDAG",
+    "sha256_file",
+    "validate_m0_extaudit_artifacts",
+    "verify_v2_integrity",
+    "SandboxIsolationError",
+    "assert_stage_sandbox_active",
+    "build_bwrap_command",
+    "is_bwrap_functional",
+    "run_sandboxed",
+    "verify_vault_permission_fallback",
+    "StageVerificationResult",
+    "detect_placeholder_tests",
+    "load_stage_dag",
+    "verify_stage",
+]

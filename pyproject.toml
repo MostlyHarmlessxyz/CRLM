@@ -1,0 +1,45 @@
+[build-system]
+requires = ["setuptools>=69.0", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "crlm-v2"
+version = "2.7.0"
+description = "CRLM V2.7 anti-leakage reproducible immune program discovery and paired organ-background MIL framework"
+readme = "docs/README.md"
+requires-python = ">=3.11,<3.13"
+dependencies = [
+    "numpy>=1.26,<3.0",
+    "scipy>=1.13",
+    "pandas>=2.2",
+    "scikit-learn>=1.5",
+    "h5py>=3.11",
+    "pyarrow>=16.0",
+    "anndata>=0.10",
+    "scanpy>=1.10",
+    "torch>=2.5",
+    "xgboost-cpu>=2.1",
+    "scrublet>=0.2.3",
+    "pyyaml>=6.0",
+    "matplotlib>=3.9",
+    "psutil>=6.0",
+    "pytest>=8.2",
+]
+
+[project.scripts]
+crlm-v2 = "crlm_v2.infra.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-ra"
+markers = [
+    "stage_m0: M0 infrastructure, isolation, determinism, and provenance tests",
+    "stage_m1_m2: M1-M2 library mask invariance and three-valued gate tests",
+    "stage_m4: M4 model holdout scope, eval mode, working point, and baseline tests",
+    "stage_m3: M3 program discovery, NMF unscaling, and reference denominator tests",
+    "stage_m5: M5 freeze, branched waterfall, evidence tree, and bootstrap tests",
+    "stage_m7: M7 spatial Xenium coordinate alignment and occupancy proxy tests",
+]

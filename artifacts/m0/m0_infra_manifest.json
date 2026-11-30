@@ -1,0 +1,42 @@
+{
+  "bwrap_detail": "/usr/bin/bwrap",
+  "bwrap_functional": true,
+  "config_sha256": {
+    "configs/allowed_ontologies.json": "6a0e38d3bae59e37fbebb410fd7999e25a7c73aa12fb262663589abca88fa694",
+    "configs/datasets_v2.yaml": "edd7c4cc0969345f8f0f9f71607af54eace972b03e9bfb70f9ca8c959798b95a",
+    "configs/frozen_lineage_gate.yaml": "6eb15d745c1eba47052c601a9e4706f75e2a3dffc27d679ec50c8452438b101c",
+    "configs/frozen_subpop_gates.yaml": "f061ee20e04b88595ebcdf56c769951ce9b3371a3a497ab438dcd6ec071e8e1e",
+    "configs/gate_axis_g_gate.txt": "0440dee3850e8cb44e6bab2ebae1a8f2035456d5ecd944d65260e1d6c25e9f0c",
+    "configs/hgnc_canonical_v2026.parquet": "dd1cc7c02507c73ffa3db4969e16f557ec528d25492d21f0473de9687cb2c2c6",
+    "configs/rng_adapters.yaml": "0ba0da04dbb279035f46f319ab02e4dbef8e19db4a8c04319a8e4f1f1189c74a",
+    "configs/stage_test_dag.yaml": "85b3d5bb34495f2bb8fa5580d9035ff4341f4db2822e55985f2bfecd6558bf92",
+    "configs/static_exposure_ledger.json": "d5256a8ac5d18e98e9b423437d34ce58f38ac688e275b18e072168ff87ae1ef2"
+  },
+  "determinism_ast_violations": 0,
+  "dev_cohorts_present": [
+    "GSE164522",
+    "GSE245552"
+  ],
+  "extaudit_artifacts_registered": [
+    "artifacts/m0/external_feasibility_gate.json",
+    "artifacts/m0/external_feasibility_report.md",
+    "artifacts/m0/pascient_availability.json"
+  ],
+  "extaudit_summary": {
+    "ext_e1_combined_n_pair_max": 9,
+    "ext_e1_combined_n_quartet_max": 5,
+    "level1_structurally_reachable": true,
+    "n_gse225857_codes_classified": 7,
+    "pascient_status": "UNAVAILABLE_AUTHOR_GATED",
+    "recommended_route": "DUAL_SOURCE_FEASIBLE"
+  },
+  "hardware_parity_report": "artifacts/m0/hardware_parity_report.json",
+  "leakage_ast_violations": 0,
+  "overall_parity_pass": true,
+  "recommended_primary_backend": "xpu:0",
+  "schema_version": "2.7.0",
+  "vault_external_exists": true,
+  "xpu_available": true,
+  "xpu_device_name": "Intel(R) Arc(TM) A750 Graphics",
+  "xpu_parity_pass": true
+}

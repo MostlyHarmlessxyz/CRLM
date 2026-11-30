@@ -1,0 +1,341 @@
+{
+  "gate_checks": {
+    "all_pca32_core3_evaluable": true,
+    "all_scgpt512_core3_evaluable": true,
+    "mil_train_min_200_steps": true,
+    "mmap_warm_cache_100pct_hit": true,
+    "peak_cpu_rss_under_16gib": true,
+    "real_cell_eval_perm_invariant": true,
+    "sandbox_active_bwrap_or_fallback": true,
+    "scgpt_mmap_cross_backend_parity_pass": true,
+    "scgpt_sample_min_2000_cells": true,
+    "scgpt_strict_load_and_parity_pass": true,
+    "stage_tests_1_to_9_and_16_passed": true
+  },
+  "mmap_cross_backend_parity_max_abs_diff": 2.682209014892578e-07,
+  "n_steps": 200,
+  "pca32_core3_models": {
+    "MeanPool-Linear": {
+      "fit_seconds": 16.5692,
+      "gamma_star": {
+        "lambda_excess": 0.0,
+        "lambda_hinge": 0.0,
+        "lambda_l2": 0.01,
+        "lambda_pair": 0.0,
+        "lambda_shift": 0.0
+      },
+      "n_grid_points": 2,
+      "oof_achieved_sens75": 0.775,
+      "outer_fold1_eval": {
+        "coverage_rate": 1.0,
+        "mean_inference_ms_per_bag": 111.4925,
+        "n_bags_predicted": 12,
+        "n_bags_total": 12,
+        "n_normal_bags": 4,
+        "n_tumor_bags": 8,
+        "normal_lesion_pos_rate_at_0": 0.0,
+        "normal_lesion_pos_rate_at_sens75": 0.0,
+        "weighted_ap": 0.885714,
+        "weighted_auroc": 0.84,
+        "weighted_sens_at_0": 0.6,
+        "weighted_spec_at_0": 1.0
+      },
+      "peak_cpu_rss_mib": 6951.12,
+      "platt": {
+        "a": 1.8879436682278012,
+        "c": 1.055285813264275,
+        "oof_score_sd": 3.6039035130179107,
+        "used_degenerate_sd_fallback": false,
+        "weighted_pos_rate": 0.5263157894736842
+      },
+      "sens50_feasibility_fallback": false,
+      "status": "OK",
+      "tau_raw_0": 0.0,
+      "tau_raw_sens75": 2.181887,
+      "trainable_params_per_member": 33
+    },
+    "Paired-ABMIL": {
+      "fit_seconds": 38.9438,
+      "gamma_star": {
+        "lambda_excess": 0.0,
+        "lambda_hinge": 0.0,
+        "lambda_l2": 0.01,
+        "lambda_pair": 0.5,
+        "lambda_shift": 0.0
+      },
+      "n_grid_points": 4,
+      "oof_achieved_sens75": 0.75,
+      "outer_fold1_eval": {
+        "coverage_rate": 1.0,
+        "mean_inference_ms_per_bag": 218.0454,
+        "n_bags_predicted": 12,
+        "n_bags_total": 12,
+        "n_normal_bags": 4,
+        "n_tumor_bags": 8,
+        "normal_lesion_pos_rate_at_0": 0.0,
+        "normal_lesion_pos_rate_at_sens75": 0.0,
+        "weighted_ap": 0.885714,
+        "weighted_auroc": 0.84,
+        "weighted_sens_at_0": 0.6,
+        "weighted_spec_at_0": 0.8
+      },
+      "peak_cpu_rss_mib": 6951.12,
+      "platt": {
+        "a": 0.7979400645573995,
+        "c": 0.0068185648304595016,
+        "oof_score_sd": 5.8805236241648995,
+        "used_degenerate_sd_fallback": false,
+        "weighted_pos_rate": 0.5263157894736842
+      },
+      "sens50_feasibility_fallback": false,
+      "status": "OK",
+      "tau_raw_0": 0.0,
+      "tau_raw_sens75": 3.147137,
+      "trainable_params_per_member": 3201
+    },
+    "PairedBgMIL": {
+      "fit_seconds": 232.3933,
+      "gamma_star": {
+        "lambda_excess": 0.0,
+        "lambda_hinge": 0.25,
+        "lambda_l2": 0.001,
+        "lambda_pair": 0.25,
+        "lambda_shift": 0.5
+      },
+      "n_grid_points": 32,
+      "oof_achieved_sens75": 0.775,
+      "outer_fold1_eval": {
+        "coverage_rate": 1.0,
+        "mean_inference_ms_per_bag": 207.6489,
+        "n_bags_predicted": 12,
+        "n_bags_total": 12,
+        "n_normal_bags": 4,
+        "n_tumor_bags": 8,
+        "normal_lesion_pos_rate_at_0": 0.0,
+        "normal_lesion_pos_rate_at_sens75": 0.0,
+        "weighted_ap": 0.885714,
+        "weighted_auroc": 0.84,
+        "weighted_sens_at_0": 0.6,
+        "weighted_spec_at_0": 0.8
+      },
+      "peak_cpu_rss_mib": 6951.12,
+      "platt": {
+        "a": 0.7865434909935564,
+        "c": 0.46575360800686055,
+        "oof_score_sd": 5.881749015270161,
+        "used_degenerate_sd_fallback": false,
+        "weighted_pos_rate": 0.5263157894736842
+      },
+      "sens50_feasibility_fallback": false,
+      "status": "OK",
+      "tau_raw_0": 0.0,
+      "tau_raw_sens75": 3.563912,
+      "trainable_params_per_member": 3201
+    }
+  },
+  "peak_cpu_rss_mib": 6951.12,
+  "peak_xpu_alloc_mib": null,
+  "resource_summary": {
+    "extrapolated_tier1_3axes_mmap_disk_mib": 1457.46,
+    "extrapolated_tier1_3axes_scgpt_encode_minutes": 19.93,
+    "extrapolated_tier1_mil_train_minutes": 323.37,
+    "peak_cpu_rss_mib": 6951.12,
+    "peak_xpu_alloc_mib": null,
+    "total_pilot_seconds": 635.89
+  },
+  "sandbox_info": {
+    "mode": "permission_fallback (bwrap binary not found on PATH)",
+    "repo_root": "/content/crlm_v2/m4_tier0_tier1",
+    "stage": "M4_TIER0_TIER1"
+  },
+  "scgpt512_core3_models": {
+    "MeanPool-Linear": {
+      "fit_seconds": 6.605,
+      "gamma_star": {
+        "lambda_excess": 0.0,
+        "lambda_hinge": 0.0,
+        "lambda_l2": 0.001,
+        "lambda_pair": 0.0,
+        "lambda_shift": 0.0
+      },
+      "n_grid_points": 2,
+      "oof_achieved_sens75": 0.775,
+      "outer_fold1_eval": {
+        "coverage_rate": 1.0,
+        "mean_inference_ms_per_bag": 27.802,
+        "n_bags_predicted": 12,
+        "n_bags_total": 12,
+        "n_normal_bags": 4,
+        "n_tumor_bags": 8,
+        "normal_lesion_pos_rate_at_0": 0.0,
+        "normal_lesion_pos_rate_at_sens75": 0.0,
+        "weighted_ap": 0.835714,
+        "weighted_auroc": 0.8,
+        "weighted_sens_at_0": 0.6,
+        "weighted_spec_at_0": 0.6
+      },
+      "peak_cpu_rss_mib": 6951.12,
+      "platt": {
+        "a": 5.065809297737896,
+        "c": -0.07342261303810602,
+        "oof_score_sd": 0.5062483242816888,
+        "used_degenerate_sd_fallback": false,
+        "weighted_pos_rate": 0.5263157894736842
+      },
+      "sens50_feasibility_fallback": false,
+      "status": "OK",
+      "tau_raw_0": 0.0,
+      "tau_raw_sens75": 0.193523,
+      "trainable_params_per_member": 513
+    },
+    "Paired-ABMIL": {
+      "fit_seconds": 26.184,
+      "gamma_star": {
+        "lambda_excess": 0.0,
+        "lambda_hinge": 0.0,
+        "lambda_l2": 0.01,
+        "lambda_pair": 0.25,
+        "lambda_shift": 0.0
+      },
+      "n_grid_points": 4,
+      "oof_achieved_sens75": 0.75,
+      "outer_fold1_eval": {
+        "coverage_rate": 1.0,
+        "mean_inference_ms_per_bag": 30.4158,
+        "n_bags_predicted": 12,
+        "n_bags_total": 12,
+        "n_normal_bags": 4,
+        "n_tumor_bags": 8,
+        "normal_lesion_pos_rate_at_0": 0.25,
+        "normal_lesion_pos_rate_at_sens75": 0.0,
+        "weighted_ap": 0.835714,
+        "weighted_auroc": 0.8,
+        "weighted_sens_at_0": 0.6,
+        "weighted_spec_at_0": 0.8
+      },
+      "peak_cpu_rss_mib": 6951.12,
+      "platt": {
+        "a": 3.60566473803806,
+        "c": 0.12885133374810864,
+        "oof_score_sd": 0.9403630750919322,
+        "used_degenerate_sd_fallback": false,
+        "weighted_pos_rate": 0.5263157894736842
+      },
+      "sens50_feasibility_fallback": false,
+      "status": "OK",
+      "tau_raw_0": 0.0,
+      "tau_raw_sens75": 0.30189,
+      "trainable_params_per_member": 18561
+    },
+    "PairedBgMIL": {
+      "fit_seconds": 218.2524,
+      "gamma_star": {
+        "lambda_excess": 0.0,
+        "lambda_hinge": 0.25,
+        "lambda_l2": 0.01,
+        "lambda_pair": 0.25,
+        "lambda_shift": 0.5
+      },
+      "n_grid_points": 32,
+      "oof_achieved_sens75": 0.775,
+      "outer_fold1_eval": {
+        "coverage_rate": 1.0,
+        "mean_inference_ms_per_bag": 31.4153,
+        "n_bags_predicted": 12,
+        "n_bags_total": 12,
+        "n_normal_bags": 4,
+        "n_tumor_bags": 8,
+        "normal_lesion_pos_rate_at_0": 0.0,
+        "normal_lesion_pos_rate_at_sens75": 0.0,
+        "weighted_ap": 0.805714,
+        "weighted_auroc": 0.76,
+        "weighted_sens_at_0": 0.4,
+        "weighted_spec_at_0": 0.8
+      },
+      "peak_cpu_rss_mib": 6951.12,
+      "platt": {
+        "a": 1.969781190341204,
+        "c": 0.7352478156957164,
+        "oof_score_sd": 1.4509910170899456,
+        "used_degenerate_sd_fallback": false,
+        "weighted_pos_rate": 0.5263157894736842
+      },
+      "sens50_feasibility_fallback": false,
+      "status": "OK",
+      "tau_raw_0": 0.0,
+      "tau_raw_sens75": 0.036411,
+      "trainable_params_per_member": 18561
+    }
+  },
+  "scgpt_2000_cell_benchmark": {
+    "batch_size": 32,
+    "cells_per_second": 624.03,
+    "device": "cuda:0",
+    "encode_seconds": 3.205,
+    "ms_per_cell": 1.6025,
+    "n_cells": 2000,
+    "output_shape": [
+      2000,
+      512
+    ],
+    "real_64cell_perm_max_abs_diff": 0.0,
+    "seq_len_max": 1200,
+    "seq_len_median": 1200.0,
+    "seq_len_min": 691,
+    "seq_len_p90": 1200.0,
+    "tokenize_seconds": 1.2711
+  },
+  "scgpt_fold1_mmap_cache": {
+    "all_bags_passed_vocab_gate": true,
+    "cold_hits": 0,
+    "cold_misses": 67,
+    "cold_seconds": 68.9833,
+    "n_bags": 67,
+    "n_cells": 35185,
+    "store_disk_mib": 68.745,
+    "warm_hit_rate": 1.0,
+    "warm_hits": 67,
+    "warm_seconds": 0.0079
+  },
+  "scgpt_weights_manifest_rel_path": "artifacts/m4/scgpt_weights_manifest.json",
+  "schema_version": "2.7.0",
+  "scope": {
+    "lineage": "Myeloid",
+    "n_fold1_myeloid_cells": 35185,
+    "n_test_bags": 12,
+    "n_test_donors": 6,
+    "n_train_bags": 55,
+    "n_train_donors": 20,
+    "outer_fold": 0,
+    "outer_fold_1based": 1,
+    "protocol": "JointDev_5Fold",
+    "train_axis_genes_count": 18489,
+    "train_axis_sha256": "d9aafba2d6a4aebddb290d5157c6937ac85340fea4eac9d49da42aafe43f530d"
+  },
+  "tier0_gate_passed": true,
+  "timestamp_utc": "2026-11-30T03:31:23.196766+00:00",
+  "total_pilot_seconds": 635.89,
+  "verified_stage_tests": {
+    "errors": 0,
+    "failures": 0,
+    "junit_rel_path": "artifacts/audit_logs/junit_stage_M4_TIER0_TIER1.xml",
+    "junit_sha256": "02dbe4c70b8ef7a41eb1f414d2d5d0c5e6e44040c99aeb33481db728c46c09f9",
+    "missing_canonical_tests": [],
+    "passed": true,
+    "reason": "ok",
+    "required_test_ids": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      16
+    ],
+    "skipped": 0,
+    "total_cases": 19
+  }
+}

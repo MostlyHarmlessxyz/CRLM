@@ -1,0 +1,106 @@
+schema_version: "2.7.0"
+gate_name: "M2_FROZEN_LINEAGE_GATE"
+logic_system: "kleene_three_valued"
+truth_values: ["TRUE", "FALSE", "UNKNOWN"]
+k_min_rule: "min(2, len(markers))"
+unmeasurable_score: "NaN"
+unknown_never_satisfies_lt: true
+
+normalization:
+  method: "log1p_cp10k_on_measured_gate_axis"
+  gate_axis_file: "configs/gate_axis_g_gate.txt"
+  scale_factor: 10000.0
+  min_gate_axis_coverage: 0.80
+  low_coverage_status: "ABSTAIN_GATE_AXIS_LOW_COV"
+
+canonical_lineage_map:
+  T_NK: "T_NK"
+  Mye: "Myeloid"
+  B: "B_Plasma"
+
+target_lineages: ["T_NK", "Mye", "B"]
+target_lineages_canonical: ["T_NK", "Myeloid", "B_Plasma"]
+all_seven_classes: ["T_NK", "Mye", "B", "Mast", "Neu", "Epi", "StrEndo"]
+exclusion_classes: ["Epi", "StrEndo", "Mast", "Neu"]
+tie_break_order: ["Epi", "StrEndo", "Mast", "Neu", "T_NK", "Mye", "B"]
+
+marker_sets:
+  T:
+    markers: ["CD3D", "CD3E", "CD3G", "TRAC", "CD2"]
+    k_min: 2
+  NK:
+    markers: ["KLRD1", "KLRF1", "NCAM1", "GNLY", "NKG7", "PRF1"]
+    k_min: 2
+  NK_veto:
+    markers: ["KLRD1", "KLRF1", "NCAM1", "GNLY"]
+    k_min: 2
+  Mye:
+    markers: ["LYZ", "CSF1R", "C1QA", "C1QB", "AIF1", "HLA-DRA", "CD68", "FCER1A"]
+    k_min: 2
+  B:
+    markers: ["CD79A", "MS4A1", "CD19", "MZB1", "JCHAIN", "TNFRSF17"]
+    k_min: 2
+  Mast:
+    markers: ["TPSAB1", "TPSB2", "CPA3", "MS4A2"]
+    k_min: 2
+  Neu:
+    markers: ["CSF3R", "FCGR3B", "CXCR2", "CMTM2"]
+    k_min: 2
+  Neu_hla_exclusion:
+    markers: ["HLA-DRA", "CD74"]
+    k_min: 2
+  Epi:
+    markers: ["EPCAM", "KRT8", "KRT18", "KRT19"]
+    k_min: 2
+  StrEndo:
+    markers: ["COL1A1", "COL1A2", "DCN", "PECAM1", "VWF", "CLDN5"]
+    k_min: 2
+
+composite_branches:
+  T_NK:
+    op: "nanmax"
+    inputs: ["T", "NK"]
+    note: "Independent NK entry branch; measurable iff at least one of T or NK is measurable (not NaN)."
+  TNK_veto:
+    op: "nanmax"
+    inputs: ["T", "NK_veto"]
+    note: "Used in Step 2 all-pair doublet veto (catches NK-B, NK-Mye, T-B, T-Mye, etc.)."
+
+steps:
+  unmeasurable_target_lineage:
+    condition: "isnan(S_lineage)"
+    status: "ABSTAIN_GATE_UNMEASURABLE"
+
+  step1_low_signal:
+    rule: "max_observed_C7_score < 0.50"
+    threshold: 0.50
+    fate_label: "low_signal_unassigned"
+
+  step2_doublet_veto:
+    compartments: ["TNK_veto", "Mye", "B", "Epi", "StrEndo"]
+    threshold: 1.00
+    min_compartments_geq_threshold: 2
+    ignore_nan_compartments: true
+    fate_label: "doublet_veto"
+
+  step3_exclusion_routing:
+    argmax_in_exclusion_classes: ["Epi", "StrEndo", "Mast", "Neu"]
+    tie_break_order: ["Epi", "StrEndo", "Mast", "Neu", "T_NK", "Mye", "B"]
+    additional_neu_rule:
+      logic: "kleene_and"
+      predicates:
+        - {op: "Geq", marker_set: "Neu", threshold: 1.00}
+        - {op: "Lt", marker_set: "Neu_hla_exclusion", threshold: 0.50}
+      trigger_only_when: "TRUE"
+      note: "If Neu_hla_exclusion ({HLA-DRA, CD74}) has <2 measured genes, Lt returns UNKNOWN and this extra rule does NOT fire; cell competes solely by argmax."
+    fate_label_prefix: "excluded_"
+
+  step4_purity_margin:
+    target_classes: ["T_NK", "Mye", "B"]
+    second_best_if_no_other_observed: 0.0
+    min_margin: 0.25
+    ambiguous_fate_template: "ambiguous_{lineage}"
+    pure_fate_template: "pure_{lineage}"
+    empty_candidate_pool_uncertainty: "NaN"
+    min_pure_bag_cells: 50
+    low_cell_count_status: "ABSTAIN_LOW_CELL_COUNT"

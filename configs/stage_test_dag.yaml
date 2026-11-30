@@ -1,0 +1,149 @@
+schema_version: "2.7.0"
+policy:
+  explicit_dependency_set_only: true
+  prohibit_numeric_stage_comparison: true
+  fail_on_skipped_in_target_set: true
+  fail_on_zero_collected_in_target_set: true
+  prohibit_placeholder_assert_true_tests: true
+
+execution_order:
+  - "M0"
+  - "M1_M2"
+  - "M4_TIER0_TIER1"
+  - "M4_TIER2"
+  - "M3"
+  - "M5_FREEZE"
+  - "M6"
+  - "M7_M8"
+
+tests:
+  1:
+    id: 1
+    canonical_name: "test_os_mount_isolation_and_static_ledger"
+    path: "tests/test_01_os_isolation_and_ledger.py"
+    owner_stage: "M0"
+    description: "OS mount/permission isolation of vault_external, zero ~/.cache/crlm* and git access, static exposure ledger, seed32/64 AST guard"
+  2:
+    id: 2
+    canonical_name: "test_outer_and_inner_holdout_exact_dependency_scope"
+    path: "tests/test_02_holdout_dependency_scope.py"
+    owner_stage: "M4_TIER0_TIER1"
+    description: "2A outer D_f perturbation invariance and 2B inner V_k fixed-(k,gamma) exact member invariance"
+  3:
+    id: 3
+    canonical_name: "test_loco_cold_cache_without_target_files"
+    path: "tests/test_03_loco_cold_cache.py"
+    owner_stage: "M4_TIER0_TIER1"
+    description: "LOCO fit(T) completes cleanly with cold cache and unreadable target cohort"
+  4:
+    id: 4
+    canonical_name: "test_bd_unknown_zero_masked_and_single_library_invariance"
+    path: "tests/test_04_library_mask_invariance.py"
+    owner_stage: "M1_M2"
+    description: "Merged union zero-padded all-zero genes masked m_g=0; single-library bitwise invariance to batching"
+  5:
+    id: 5
+    canonical_name: "test_m2_and_subpop_three_valued_gate_logic"
+    path: "tests/test_05_three_valued_gates.py"
+    owner_stage: "M1_M2"
+    description: "Pure NK entry, NK-B doublet veto, negative-marker missingness (CD3 for NK_CD3neg, FOXP3/IL2RA for CD4_Conv) -> UNKNOWN/SUBPOP_UNMEASURABLE, empty pool u=NaN"
+  6:
+    id: 6
+    canonical_name: "test_fit_T_seed32_64_model_eval_and_dual_class_guard"
+    path: "tests/test_06_fit_T_eval_and_digitize.py"
+    owner_stage: "M4_TIER0_TIER1"
+    description: "derive_seed32 <= 2^32-1 sklearn NMF compatibility, model.eval() disables Dropout, M4/M5 share fit(T), single-class inner fold guard, deterministic _digitize()"
+  7:
+    id: 7
+    canonical_name: "test_pt18_holdout_zero_safe_and_cohort_term_active"
+    path: "tests/test_07_pt18_zero_safe_losses.py"
+    owner_stage: "M4_TIER0_TIER1"
+    description: "Dev245_5Fold all 25 inner folds zero NaN; unpaired cohort shift term activates when Pt18 held out"
+  8:
+    id: 8
+    canonical_name: "test_hard_sens50_feasibility_lesion_hinge_and_matched_sens_threshold"
+    path: "tests/test_08_sens50_and_working_points.py"
+    owner_stage: "M4_TIER0_TIER1"
+    description: "Hard sens>=0.50 feasibility filter rejects all-negative models; normal lesion hinge >= 0.9741; OOF 75%-sensitivity threshold export"
+  9:
+    id: 9
+    canonical_name: "test_cpca_exact_full_and_scgpt_vocab_gate"
+    path: "tests/test_09_cpca_and_scgpt_gates.py"
+    owner_stage: "M4_TIER0_TIER1"
+    description: "Exact full-gene PCA parity, sigma_min<0.50 abstention, exact missing-gene attribution sum s_b-beta_0, scGPT <8000 vocab gate"
+  10:
+    id: 10
+    canonical_name: "test_frozen_m5_denom_eliminates_cross_source_1000_vs_1500_reversal"
+    path: "tests/test_10_frozen_conf_denom.py"
+    owner_stage: "M3"
+    description: "Frozen G_conf_denom eliminates cross-source denominator reversal and detects -0.18034 -> Level-4f"
+  11:
+    id: 11
+    canonical_name: "test_mixmil_pos_var_exact_parity_and_zero_var_fallback"
+    path: "tests/test_11_mixmil_and_common_lesions.py"
+    owner_stage: "M4_TIER2"
+    description: "MixMIL positive-variance parity <1e-12 vs upstream predict(), zero-variance safe 0.0 fallback, multi-lesion Task B common-lesion intersection"
+  12:
+    id: 12
+    canonical_name: "test_nmf_expr_unscaling_subpop_disjoint_and_lr_denom"
+    path: "tests/test_12_nmf_unscale_and_subpop.py"
+    owner_stage: "M3"
+    description: "NMF sigma_f unscaling recovers cosine 1.0 on sigma_1=(1,10)/sigma_2=(10,1), P_p excludes gate genes, <5 cap fallback, L-R missing ref gene -> NE"
+  13:
+    id: 13
+    canonical_name: "test_branched_f2_waterfall_and_unique_single_hit_evidence_tree"
+    path: "tests/test_13_branched_f2_and_tree.py"
+    owner_stage: "M5_FREEZE"
+    description: "Ties retained in F2, (1/32,1,1) placeholder Holm, neutral labels DUAL_POSITIVE_NOT_SIGNIFICANT / F2_BG_CRITERION_NOT_MET, unique single-hit evidence tree"
+  14:
+    id: 14
+    canonical_name: "test_weighted_cluster_boot_c1_exchangeability_meta_and_c2_routing"
+    path: "tests/test_14_boot_c1_meta_c2_route.py"
+    owner_stage: "M5_FREEZE"
+    description: "Weighted donor cluster bootstrap, exact Clopper-Pearson integer intervals, C1/C3 exchangeability metadata, C2 normal donor routing, Z_Q(0,0)=0.0"
+  15:
+    id: 15
+    canonical_name: "test_xenium_coords_self_exclusion_and_occupancy_proxy"
+    path: "tests/test_15_xenium_coords_and_proxy_mask.py"
+    owner_stage: "M7_M8"
+    description: "Xenium cells.parquet.gz alignment, r!=s self exclusion, disjoint subpops, 60um-in-120um occupancy proxy mask containment, M131N EPCAM+ naming"
+  16:
+    id: 16
+    canonical_name: "test_provenance_detects_tampering_and_orphan_csv"
+    path: "tests/test_16_provenance_integrity.py"
+    owner_stage: "M0"
+    description: "verify_v2_integrity detects 1-byte artifact tampering and orphan CSV files"
+
+stages:
+  M0:
+    depends_on: []
+    required_tests: [1, 16]
+    description: "M0 infrastructure, OS isolation, seed32/64, static configs, external identity feasibility, provenance engine"
+  M1_M2:
+    depends_on: ["M0"]
+    required_tests: [1, 4, 5, 16]
+    description: "M1-M2 clinical splits, single-library mask, symmetric QC, three-valued M2 lineage gate and attrition ledger"
+  M4_TIER0_TIER1:
+    depends_on: ["M1_M2"]
+    required_tests: [1, 2, 3, 4, 5, 6, 7, 8, 9, 16]
+    description: "M4 Tier-0 pilot and Tier-1 core 3 models (runs before M3; does NOT require M3 tests 10, 12)"
+  M4_TIER2:
+    depends_on: ["M4_TIER0_TIER1"]
+    required_tests: [1, 2, 3, 4, 5, 6, 7, 8, 9, 11, 16]
+    description: "M4 Tier-2 full baselines and unified predict CLI"
+  M3:
+    depends_on: ["M1_M2", "M4_TIER2"]
+    required_tests: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 16]
+    description: "M3 three-valued subpop spec, sigma-unscaled consensus NMF, hk200 panel, and Dev 5-level rehearsal"
+  M5_FREEZE:
+    depends_on: ["M3", "M4_TIER2"]
+    required_tests: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 16]
+    description: "M5 candidate & L-R family freeze, full Dev fit(D_all), and FREEZE_LOCK.json issuance (15 green tests required)"
+  M6:
+    depends_on: ["M5_FREEZE"]
+    required_tests: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 16]
+    description: "M6 conditional external unsealing, dual-branch waterfall, and neutral evidence tree"
+  M7_M8:
+    depends_on: ["M6"]
+    required_tests: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16]
+    description: "M7-M8 pathway enrichment, strict-denom L-R, Xenium occupancy proxy spatial test, and full 16-test integrity closure"

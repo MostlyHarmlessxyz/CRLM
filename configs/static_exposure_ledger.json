@@ -1,0 +1,146 @@
+{
+  "schema_version": "2.7.0",
+  "ledger_type": "STATIC_FROZEN_EXPOSURE_LEDGER",
+  "created_stage": "M0",
+  "policy": {
+    "git_main_runtime_access_prohibited": true,
+    "legacy_cache_paths_prohibited": [
+      "~/.cache/crlm",
+      "~/.cache/crlm*"
+    ],
+    "vault_external_unmounted_during_m1_to_m5": true,
+    "external_expression_unread_during_m0": true,
+    "note": "Written once statically in M0 per Master Specification §0.3. Production code MUST NOT execute git show main:... or inspect legacy V1 caches."
+  },
+  "v1_postmortem_informed_design_choices": [
+    {
+      "id": "V1_PM_01",
+      "name": "vdj_variable_gene_masking",
+      "category": "V1-Postmortem-Informed Design Choice",
+      "details": "Exclude V(D)J variable receptor segments (IGHV/IGKV/IGLV/TRAV/TRBV/TRDV/TRGV) from model HVG/PCA training axes and NMF program discovery."
+    },
+    {
+      "id": "V1_PM_02",
+      "name": "hsp_dissociation_stress_audit",
+      "category": "V1-Postmortem-Informed Design Choice",
+      "details": "Apply extreme dissociation/heat-shock stress filtering in symmetric QC and enforce |rho| < 0.50 confounder guard on depth/ribosomal/HSP diffs during candidate nomination."
+    },
+    {
+      "id": "V1_PM_03",
+      "name": "symmetric_organ_background_loss",
+      "category": "V1-Postmortem-Informed Design Choice",
+      "details": "Include paired organ-background shift, lesion-level normal hinge, and quartet background excess terms in PairedBgMIL, evaluated at both raw-zero and OOF 75%-sensitivity working points."
+    },
+    {
+      "id": "V1_PM_04",
+      "name": "symmetric_mt_free_qc_gse245552",
+      "category": "V1-Postmortem-Informed Design Choice",
+      "details": "Subset all 39 GSE245552 libraries (PT, LM, NC, NL) to the shared 29,569 nuclear genes before CP10k and omit MT% filtering on normal libraries in Dev to eliminate tumor-vs-normal QC asymmetry."
+    },
+    {
+      "id": "V1_PM_05",
+      "name": "kleene_three_valued_gate_logic",
+      "category": "V1-Postmortem-Informed Design Choice",
+      "details": "Enforce TRUE/FALSE/UNKNOWN 3-valued logic across M2 lineage and M3 subpopulation gates so unmeasured negative markers never evaluate '< threshold' as TRUE."
+    },
+    {
+      "id": "V1_PM_06",
+      "name": "nmf_sigma_unscaling_before_cross_fold_alignment",
+      "category": "V1-Postmortem-Informed Design Choice",
+      "details": "Multiply fold-level scaled NMF loadings back by fold standard deviation sigma_f before L1 normalization and Hungarian matching across folds."
+    }
+  ],
+  "known_literature_directions": [
+    {
+      "cohort_id": "GSE225857",
+      "source_type": "published_paper_prior_knowledge",
+      "lineage": "Myeloid",
+      "key_genes": ["SPP1"],
+      "citation": "Wang F et al., Science Advances 2023 (DOI: 10.1126/sciadv.adf5464; PMID: 37327339; PMC10275599)",
+      "verified_published_comparison": "Fig. 3C & fig. S5D: Mac_SPP1 is enriched in tumor tissues (CC/LM) vs paratumor normal tissues (CN/LN), with most Mac_SPP1 cells originating from primary tumors (PT) rather than LM > PT. (Separately, Mac_CXCL9 was significantly increased in LM in Fig. 3C.)",
+      "lm_vs_pt_established": false,
+      "signal": "Mac_SPP1 tumor vs paratumor enrichment (majority from primary tumor PT; Fig. 3C & fig. S5D)",
+      "expected_direction": "TUMOR_VS_PARATUMOR_MAJORITY_PT_NOT_LM_GT_PT",
+      "match_rule": "Apply [KNOWN_225857_LIT_DIR] conservatively if a nominated Myeloid program contains SPP1 in its top-30 genes (either sign, noting Wang et al. Fig. 3C/S5D observed tumor-vs-paratumor enrichment with majority PT origin rather than establishing LM > PT), OR contains CXCL9 with dir_p == +1 (LM > PT per Fig. 3C).",
+      "mandatory_suffix": "[KNOWN_225857_LIT_DIR]"
+    },
+    {
+      "cohort_id": "GSE225857",
+      "source_type": "published_paper_prior_knowledge",
+      "lineage": "T_NK",
+      "key_genes": ["CXCL13"],
+      "citation": "Wang F et al., Science Advances 2023 (DOI: 10.1126/sciadv.adf5464; PMID: 37327339; PMC10275599)",
+      "verified_published_comparison": "Abstract & Fig. 4C-E: CD8_CXCL13 and CD4_CXCL13 are significantly increased in liver metastatic samples (LM) vs adjacent normal liver (LN) and tumor-enriched in both CC and LM vs CN/LN/PB; Fig. 4C-E evaluates LM vs LN rather than statistically establishing LM > PT.",
+      "lm_vs_pt_established": false,
+      "signal": "CD8_CXCL13 and CD4_CXCL13 enriched in LM vs adjacent normal liver (LN) and tumors vs normal (Abstract & Fig. 4C-E)",
+      "expected_direction": "LM_VS_LN_AND_TUMOR_VS_NORMAL_NOT_LM_GT_PT",
+      "match_rule": "Apply [KNOWN_225857_LIT_DIR] conservatively if a nominated T_NK program contains CXCL13 in its top-30 genes (either sign, noting Wang et al. Fig. 4C-E established LM > LN and tumor-vs-normal enrichment rather than statistically establishing LM > PT).",
+      "mandatory_suffix": "[KNOWN_225857_LIT_DIR]"
+    }
+  ],
+  "cohort_exposure_records": {
+    "GSE245552": {
+      "role": "Dev-D1",
+      "v1_prior_access": "FULL_READ_IN_V1",
+      "v2_allowed_stages": ["M1", "M2", "M4", "M3", "M5", "M7", "M8"],
+      "pretraining_overlap_status": "NOT_IN_CONFIG_CELL_OVERLAP_UNPROVEN",
+      "notes": "Development cohort. 39 10x 5' v2 libraries; 16 donors (13 tumor pairs, 1 quartet Pt18). Perform clinical overlap audit with GSE178318."
+    },
+    "GSE164522": {
+      "role": "Dev-D2",
+      "v1_prior_access": "FULL_READ_IN_V1",
+      "v2_allowed_stages": ["M1", "M2", "M4", "M3", "M5", "M7", "M8"],
+      "pretraining_overlap_status": "POTENTIAL_PRETRAINING_OVERLAP",
+      "notes": "Development cohort. Continuous log1p(CP10k) CD45+ sorted; 10 quartet donors (10 PT, 11 LM, 10 NC, 11 NL). Author labels isolated from gate tuning."
+    },
+    "GSE315534": {
+      "role": "Ext-E1a",
+      "v1_prior_access": "BARCODE_COUNT_AND_SINGLE_MATRIX_HEADER_ONLY_EXPRESSION_UNREAD",
+      "v2_allowed_stages": ["M0_METADATA_ONLY", "M6", "M7", "M8"],
+      "pretraining_overlap_status": "POST_CUTOFF_PUBLIC_NOT_IN_CONFIG",
+      "notes": "Primary external cohort. 3 neoadjuvant-naive CRLM (PT/LM/NC) + 3 non-metastatic CRC (PT/NC); no NL."
+    },
+    "GSE225857": {
+      "role": "Ext-E1b",
+      "v1_prior_access": "FIRST_ROWS_HEADER_METADATA_AND_PUBLISHED_LITERATURE_DIRECTIONS",
+      "v2_allowed_stages": ["M0_METADATA_ONLY", "M6", "M7", "M8"],
+      "pretraining_overlap_status": "BD_RHAPSODY_CROSS_PLATFORM_CHECK_REQUIRED",
+      "notes": "Conditional primary external cohort. Requires M0 identity traceability audit; only TRACEABLE_UNIQUE mappings enter primary inference; apply [KNOWN_225857_LIT_DIR] if aligned with published directions."
+    },
+    "E-MTAB-11536": {
+      "role": "Ext-E1c",
+      "v1_prior_access": "OBS_METADATA_ONLY_EXPRESSION_X_UNREAD",
+      "v2_allowed_stages": ["M0_METADATA_ONLY", "M6", "M7", "M8"],
+      "pretraining_overlap_status": "IN_CELLXGENE_AND_CELLTYPIST_PROHIBIT_AS_PRIOR",
+      "notes": "Normal organ specificity cohort (12 deceased donors; unstimulated CountAdded raw counts; report LV, CL, CA separately)."
+    },
+    "GSE178318": {
+      "role": "Ext-E2a",
+      "v1_prior_access": "FULL_READ_IN_V1",
+      "v2_allowed_stages": ["M6", "M7", "M8"],
+      "pretraining_overlap_status": "HISTORICAL_REVIEW_ONLY",
+      "notes": "Historical review cohort (6 synchronous PT-LM pairs: 3 untreated + 3 chemo). Not eligible for Level-1 confirmation."
+    },
+    "GSE203608": {
+      "role": "Ext-E2b",
+      "v1_prior_access": "FULL_READ_IN_V1",
+      "v2_allowed_stages": ["M6", "M7", "M8"],
+      "pretraining_overlap_status": "HISTORICAL_REVIEW_ONLY",
+      "notes": "Historical review cohort. Locked to v1 126,014-row annotation in-vivo 59,661 cells (discard 20,974 cultured/NA rows); report with/without donor 49 sensitivity."
+    },
+    "GSE298084": {
+      "role": "Ext-E2c",
+      "v1_prior_access": "FULL_READ_IN_V1",
+      "v2_allowed_stages": ["M6", "M7", "M8"],
+      "pretraining_overlap_status": "PERITUMORAL_EXPLORATORY_ONLY",
+      "notes": "Exploratory peritumoral boundary cohort (3 peritumoral colon vs peritumoral liver pairs; exclude 2 PBMC libs)."
+    },
+    "GSE335552": {
+      "role": "Ext-E3",
+      "v1_prior_access": "METADATA_AND_PANEL_SUMMARY_IN_V1",
+      "v2_allowed_stages": ["M7", "M8"],
+      "pretraining_overlap_status": "SPATIAL_LOCAL_ASSOCIATION_ONLY",
+      "notes": "Xenium 4 slides (3 donors; 309 shared genes; ALB/ASGR1/TTR 0/3). Local within-slide spatial association only in M7."
+    }
+  }
+}

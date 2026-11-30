@@ -1,0 +1,143 @@
+{
+  "created_stage": "M0",
+  "ontologies": {
+    "msigdb_gobp": {
+      "category": "pathway_enrichment",
+      "format": "gmt",
+      "frozen_utc": "2026-11-29T13:42:06.367595+00:00",
+      "id": "msigdb_gobp",
+      "line_count": 7608,
+      "local_rel_path": "configs/ontologies/c5.go.bp.v2024.1.Hs.symbols.gmt",
+      "name": "MSigDB C5 GO Biological Process (Human)",
+      "non_crlm_general_purpose": true,
+      "sha256": "71df041c352cc810c11847db328bb94925c5448a009f310d224f2e8baa60b792",
+      "size_bytes": 4940222,
+      "upstream_last_modified": "Fri, 09 Aug 2024 20:58:28 GMT",
+      "url": "https://data.broadinstitute.org/gsea-msigdb/msigdb/release/2024.1.Hs/c5.go.bp.v2024.1.Hs.symbols.gmt",
+      "version": "v2024.1.Hs"
+    },
+    "msigdb_hallmark": {
+      "category": "pathway_enrichment",
+      "format": "gmt",
+      "frozen_utc": "2026-11-29T13:41:55.731100+00:00",
+      "id": "msigdb_hallmark",
+      "line_count": 50,
+      "local_rel_path": "configs/ontologies/h.all.v2024.1.Hs.symbols.gmt",
+      "name": "MSigDB Hallmark Gene Sets (Human)",
+      "non_crlm_general_purpose": true,
+      "sha256": "ee2463540042078bfa3f67828e1e223bb354446d9fbb4d22845866835ba5c772",
+      "size_bytes": 48690,
+      "upstream_last_modified": "Fri, 09 Aug 2024 20:58:28 GMT",
+      "url": "https://data.broadinstitute.org/gsea-msigdb/msigdb/release/2024.1.Hs/h.all.v2024.1.Hs.symbols.gmt",
+      "version": "v2024.1.Hs"
+    },
+    "msigdb_reactome": {
+      "category": "pathway_enrichment",
+      "format": "gmt",
+      "frozen_utc": "2026-11-29T13:41:59.441483+00:00",
+      "id": "msigdb_reactome",
+      "line_count": 1736,
+      "local_rel_path": "configs/ontologies/c2.cp.reactome.v2024.1.Hs.symbols.gmt",
+      "name": "MSigDB C2 CP Reactome Gene Sets (Human)",
+      "non_crlm_general_purpose": true,
+      "sha256": "9ea1b5e656597daf423e41c5ebcaa9892bfedf3292fff768605d7b0d5e5e9703",
+      "size_bytes": 852693,
+      "upstream_last_modified": "Fri, 09 Aug 2024 20:58:27 GMT",
+      "url": "https://data.broadinstitute.org/gsea-msigdb/msigdb/release/2024.1.Hs/c2.cp.reactome.v2024.1.Hs.symbols.gmt",
+      "version": "v2024.1.Hs"
+    },
+    "omnipath_ligrecextra_human": {
+      "category": "ligand_receptor_communication",
+      "consensus_directed_rows": 2626,
+      "format": "tsv",
+      "frozen_utc": "2026-11-29T13:42:09.726363+00:00",
+      "id": "omnipath_ligrecextra_human",
+      "line_count": 6658,
+      "local_rel_path": "configs/ontologies/omnipath_ligrecextra_human.tsv",
+      "name": "OmniPath Ligand-Receptor Interactions (Human 9606, ligrecextra)",
+      "non_consensus_direction_rows": 4032,
+      "non_crlm_general_purpose": true,
+      "required_direction_filter": "is_directed == True and consensus_direction == True",
+      "sha256": "4d5e7bbd8bd9c8708545f7ba4d30bf8edb839dd0696b4ca6a6bf0b597395e9aa",
+      "size_bytes": 1661300,
+      "total_interaction_rows": 6658,
+      "upstream_last_modified": null,
+      "url": "https://omnipathdb.org/interactions?datasets=ligrecextra&organisms=9606&genesymbols=1&fields=sources,references,curation_effort",
+      "version": "omnipathdb_snapshot_2026_11"
+    }
+  },
+  "policy": {
+    "allow_only_non_crlm_general_ontologies": true,
+    "explicit_background_gene_axis": "configs/gate_axis_g_gate.txt",
+    "fdr_method": "benjamini_hochberg",
+    "fdr_threshold": 0.05,
+    "gsea_permutations": 10000,
+    "prohibit_celltypist_reference_priors": true,
+    "prohibit_external_cohort_derived_signatures": true
+  },
+  "reference_axes": {
+    "gate_axis_g_gate": {
+      "construction_criteria": {
+        "dev_only_feature_exclusion": "Excluded 353 genes absent from GSE245552 tumor feature tables (including all 13 MT- genes) using Dev-only feature lists.",
+        "dev_verified_coverage": {
+          "GSE164522_PT": 0.880408,
+          "GSE245552_normal": 0.92743,
+          "GSE245552_tumor": 0.92743
+        },
+        "external_cohort_peeking": false,
+        "gene_count": 18906,
+        "hgnc_filter": "status == 'Approved' and not is_mitochondrial and ensembl_gene_id != '' and (locus_group == 'protein-coding gene' or in_required_69_m2_m3_markers)",
+        "platform_intersection_note": "Constructed strictly from authoritative GRCh38/HGNC nuclear protein-coding + 69 immune gate markers without inspecting any external cohort file, and independently verified against authoritative public GENCODE GRCh38 catalogs backing 10x Cell Ranger (v32 / 2020-A and v44 / 2024-A) and BD Rhapsody Human WTA (v43): 99.51% (18,814 / 18,906) fall inside the 3-way GENCODE v32 ∩ v43 ∩ v44 intersection. Runtime single-library coverage is additionally enforced at >=0.80 (ABSTAIN_GATE_AXIS_LOW_COV if <0.80).",
+        "public_gencode_grch38_reference_verification": {
+          "external_cohort_files_inspected": false,
+          "gencode_v32_grch38_10x_2020A": {
+            "canonical_hgnc_gene_count": 37750,
+            "g_gate_overlap_count": 18815,
+            "g_gate_overlap_fraction": 0.995187,
+            "platform_reference_role": "10x Genomics Cell Ranger refdata-gex-GRCh38-2020-A",
+            "sha256": "e5d40e757f823cffe657450a454d892f572de657fafb9886dc34547576a3df7c",
+            "size_bytes": 1445291,
+            "url": "https://ftp.ebi.ac.uk/pub/databases/gencode/Gencode_human/release_32/gencode.v32.metadata.HGNC.gz"
+          },
+          "gencode_v43_grch38_bd_rhapsody_wta": {
+            "canonical_hgnc_gene_count": 40133,
+            "g_gate_overlap_count": 18876,
+            "g_gate_overlap_fraction": 0.998413,
+            "platform_reference_role": "BD Rhapsody Human Whole Transcriptome (GRCh38 / GENCODE v43)",
+            "sha256": "f5550cf52809f7964ccadf064d8b5ded964a59fd90bfaca7f12e677cd1ed5f9a",
+            "size_bytes": 1591457,
+            "url": "https://ftp.ebi.ac.uk/pub/databases/gencode/Gencode_human/release_43/gencode.v43.metadata.HGNC.gz"
+          },
+          "gencode_v44_grch38_10x_2024A": {
+            "canonical_hgnc_gene_count": 40676,
+            "g_gate_overlap_count": 18882,
+            "g_gate_overlap_fraction": 0.998731,
+            "platform_reference_role": "10x Genomics Cell Ranger refdata-gex-GRCh38-2024-A",
+            "sha256": "da983f919e9eb15c37e01c882c5f92b72e3266252636a28ad0e3f7cd6c2e08cf",
+            "size_bytes": 1610708,
+            "url": "https://ftp.ebi.ac.uk/pub/databases/gencode/Gencode_human/release_44/gencode.v44.metadata.HGNC.gz"
+          },
+          "three_way_intersection_v32_v43_v44": {
+            "canonical_hgnc_gene_count": 37710,
+            "g_gate_overlap_count": 18814,
+            "g_gate_overlap_fraction": 0.995134
+          }
+        },
+        "required_m2_m3_markers_included": 69,
+        "source_authority": "configs/hgnc_canonical_v2026.parquet (derived from public HGNC hgnc_complete_set.txt Nov 2026 release)"
+      },
+      "local_rel_path": "configs/gate_axis_g_gate.txt",
+      "sha256": "0440dee3850e8cb44e6bab2ebae1a8f2035456d5ecd944d65260e1d6c25e9f0c",
+      "size_bytes": 121224
+    },
+    "hgnc_canonical_v2026": {
+      "approved_gene_count": 45470,
+      "local_rel_path": "configs/hgnc_canonical_v2026.parquet",
+      "sha256": "dd1cc7c02507c73ffa3db4969e16f557ec528d25492d21f0473de9687cb2c2c6",
+      "size_bytes": 2159355,
+      "unique_ensembl_id_count": 42808,
+      "upstream_url": "https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt"
+    }
+  },
+  "schema_version": "2.7.0"
+}

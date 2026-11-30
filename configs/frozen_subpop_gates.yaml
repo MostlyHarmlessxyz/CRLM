@@ -1,0 +1,226 @@
+schema_version: "2.7.0"
+gate_name: "M3_FROZEN_SUBPOP_GATES"
+logic_system: "kleene_three_valued"
+truth_values: ["TRUE", "FALSE", "UNKNOWN"]
+k_min_rule: "min(2, len(markers))"
+unmeasurable_score: "NaN"
+unknown_never_satisfies_lt: true
+unmeasurable_status: "SUBPOP_UNMEASURABLE"
+ambiguous_label: "subpop_ambiguous"
+min_subpop_cells_confirmatory: 20
+
+canonical_subpop_enums:
+  T_NK: ["All_T_NK", "CD8_T", "CD4_Conv", "Treg_FOXP3", "NK_CD3neg"]
+  Myeloid: ["All_Myeloid", "Macrophage_Core", "Monocyte_Core", "cDC_Core"]
+  B_Plasma: ["All_B_Plasma", "Plasma_MZB1", "B_Cell_MS4A1"]
+
+lineages:
+  T_NK:
+    m2_lineage_key: "T_NK"
+    all_enum: "All_T_NK"
+    min_competitive_score: 0.50
+    sibling_margin: 0.20
+    gate_exclusion_genes:
+      - "CD3D"
+      - "CD3E"
+      - "CD3G"
+      - "TRAC"
+      - "CD2"
+      - "CD8A"
+      - "CD8B"
+      - "CD4"
+      - "CD40LG"
+      - "IL7R"
+      - "FOXP3"
+      - "IL2RA"
+      - "CTLA4"
+      - "KLRD1"
+      - "KLRF1"
+      - "NCAM1"
+      - "GNLY"
+      - "NKG7"
+      - "PRF1"
+    marker_sets:
+      T_pan:
+        markers: ["CD3D", "CD3E", "CD3G", "TRAC", "CD2"]
+        k_min: 2
+      CD3_core:
+        markers: ["CD3D", "CD3E", "TRAC"]
+        k_min: 2
+      CD8:
+        markers: ["CD8A", "CD8B"]
+        k_min: 2
+      CD4_conv:
+        markers: ["CD4", "CD40LG", "IL7R"]
+        k_min: 2
+      Treg_core:
+        markers: ["FOXP3", "IL2RA"]
+        k_min: 2
+      Treg_comp:
+        markers: ["FOXP3", "IL2RA", "CTLA4"]
+        k_min: 2
+      NK_core:
+        markers: ["KLRD1", "KLRF1", "NCAM1", "GNLY"]
+        k_min: 2
+    sibling_competitive_subpops: ["CD8_T", "CD4_Conv", "Treg_FOXP3", "NK_CD3neg"]
+    subpopulations:
+      All_T_NK:
+        priority_rank: 1
+        is_lineage_all: true
+        delta_prop_identically_zero: true
+        competitive_marker_set: null
+        competitive_min: null
+        preconditions: []
+        required_marker_sets: []
+      CD8_T:
+        priority_rank: 2
+        is_lineage_all: false
+        competitive_marker_set: "CD8"
+        competitive_min: 0.50
+        preconditions:
+          - {op: "Geq", marker_set: "T_pan", threshold: 0.50}
+        required_marker_sets: ["T_pan", "CD8", "CD4_conv", "Treg_comp", "NK_core"]
+      CD4_Conv:
+        priority_rank: 3
+        is_lineage_all: false
+        competitive_marker_set: "CD4_conv"
+        competitive_min: 0.50
+        preconditions:
+          - {op: "Geq", marker_set: "T_pan", threshold: 0.50}
+          - {op: "Lt", marker_set: "Treg_core", threshold: 0.50}
+          - {op: "Lt", marker_set: "CD8", threshold: 0.25}
+        required_marker_sets: ["T_pan", "Treg_core", "CD8", "CD4_conv", "Treg_comp", "NK_core"]
+      Treg_FOXP3:
+        priority_rank: 4
+        is_lineage_all: false
+        competitive_marker_set: "Treg_comp"
+        competitive_min: 0.50
+        preconditions:
+          - {op: "Geq", marker_set: "T_pan", threshold: 0.50}
+          - {op: "Geq", marker_set: "Treg_core", threshold: 0.50}
+        required_marker_sets: ["T_pan", "Treg_core", "CD8", "CD4_conv", "Treg_comp", "NK_core"]
+      NK_CD3neg:
+        priority_rank: 5
+        is_lineage_all: false
+        competitive_marker_set: "NK_core"
+        competitive_min: 0.50
+        preconditions:
+          - {op: "Lt", marker_set: "CD3_core", threshold: 0.25}
+        required_marker_sets: ["CD3_core", "CD8", "CD4_conv", "Treg_comp", "NK_core"]
+
+  Myeloid:
+    m2_lineage_key: "Mye"
+    all_enum: "All_Myeloid"
+    min_competitive_score: 0.50
+    sibling_margin: 0.20
+    gate_exclusion_genes:
+      - "LYZ"
+      - "CSF1R"
+      - "C1QA"
+      - "C1QB"
+      - "C1QC"
+      - "AIF1"
+      - "HLA-DRA"
+      - "CD68"
+      - "FCER1A"
+      - "MRC1"
+      - "MSR1"
+      - "FCN1"
+      - "S100A8"
+      - "S100A9"
+      - "S100A12"
+      - "VCAN"
+      - "CD1C"
+      - "CLEC10A"
+      - "CLEC9A"
+      - "XCR1"
+      - "LAMP3"
+    marker_sets:
+      Macrophage:
+        markers: ["C1QA", "C1QB", "C1QC", "CD68", "MRC1", "MSR1"]
+        k_min: 2
+      Monocyte:
+        markers: ["FCN1", "S100A8", "S100A9", "S100A12", "VCAN"]
+        k_min: 2
+      cDC:
+        markers: ["CD1C", "FCER1A", "CLEC10A", "CLEC9A", "XCR1", "LAMP3"]
+        k_min: 2
+    sibling_competitive_subpops: ["Macrophage_Core", "Monocyte_Core", "cDC_Core"]
+    subpopulations:
+      All_Myeloid:
+        priority_rank: 1
+        is_lineage_all: true
+        delta_prop_identically_zero: true
+        competitive_marker_set: null
+        competitive_min: null
+        preconditions: []
+        required_marker_sets: []
+      Macrophage_Core:
+        priority_rank: 2
+        is_lineage_all: false
+        competitive_marker_set: "Macrophage"
+        competitive_min: 0.50
+        preconditions: []
+        required_marker_sets: ["Macrophage", "Monocyte", "cDC"]
+      Monocyte_Core:
+        priority_rank: 3
+        is_lineage_all: false
+        competitive_marker_set: "Monocyte"
+        competitive_min: 0.50
+        preconditions: []
+        required_marker_sets: ["Macrophage", "Monocyte", "cDC"]
+      cDC_Core:
+        priority_rank: 4
+        is_lineage_all: false
+        competitive_marker_set: "cDC"
+        competitive_min: 0.50
+        preconditions: []
+        required_marker_sets: ["Macrophage", "Monocyte", "cDC"]
+
+  B_Plasma:
+    m2_lineage_key: "B"
+    all_enum: "All_B_Plasma"
+    min_competitive_score: 0.50
+    sibling_margin: 0.20
+    gate_exclusion_genes:
+      - "CD79A"
+      - "CD79B"
+      - "MS4A1"
+      - "CD19"
+      - "BANK1"
+      - "MZB1"
+      - "XBP1"
+      - "SDC1"
+      - "TNFRSF17"
+      - "JCHAIN"
+    marker_sets:
+      Plasma:
+        markers: ["MZB1", "XBP1", "SDC1", "TNFRSF17", "JCHAIN"]
+        k_min: 2
+      B_Cell:
+        markers: ["MS4A1", "CD19", "BANK1", "CD79B"]
+        k_min: 2
+    sibling_competitive_subpops: ["Plasma_MZB1", "B_Cell_MS4A1"]
+    subpopulations:
+      All_B_Plasma:
+        priority_rank: 1
+        is_lineage_all: true
+        delta_prop_identically_zero: true
+        competitive_marker_set: null
+        competitive_min: null
+        preconditions: []
+        required_marker_sets: []
+      Plasma_MZB1:
+        priority_rank: 2
+        is_lineage_all: false
+        competitive_marker_set: "Plasma"
+        competitive_min: 0.50
+        preconditions: []
+        required_marker_sets: ["Plasma", "B_Cell"]
+      B_Cell_MS4A1:
+        priority_rank: 3
+        is_lineage_all: false
+        competitive_marker_set: "B_Cell"
+        competitive_min: 0.50
+        preconditions: []
+        required_marker_sets: ["Plasma", "B_Cell"]
