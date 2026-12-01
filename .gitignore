@@ -15,3 +15,6 @@ data/raw/*
 *.pt
 *.fastq*
 *.fq*
+/artifacts/audits/
+/artifacts/audit_logs/
+/artifacts/.provenance_dag.json.lock
