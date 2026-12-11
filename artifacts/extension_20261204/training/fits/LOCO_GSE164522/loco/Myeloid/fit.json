@@ -1,0 +1,209 @@
+{
+  "lineage": "Myeloid",
+  "protocol": "LOCO_GSE164522",
+  "outer_fold": "loco",
+  "status": "OK",
+  "fit_seconds": 437.83445675100666,
+  "host": "hatter",
+  "device": "cuda",
+  "gpu": "NVIDIA GeForce RTX 3090",
+  "train_steps": 200,
+  "grid_size": 32,
+  "n_members": 5,
+  "inner_fold_donors": [
+    {
+      "inner_fold": 0,
+      "train_donors": [
+        "GSE225857::P0107",
+        "GSE225857::P0813",
+        "GSE225857::P0920",
+        "GSE225857::P1125",
+        "GSE225857::P1231",
+        "GSE245552::Pt01",
+        "GSE245552::Pt02",
+        "GSE245552::Pt03",
+        "GSE245552::Pt04",
+        "GSE245552::Pt05",
+        "GSE245552::Pt06",
+        "GSE245552::Pt08",
+        "GSE245552::Pt11",
+        "GSE245552::Pt13",
+        "GSE245552::Pt15",
+        "GSE245552::Pt16",
+        "GSE245552::Pt17"
+      ],
+      "val_donors": [
+        "GSE225857::P0115",
+        "GSE245552::Pt07",
+        "GSE245552::Pt09",
+        "GSE245552::Pt10",
+        "GSE245552::Pt18"
+      ]
+    },
+    {
+      "inner_fold": 1,
+      "train_donors": [
+        "GSE225857::P0107",
+        "GSE225857::P0115",
+        "GSE225857::P0920",
+        "GSE225857::P1125",
+        "GSE225857::P1231",
+        "GSE245552::Pt01",
+        "GSE245552::Pt02",
+        "GSE245552::Pt03",
+        "GSE245552::Pt05",
+        "GSE245552::Pt07",
+        "GSE245552::Pt08",
+        "GSE245552::Pt09",
+        "GSE245552::Pt10",
+        "GSE245552::Pt11",
+        "GSE245552::Pt15",
+        "GSE245552::Pt17",
+        "GSE245552::Pt18"
+      ],
+      "val_donors": [
+        "GSE225857::P0813",
+        "GSE245552::Pt04",
+        "GSE245552::Pt06",
+        "GSE245552::Pt13",
+        "GSE245552::Pt16"
+      ]
+    },
+    {
+      "inner_fold": 2,
+      "train_donors": [
+        "GSE225857::P0115",
+        "GSE225857::P0813",
+        "GSE225857::P0920",
+        "GSE225857::P1125",
+        "GSE225857::P1231",
+        "GSE245552::Pt01",
+        "GSE245552::Pt03",
+        "GSE245552::Pt04",
+        "GSE245552::Pt05",
+        "GSE245552::Pt06",
+        "GSE245552::Pt07",
+        "GSE245552::Pt09",
+        "GSE245552::Pt10",
+        "GSE245552::Pt11",
+        "GSE245552::Pt13",
+        "GSE245552::Pt15",
+        "GSE245552::Pt16",
+        "GSE245552::Pt18"
+      ],
+      "val_donors": [
+        "GSE225857::P0107",
+        "GSE245552::Pt02",
+        "GSE245552::Pt08",
+        "GSE245552::Pt17"
+      ]
+    },
+    {
+      "inner_fold": 3,
+      "train_donors": [
+        "GSE225857::P0107",
+        "GSE225857::P0115",
+        "GSE225857::P0813",
+        "GSE225857::P1125",
+        "GSE245552::Pt02",
+        "GSE245552::Pt03",
+        "GSE245552::Pt04",
+        "GSE245552::Pt06",
+        "GSE245552::Pt07",
+        "GSE245552::Pt08",
+        "GSE245552::Pt09",
+        "GSE245552::Pt10",
+        "GSE245552::Pt11",
+        "GSE245552::Pt13",
+        "GSE245552::Pt15",
+        "GSE245552::Pt16",
+        "GSE245552::Pt17",
+        "GSE245552::Pt18"
+      ],
+      "val_donors": [
+        "GSE225857::P0920",
+        "GSE225857::P1231",
+        "GSE245552::Pt01",
+        "GSE245552::Pt05"
+      ]
+    },
+    {
+      "inner_fold": 4,
+      "train_donors": [
+        "GSE225857::P0107",
+        "GSE225857::P0115",
+        "GSE225857::P0813",
+        "GSE225857::P0920",
+        "GSE225857::P1231",
+        "GSE245552::Pt01",
+        "GSE245552::Pt02",
+        "GSE245552::Pt04",
+        "GSE245552::Pt05",
+        "GSE245552::Pt06",
+        "GSE245552::Pt07",
+        "GSE245552::Pt08",
+        "GSE245552::Pt09",
+        "GSE245552::Pt10",
+        "GSE245552::Pt13",
+        "GSE245552::Pt16",
+        "GSE245552::Pt17",
+        "GSE245552::Pt18"
+      ],
+      "val_donors": [
+        "GSE225857::P1125",
+        "GSE245552::Pt03",
+        "GSE245552::Pt11",
+        "GSE245552::Pt15"
+      ]
+    }
+  ],
+  "gamma_star": "p0.5_s0.25_h0.5_e0_l20.001",
+  "dual_class_report": {
+    "dual_class_ok": true,
+    "oof_PT": 20,
+    "oof_LM": 22,
+    "oof_dual_class_ok": true,
+    "per_inner_fold": [
+      {
+        "inner_fold": 0,
+        "train_PT": 15,
+        "train_LM": 18,
+        "val_PT": 5,
+        "val_LM": 4,
+        "train_dual_class_ok": true
+      },
+      {
+        "inner_fold": 1,
+        "train_PT": 18,
+        "train_LM": 18,
+        "val_PT": 2,
+        "val_LM": 4,
+        "train_dual_class_ok": true
+      },
+      {
+        "inner_fold": 2,
+        "train_PT": 15,
+        "train_LM": 17,
+        "val_PT": 5,
+        "val_LM": 5,
+        "train_dual_class_ok": true
+      },
+      {
+        "inner_fold": 3,
+        "train_PT": 16,
+        "train_LM": 17,
+        "val_PT": 4,
+        "val_LM": 5,
+        "train_dual_class_ok": true
+      },
+      {
+        "inner_fold": 4,
+        "train_PT": 16,
+        "train_LM": 18,
+        "val_PT": 4,
+        "val_LM": 4,
+        "train_dual_class_ok": true
+      }
+    ]
+  }
+}

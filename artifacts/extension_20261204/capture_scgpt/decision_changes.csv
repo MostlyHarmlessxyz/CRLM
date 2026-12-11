@@ -1,0 +1,13 @@
+model_name,lineage,n_specimens,n_archive_scored,n_capture_scored,n_gained,n_lost,n_common_scored,max_abs_delta_score,n_zero_threshold_flips_common,n_sens75_threshold_flips_common
+MeanPool-Linear,B_Plasma,33,21,23,2,0,21,0.22073340117931362,0,0
+MeanPool-Linear,Myeloid,33,21,22,2,1,20,0.15548818707466128,0,0
+MeanPool-Linear,T_NK,33,21,23,2,0,21,0.005688038002699625,0,0
+Paired-ABMIL,B_Plasma,33,21,23,2,0,21,0.5984407275915147,0,0
+Paired-ABMIL,Myeloid,33,21,22,2,1,20,0.2884533926844597,0,0
+Paired-ABMIL,T_NK,33,21,23,2,0,21,0.36423501968383754,0,0
+Paired-ABMIL-MatchedBgAblation,B_Plasma,33,21,23,2,0,21,0.5984407275915147,0,0
+Paired-ABMIL-MatchedBgAblation,Myeloid,33,21,22,2,1,20,0.2884533926844597,0,0
+Paired-ABMIL-MatchedBgAblation,T_NK,33,21,23,2,0,21,0.4685239315032961,0,0
+PairedBgMIL,B_Plasma,33,21,23,2,0,21,0.08790528774261452,0,0
+PairedBgMIL,Myeloid,33,21,22,2,1,20,0.330363255739212,0,0
+PairedBgMIL,T_NK,33,21,23,2,0,21,0.1841134414076805,0,1

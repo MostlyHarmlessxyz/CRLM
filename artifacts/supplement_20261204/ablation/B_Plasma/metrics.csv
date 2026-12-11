@@ -1,0 +1,7 @@
+lineage,seed,arm,auroc,tau75,n_tumor_donors,n_normal_donors,n_scored,n_total,lm_sens_zero,pt_spec_zero,normal_any_pos_zero,normal_any_pos_n_zero,lm_sens_sens75,pt_spec_sens75,normal_any_pos_sens75,normal_any_pos_n_sens75
+B_Plasma,1,background,0.6125,-2.3076443672180176,9,16,37,63,0.75,0.5,0.3125,5,1.0,0.3,0.5,8
+B_Plasma,1,no_background,0.8875,-3.03393292427063,9,16,37,63,1.0,0.6,0.6875,11,1.0,0.3,0.875,14
+B_Plasma,2,background,0.675,-1.6510469913482666,9,16,37,63,0.75,0.5,0.0,0,0.75,0.5,0.1875,3
+B_Plasma,2,no_background,0.875,-0.8710649609565735,9,16,37,63,1.0,0.7,0.5,8,1.0,0.6,0.5625,9
+B_Plasma,3,background,0.6125,-0.6525185108184814,9,16,37,63,0.75,0.4,0.3125,5,0.875,0.4,0.3125,5
+B_Plasma,3,no_background,0.875,0.900719404220581,9,16,37,63,1.0,0.4,0.8125,13,1.0,0.4,0.6875,11

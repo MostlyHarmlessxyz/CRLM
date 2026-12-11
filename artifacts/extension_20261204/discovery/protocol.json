@@ -1,0 +1,15 @@
+{
+  "study": "CRLM three-source discovery",
+  "development_sources": ["GSE164522", "GSE245552", "GSE225857"],
+  "third_source": "Six traceable donors, physical-capture QC before separation by tissue, PBMC excluded from discovery.",
+  "primary_model": "PairedBgMIL / fold-fitted PCA-32",
+  "validation": "Five patient-grouped outer folds and one whole-source holdout per development source; hyperparameter selection, preprocessing and calibration restricted to outer training donors.",
+  "discovery": "V2 consensus NMF on five outer training folds, 20 starts, 10 components, up to 2000 HVGs, up to 500 cells per donor and tissue; minimum silhouette 0.70, minimum cross-fold cosine 0.75, top 30 genes.",
+  "reference": "Fit hk200 and sensitivity panel using all development QC-pass tissue libraries, excluding program and gate genes under the existing detection and instability rules.",
+  "source_direction": "At least two development cohorts must have a measurable PT-LM contrast; every measurable cohort mean must exceed 1e-12 in absolute value and have the same sign.",
+  "other_gates": "Retain V2 minimum GSE164522 quartet count, non-tie concordance >=0.70, positive quartet tumor contrast, sum(abs(normal contrast))/sum(oriented tumor contrast)<0.50, and every absolute technical Spearman rho<0.50.",
+  "ranking": "Use the existing deterministic scope binding and lineage candidate ranking with held-out PairedBgMIL/PCA gene attribution. Nominate at most one state per lineage. No candidate if all scopes fail or the primary reference panel is unavailable.",
+  "primary_confirmation": "Patient-paired program state change in the frozen cell population. Secondary endpoint: its proportion within the parent lineage. Test full candidate family with Holm; apply V2 F1 and F2, including at least three measurable background quartets for F2. Dual-source confirmation additionally requires same-direction contrasts in two independent external sources.",
+  "confirmation_data": "OMIX005611 is reserved for confirmation. GSE225857 can no longer provide independent confirmation for this round. No new external expression is used in model selection or nomination.",
+  "spatial": "Use GSE335552 only for frozen axes with measurable compartments and genes. Report per-slide estimability and permutation counts."
+}

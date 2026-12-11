@@ -1,0 +1,16 @@
+{
+  "OMIX005611": {
+    "project": "PRJCA022675",
+    "role": "reserved_external_confirmation",
+    "exposure": "Sampling design, public summary and reported directions known; patient expression unread.",
+    "known_published_directions": ["Higher CXCL13-positive CD4 and regulatory CD4 states in liver metastasis", "Lower exhausted CD8 state", "Higher SPP1-positive macrophage state", "Higher IGFBP7-positive CAF state and reported linoleic acid metabolism activation"],
+    "source": "https://ngdc.cncb.ac.cn/omix/release/OMIX005611",
+    "sample_ceiling": "Nine untreated patients, 36 tissue samples in the paper; matrix, patient mapping, eligibility and usable quartets unverified.",
+    "access": "Controlled access approved for the project, as reported by the researcher. The public OMIX entry lists OMIX005611-01 as unavailable for download. The project has not yet verified delivery of the authorized files or specimen mapping."
+  },
+  "HRA000183": {"role": "prospective_second_direction_source", "exposure": "Published design, prior broad immune-composition and epithelial results, and non-expression sampling table S1 known. No patient-level transcriptomes consulted."},
+  "GSE221575": {"role": "secondary_direction_source_pending_patient_identity", "exposure": "Public GSM titles, published immune-atlas/B-cell findings and study design only."},
+  "PMID36467341": {"role": "secondary_direction_source_pending_matrix", "exposure": "Single-patient design and publication summary reporting exhausted T cells. No expression matrix consulted."},
+  "GSE225857": {"role": "development", "exposure": "V2 external evaluation and physical-capture QC reanalysis; six traceable donors."},
+  "GSE335552": {"role": "spatial_followup", "exposure": "V2 panel and slide audit; new tests conditional on frozen measurable axes."}
+}

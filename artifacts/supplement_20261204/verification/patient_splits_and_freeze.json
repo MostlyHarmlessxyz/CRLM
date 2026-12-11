@@ -1,0 +1,9 @@
+{
+  "outer_splits": 12,
+  "inner_splits": 60,
+  "predictions_verified": 18705,
+  "frozen_files_verified": 420,
+  "frozen_bundles_verified": 48,
+  "members_verified": 240,
+  "train_test_patient_intersections": 0
+}

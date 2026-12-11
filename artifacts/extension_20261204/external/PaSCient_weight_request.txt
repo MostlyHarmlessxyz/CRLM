@@ -1,0 +1,15 @@
+To: Edward De Brouwer <debroue1@gene.com>
+Subject: Request for the pretrained PaSCient checkpoint for a colorectal cancer study
+
+Dear Dr. De Brouwer,
+
+I am [name] at [institution]. We are studying immune-cell changes between colorectal primary tumors and matched liver metastases. We use paired adjacent colorectal and liver tissue to assess how much of each change reflects the organ background.
+
+Could you share the pretrained PaSCient checkpoint used in your Cell Systems paper, along with its ordered gene vocabulary, preprocessing settings and the inference notebook revision you recommend? We plan to encode each specimen separately with frozen weights, fit a classifier on development patients, and evaluate on held-out patients.
+
+Please let us know the terms of use and preferred citation. If a list of pretraining cohort accessions is available, it would help us check for overlap with our study cohorts, including GSE164522, GSE245552 and GSE225857.
+
+Best regards,
+[Name]
+[Group and institution]
+[Institutional email]

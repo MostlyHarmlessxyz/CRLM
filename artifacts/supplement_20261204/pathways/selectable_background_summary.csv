@@ -1,0 +1,7 @@
+lineage,method,eligible_genes,n_tests,n_fdr05
+T_NK,ORA,598,3700,11
+T_NK,GSEA,598,1850,0
+Myeloid,ORA,648,4744,10
+Myeloid,GSEA,648,2372,0
+B_Plasma,ORA,599,3742,21
+B_Plasma,GSEA,599,1871,0

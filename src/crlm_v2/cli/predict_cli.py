@@ -706,6 +706,34 @@ def _verify_scgpt_checkpoint_integrity(
     }
 
 
+def paired_tissue_readouts(predictions: pd.DataFrame) -> List[Dict[str, Any]]:
+    """Average technical replicates within lesions, then lesions within patient and tissue."""
+    if predictions.empty:
+        return []
+    scored = predictions.loc[~predictions["is_abstained"].astype(bool)]
+    if not np.isfinite(scored["s_bar"].to_numpy(dtype=float)).all():
+        raise ValueError("Nonfinite score in a non-abstained bag")
+    lesions = scored.groupby(["donor_uid", "lineage", "tissue_type", "lesion_uid"])["s_bar"].mean()
+    patients = lesions.groupby(level=["donor_uid", "lineage", "tissue_type"]).mean().unstack("tissue_type")
+    patients = patients.reindex(columns=["PT", "LM", "NC", "NL"]).dropna(subset=["PT", "LM"])
+    rows = []
+    for (donor, lineage), tissue in patients.iterrows():
+        d_t = float(tissue.LM - tissue.PT)
+        d_n = float(tissue.NL - tissue.NC)
+        rows.append({
+            "donor_uid": str(donor),
+            "lineage": str(lineage),
+            "s_bar_PT": float(tissue.PT),
+            "s_bar_LM": float(tissue.LM),
+            "D_T": d_t,
+            "direction": "LM>PT" if d_t > 1e-12 else ("PT>LM" if d_t < -1e-12 else "TIE"),
+            "D_N": d_n,
+            "D_T_minus_D_N": d_t - d_n,
+            "D_T_minus_abs_D_N": d_t - abs(d_n),
+        })
+    return rows
+
+
 def run_frozen_prediction(
     *,
     input_path: Path,
@@ -1110,28 +1138,7 @@ def run_frozen_prediction(
         ],
     )
 
-    # Task B paired readouts whenever PT and LM (and optionally NC/NL) are both non-abstained for same donor x lineage
-    paired_readouts: List[Dict[str, Any]] = []
-    if len(preds_df) > 0:
-        valid_df = preds_df[~preds_df["is_abstained"].astype(bool)]
-        for (d_uid, lin), grp in valid_df.groupby(["donor_uid", "lineage"], sort=True):
-            t_means = grp.groupby("tissue_type")["s_bar"].mean().to_dict()
-            if "PT" in t_means and "LM" in t_means:
-                d_t = float(t_means["LM"] - t_means["PT"])
-                d_n = float(t_means["NL"] - t_means["NC"]) if ("NC" in t_means and "NL" in t_means) else float("nan")
-                bg_adj = (d_t - abs(d_n)) if np.isfinite(d_n) else float("nan")
-                paired_readouts.append(
-                    {
-                        "donor_uid": str(d_uid),
-                        "lineage": str(lin),
-                        "s_bar_PT": float(t_means["PT"]),
-                        "s_bar_LM": float(t_means["LM"]),
-                        "D_T": d_t,
-                        "direction": "LM>PT" if d_t > 1e-12 else ("PT>LM" if d_t < -1e-12 else "TIE"),
-                        "D_N": d_n,
-                        "D_T_minus_abs_D_N": bg_adj,
-                    }
-                )
+    paired_readouts = paired_tissue_readouts(preds_df)
 
     csv_path = validate_path_access(out_dir / "predictions_summary.csv", stage=stage, mode="wb", repo_root=root)
     preds_df.to_csv(csv_path, index=False)

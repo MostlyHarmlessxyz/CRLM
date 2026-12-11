@@ -1,0 +1,224 @@
+{
+  "lineage": "Myeloid",
+  "protocol": "JointDev_5Fold",
+  "outer_fold": "outer_0",
+  "status": "OK",
+  "fit_seconds": 710.6295394499903,
+  "host": "hatter",
+  "device": "cuda",
+  "gpu": "NVIDIA GeForce RTX 3090",
+  "train_steps": 200,
+  "grid_size": 32,
+  "n_members": 5,
+  "inner_fold_donors": [
+    {
+      "inner_fold": 0,
+      "train_donors": [
+        "GSE164522::patient08",
+        "GSE164522::patient11",
+        "GSE164522::patient12",
+        "GSE164522::patient13",
+        "GSE164522::patient15",
+        "GSE164522::patient16",
+        "GSE225857::P0813",
+        "GSE225857::P1125",
+        "GSE225857::P1231",
+        "GSE245552::Pt01",
+        "GSE245552::Pt02",
+        "GSE245552::Pt05",
+        "GSE245552::Pt08",
+        "GSE245552::Pt09",
+        "GSE245552::Pt10",
+        "GSE245552::Pt11",
+        "GSE245552::Pt15",
+        "GSE245552::Pt16",
+        "GSE245552::Pt17",
+        "GSE245552::Pt18"
+      ],
+      "val_donors": [
+        "GSE164522::patient09",
+        "GSE164522::patient17",
+        "GSE225857::P0115",
+        "GSE245552::Pt03",
+        "GSE245552::Pt06"
+      ]
+    },
+    {
+      "inner_fold": 1,
+      "train_donors": [
+        "GSE164522::patient09",
+        "GSE164522::patient11",
+        "GSE164522::patient12",
+        "GSE164522::patient13",
+        "GSE164522::patient15",
+        "GSE164522::patient17",
+        "GSE225857::P0115",
+        "GSE225857::P0813",
+        "GSE225857::P1231",
+        "GSE245552::Pt01",
+        "GSE245552::Pt02",
+        "GSE245552::Pt03",
+        "GSE245552::Pt05",
+        "GSE245552::Pt06",
+        "GSE245552::Pt09",
+        "GSE245552::Pt10",
+        "GSE245552::Pt15",
+        "GSE245552::Pt16",
+        "GSE245552::Pt17",
+        "GSE245552::Pt18"
+      ],
+      "val_donors": [
+        "GSE164522::patient08",
+        "GSE164522::patient16",
+        "GSE225857::P1125",
+        "GSE245552::Pt08",
+        "GSE245552::Pt11"
+      ]
+    },
+    {
+      "inner_fold": 2,
+      "train_donors": [
+        "GSE164522::patient08",
+        "GSE164522::patient09",
+        "GSE164522::patient11",
+        "GSE164522::patient13",
+        "GSE164522::patient16",
+        "GSE164522::patient17",
+        "GSE225857::P0115",
+        "GSE225857::P0813",
+        "GSE225857::P1125",
+        "GSE225857::P1231",
+        "GSE245552::Pt01",
+        "GSE245552::Pt03",
+        "GSE245552::Pt05",
+        "GSE245552::Pt06",
+        "GSE245552::Pt08",
+        "GSE245552::Pt09",
+        "GSE245552::Pt10",
+        "GSE245552::Pt11",
+        "GSE245552::Pt17",
+        "GSE245552::Pt18"
+      ],
+      "val_donors": [
+        "GSE164522::patient12",
+        "GSE164522::patient15",
+        "GSE245552::Pt02",
+        "GSE245552::Pt15",
+        "GSE245552::Pt16"
+      ]
+    },
+    {
+      "inner_fold": 3,
+      "train_donors": [
+        "GSE164522::patient08",
+        "GSE164522::patient09",
+        "GSE164522::patient12",
+        "GSE164522::patient13",
+        "GSE164522::patient15",
+        "GSE164522::patient16",
+        "GSE164522::patient17",
+        "GSE225857::P0115",
+        "GSE225857::P0813",
+        "GSE225857::P1125",
+        "GSE245552::Pt02",
+        "GSE245552::Pt03",
+        "GSE245552::Pt05",
+        "GSE245552::Pt06",
+        "GSE245552::Pt08",
+        "GSE245552::Pt09",
+        "GSE245552::Pt11",
+        "GSE245552::Pt15",
+        "GSE245552::Pt16",
+        "GSE245552::Pt17"
+      ],
+      "val_donors": [
+        "GSE164522::patient11",
+        "GSE225857::P1231",
+        "GSE245552::Pt01",
+        "GSE245552::Pt10",
+        "GSE245552::Pt18"
+      ]
+    },
+    {
+      "inner_fold": 4,
+      "train_donors": [
+        "GSE164522::patient08",
+        "GSE164522::patient09",
+        "GSE164522::patient11",
+        "GSE164522::patient12",
+        "GSE164522::patient15",
+        "GSE164522::patient16",
+        "GSE164522::patient17",
+        "GSE225857::P0115",
+        "GSE225857::P1125",
+        "GSE225857::P1231",
+        "GSE245552::Pt01",
+        "GSE245552::Pt02",
+        "GSE245552::Pt03",
+        "GSE245552::Pt06",
+        "GSE245552::Pt08",
+        "GSE245552::Pt10",
+        "GSE245552::Pt11",
+        "GSE245552::Pt15",
+        "GSE245552::Pt16",
+        "GSE245552::Pt18"
+      ],
+      "val_donors": [
+        "GSE164522::patient13",
+        "GSE225857::P0813",
+        "GSE245552::Pt05",
+        "GSE245552::Pt09",
+        "GSE245552::Pt17"
+      ]
+    }
+  ],
+  "gamma_star": "p0.25_s0.25_h0.25_e0.25_l20.001",
+  "dual_class_report": {
+    "dual_class_ok": true,
+    "oof_PT": 22,
+    "oof_LM": 25,
+    "oof_dual_class_ok": true,
+    "per_inner_fold": [
+      {
+        "inner_fold": 0,
+        "train_PT": 19,
+        "train_LM": 20,
+        "val_PT": 3,
+        "val_LM": 5,
+        "train_dual_class_ok": true
+      },
+      {
+        "inner_fold": 1,
+        "train_PT": 17,
+        "train_LM": 19,
+        "val_PT": 5,
+        "val_LM": 6,
+        "train_dual_class_ok": true
+      },
+      {
+        "inner_fold": 2,
+        "train_PT": 18,
+        "train_LM": 21,
+        "val_PT": 4,
+        "val_LM": 4,
+        "train_dual_class_ok": true
+      },
+      {
+        "inner_fold": 3,
+        "train_PT": 17,
+        "train_LM": 20,
+        "val_PT": 5,
+        "val_LM": 5,
+        "train_dual_class_ok": true
+      },
+      {
+        "inner_fold": 4,
+        "train_PT": 17,
+        "train_LM": 20,
+        "val_PT": 5,
+        "val_LM": 5,
+        "train_dual_class_ok": true
+      }
+    ]
+  }
+}

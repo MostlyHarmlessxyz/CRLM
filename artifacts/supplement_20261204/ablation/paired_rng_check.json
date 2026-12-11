@@ -1,0 +1,6 @@
+{
+  "paired_member_seed_conditions": 45,
+  "all_initial_parameter_tensors_equal_within_pair": true,
+  "initial_dropout_probe_equal_within_pair": true,
+  "initial_heads_distinct_across_seeds": true
+}

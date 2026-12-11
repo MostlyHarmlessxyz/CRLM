@@ -1,0 +1,15 @@
+To: Prof. Xishan Wang <wxshan1208@126.com>
+Subject: Institutional research access inquiry for OMIX005611 / PRJCA022675
+
+Dear Professor Wang,
+
+Our group at [institution] studies immune-cell states in resected colorectal primary tumors and matched liver metastases. We are interested in the nine untreated patients with four matched tissues described in your study. We would first verify specimen pairing, donor independence and whether there are enough cells to score each lineage. Our current discovery analysis yielded no nominated immune programs. Any future confirmatory analysis of this cohort would require us to specify the program and lock its scoring rules before examining expression, then evaluate within-patient contrasts across primary tumor, liver metastasis, adjacent colorectum and adjacent liver.
+
+The OMIX005611 entry currently lists controlled access and reports that downloading is unavailable pending registration in the Human Genetic Resource Management Platform. Could you advise us on the registration status, appropriate institutional application route, and paperwork or approvals required? We will follow the repository and institutional procedures for obtaining access.
+
+For this analysis we would request de-identified sample-by-gene-by-cell count matrices, or the equivalent per-library matrices, together with pseudonymous patient-to-specimen and specimen-to-library mappings, tissue and lesion labels, gene identifiers, cell barcodes, and preprocessing or filtering notes. A data dictionary indicating technical replicates or multiplexed captures, and whether any donors were also deposited under other accessions, would help us verify pairing and independence. No direct patient identifiers are needed. We would be happy to provide a study synopsis and complete the applicable data-use agreement.
+
+Best regards,
+[Name]
+[Group and institution]
+[Institutional email]

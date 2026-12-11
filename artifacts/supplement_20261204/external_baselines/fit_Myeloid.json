@@ -1,0 +1,32 @@
+[
+  {
+    "lineage": "Myeloid",
+    "model": "ElasticNet",
+    "n_bags": 67,
+    "n_donors": 26,
+    "n_members": 5,
+    "fit_seconds": 34.2123274320038,
+    "backend": "cpu",
+    "gpu": null,
+    "hostname": "hatter",
+    "torch_version": "2.5.1+cu124",
+    "tau_raw_sens75": 1.225112239250162,
+    "achieved_oof_sens75": 0.7600000000000001,
+    "trainable_params_per_member": 33
+  },
+  {
+    "lineage": "Myeloid",
+    "model": "Continuous-scMILD-Adapter",
+    "n_bags": 67,
+    "n_donors": 26,
+    "n_members": 5,
+    "fit_seconds": 81.44030053901952,
+    "backend": "cuda",
+    "gpu": "NVIDIA GeForce RTX 3090",
+    "hostname": "hatter",
+    "torch_version": "2.5.1+cu124",
+    "tau_raw_sens75": 5.782628059387207,
+    "achieved_oof_sens75": 0.7600000000000001,
+    "trainable_params_per_member": 143842
+  }
+]

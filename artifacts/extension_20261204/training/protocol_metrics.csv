@@ -1,0 +1,5 @@
+protocol,model_name,representation,estimand,n_lineages_estimable,auroc,ci_lo,ci_hi,boot_valid,boot_requested,auroc_T_NK,auroc_Myeloid,auroc_B_Plasma,n_bags,n_eligible,n_prediction_rows,n_scored,n_tumor_donors_unique,n_normal_donors_unique,n_normal_donors_positive_any_lineage_zero
+JointDev_5Fold,PairedBgMIL,PCA-32,three_lineage_macro,3,0.9205910478386109,0.8699752956649702,0.9663759148498098,10000,10000,0.9589442815249267,0.9176863181312569,0.885142543859649,342,289,342,289,32,21,1
+LOCO_GSE164522,PairedBgMIL,PCA-32,three_lineage_macro,3,0.8149242424242426,0.6953159895659897,0.923600209314495,10000,10000,0.905,0.8125000000000001,0.7272727272727273,126,115,126,115,10,10,6
+LOCO_GSE225857,PairedBgMIL,PCA-32,three_lineage_macro,2,,,,0,10000,0.9999999999999999,,0.8055555555555556,99,68,99,46,6,6,0
+LOCO_GSE245552,PairedBgMIL,PCA-32,three_lineage_macro,3,0.9121381886087768,0.8325476508601126,0.978978533573517,10000,10000,0.8911764705882353,1.0,0.8452380952380952,117,106,117,106,16,5,1

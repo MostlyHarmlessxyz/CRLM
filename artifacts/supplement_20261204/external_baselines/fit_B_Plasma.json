@@ -1,0 +1,32 @@
+[
+  {
+    "lineage": "B_Plasma",
+    "model": "ElasticNet",
+    "n_bags": 73,
+    "n_donors": 25,
+    "n_members": 5,
+    "fit_seconds": 36.072108316991944,
+    "backend": "cpu",
+    "gpu": null,
+    "hostname": "hatter",
+    "torch_version": "2.5.1+cu124",
+    "tau_raw_sens75": 0.17693910545820113,
+    "achieved_oof_sens75": 0.7499999999999999,
+    "trainable_params_per_member": 33
+  },
+  {
+    "lineage": "B_Plasma",
+    "model": "Continuous-scMILD-Adapter",
+    "n_bags": 73,
+    "n_donors": 25,
+    "n_members": 5,
+    "fit_seconds": 94.51779712497955,
+    "backend": "cuda",
+    "gpu": "NVIDIA GeForce RTX 3090",
+    "hostname": "hatter",
+    "torch_version": "2.5.1+cu124",
+    "tau_raw_sens75": 2.595568895339966,
+    "achieved_oof_sens75": 0.7777777777777777,
+    "trainable_params_per_member": 143842
+  }
+]

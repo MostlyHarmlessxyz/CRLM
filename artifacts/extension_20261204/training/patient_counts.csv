@@ -1,0 +1,10 @@
+cohort_id,lineage,n_donors,sampled_pair,sampled_quartet,m2_pair,m2_quartet,scored_pair,scored_quartet
+GSE164522,B_Plasma,10,10,10,9,9,9,9
+GSE164522,Myeloid,10,10,10,8,5,8,5
+GSE164522,T_NK,10,10,10,10,10,10,10
+GSE225857,B_Plasma,6,6,5,6,5,6,5
+GSE225857,Myeloid,6,6,5,6,4,6,4
+GSE225857,T_NK,6,6,5,6,5,6,5
+GSE245552,B_Plasma,16,13,1,9,0,9,0
+GSE245552,Myeloid,16,13,1,11,1,11,1
+GSE245552,T_NK,16,13,1,13,1,13,1

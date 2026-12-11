@@ -18,3 +18,7 @@ data/raw/*
 /artifacts/audits/
 /artifacts/audit_logs/
 /artifacts/.provenance_dag.json.lock
+/artifacts/extension_20261204/training/capture_inputs/GSE225857__*/
+/artifacts/extension_20261204/**/firewall_access.jsonl
+/artifacts/supplement_20261204/**/firewall_access.jsonl
+/artifacts/v2_cache/convergebio/

@@ -1,0 +1,20 @@
+{
+  "host": "hatter",
+  "gpu": "NVIDIA GeForce RTX 3090",
+  "physical_gpu": "3",
+  "torch": "2.5.1+cu124",
+  "members": 5,
+  "n_steps": 200,
+  "seeds": [
+    1,
+    2,
+    3
+  ],
+  "gamma": {
+    "lambda_excess": 0.0,
+    "lambda_hinge": 0.5,
+    "lambda_l2": 0.01,
+    "lambda_pair": 0.25,
+    "lambda_shift": 0.25
+  }
+}

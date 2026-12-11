@@ -1,0 +1,9 @@
+{
+  "outer_predictions": 684,
+  "distinct_bags": 342,
+  "distinct_donors": 32,
+  "models": 24,
+  "inner_members_checked": 120,
+  "scored_outer_predictions": 556,
+  "patient_overlap": 0
+}
