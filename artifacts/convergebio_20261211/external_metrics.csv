@@ -1,0 +1,2 @@
+protocol,model_name,representation,estimand,n_lineages_estimable,auroc,ci_lo,ci_hi,boot_valid,boot_requested,auroc_T_NK,auroc_Myeloid,auroc_B_Plasma,n_bags,n_eligible,n_prediction_rows,n_scored,n_tumor_donors_unique,n_normal_donors_unique,n_normal_donors_positive_any_lineage_zero
+JointDev,ConvergeBio-VirtualCell-Linear,VirtualCellPatient-512,three_lineage_macro,3,0.6896090534979423,0.6072831042139077,0.793355967078189,10000,10000,0.765432098765432,0.728395061728395,0.575,189,128,189,128,9,19,10

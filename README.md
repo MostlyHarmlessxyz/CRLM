@@ -14,4 +14,5 @@
 - [V2.7 冻结报告](artifacts/m8/CRLM_V2_FINAL_REPORT.md)与[设计规格](docs/README.md)列出队列角色、阶段依赖和结果表。
 - [两来源补充材料](artifacts/supplement_20261204)包含外部基线、背景损失消融、细胞数敏感性和验证记录。[复算入口](docs/CRLM项目复盘_2026-12-04.md#运行与复算)
 - [三来源扩展材料](artifacts/extension_20261204)包含患者切分、折外预测、程序逐项审核和冻结结果。GSE225857 按捕获重建的逐细胞输入可用 [three_source_data.py](scripts/three_source_data.py) 从原始数据生成。
+- [ConvergeBio 冻结模型基准](artifacts/convergebio_20261211/README.md)给出公开 Hugging Face 权重在两来源患者五折、主要外部池以及与 PCA、scGPT 共同可评病灶上的结果。
 - [独立来源登记表](artifacts/extension_20261204/external/cohort_screen.csv)记录 OMIX005611 等来源的配对证据、访问状态和可回答的问题。
